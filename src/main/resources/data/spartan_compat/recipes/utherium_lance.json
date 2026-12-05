@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:utherium_lance"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:lance",
+  "key": {
+    "#": {
+      "item": "undergarden:utherium_crystal"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:utherium_lance",
+    "count": 1
+  }
+}

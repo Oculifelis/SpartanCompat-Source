@@ -1,0 +1,47 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "occultism"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "occultism:iesnium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iesnium_longbow"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longbow",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iesnium"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    },
+    "~": {
+      "tag": "forge:string"
+    }
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "item": "spartan_compat:iesnium_longbow",
+    "count": 1
+  }
+}

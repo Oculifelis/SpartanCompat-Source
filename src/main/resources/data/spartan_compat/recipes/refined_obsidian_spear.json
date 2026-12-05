@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismtools"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:ingot_refined_obsidian"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:refined_obsidian_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/refined_obsidian"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:refined_obsidian_spear",
+    "count": 1
+  }
+}

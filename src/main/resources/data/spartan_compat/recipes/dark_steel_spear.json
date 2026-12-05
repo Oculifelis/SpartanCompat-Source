@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dark_steel_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:dark_steel_spear",
+    "count": 1
+  }
+}

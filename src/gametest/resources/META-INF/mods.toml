@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="spartan_compat_gametest"
+version="1.0.0"
+displayName="Spartan Compat GameTests"
+authors="Oculifelis"
+description='''Dev-only GameTests.'''
+[[dependencies.spartan_compat_gametest]]
+modId="spartan_compat"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

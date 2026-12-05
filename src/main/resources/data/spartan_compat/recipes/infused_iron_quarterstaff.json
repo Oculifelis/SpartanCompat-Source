@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "quarterstaff"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "naturesaura"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:infused_iron_quarterstaff"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:quarterstaff",
+  "key": {
+    "#": {
+      "item": "naturesaura:infused_iron"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "  #",
+    " / ",
+    "#  "
+  ],
+  "result": {
+    "item": "spartan_compat:infused_iron_quarterstaff",
+    "count": 1
+  }
+}

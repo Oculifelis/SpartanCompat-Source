@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "allthemodium:allthemodium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:allthemodium_boomerang"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_boomerang"
+  },
+  "addition": {
+    "item": "allthemodium:allthemodium_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:allthemodium_boomerang"
+  }
+}

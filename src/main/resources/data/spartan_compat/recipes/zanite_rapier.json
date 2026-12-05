@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aether:zanite_gemstone"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:zanite_rapier"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:rapier",
+  "key": {
+    "#": {
+      "item": "aether:zanite_gemstone"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:zanite_rapier",
+    "count": 1
+  }
+}

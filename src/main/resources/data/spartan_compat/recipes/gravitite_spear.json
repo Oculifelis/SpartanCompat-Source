@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aether:enchanted_gravitite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:gravitite_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "item": "aether:enchanted_gravitite"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:gravitite_spear",
+    "count": 1
+  }
+}

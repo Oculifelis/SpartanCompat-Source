@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aquaculture"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aquaculture:neptunium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:neptunium_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:halberd",
+  "key": {
+    "#": {
+      "item": "aquaculture:neptunium_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "item": "spartan_compat:neptunium_halberd",
+    "count": 1
+  }
+}

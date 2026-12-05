@@ -1,32 +1,52 @@
 # Changelog
 
-## 1.6.0
+## 1.7.0 for 1.20.1 Forge
 
-- Added Pyro, Verdant, Void and Abyssal Spellweave weapons for T.O Magic 'n Extras
+- Added a Shared Metals config screen to choose which mod's silver behavior the weapons follow
+- Changed silver weapons to deal Caverns and Chasms magic damage when Caverns and Chasms is installed
+- Changed the issue tracker link to the public source page
+- Fixed the material count in the mod description
 
-## 1.5.0
+## 1.6.0 for 1.20.1 Forge
 
-- Arcane, Mithril and Pyrium weapons come from Iron's Spellbooks, and Shimmersteel weapons come from Auroral.
-- Pyrium weapons are fireproof and set targets on fire. Mithril weapons pierce armor, and Shimmersteel weapons repair themselves.
-- Grips and bindings on these weapons take their colours from each mod's own weapons.
+- Added Pyro, Verdant, Void, Abyssal and Lightning Spellweave weapons for T.O Magic 'n Extras
+- Added Tectonic and Hullbreaker Steel weapons for T.O Magic 'n Extras
 
-## 1.3.0
+## 1.5.0 for 1.20.1 Forge
 
-- Ignitium and Cursium weapons are smithed with Cataclysm's own upgrade templates, as in Spartan Cataclysm.
-- Ignitium, Cursium and Witherite weapons are Epic and survive explosions. Witherite, Ancient Metal and Black Steel weapons smelt back into ingots or nuggets.
+- Anthektite and Diarkrite weapons come from Elementus. They are made by upgrading Spartan netherite weapons with the Atelis upgrade template.
+- Both are fireproof
+- Anthektite weapons are light and fast
+- Diarkrite weapons are heavy and hit harder
+- Grips and bindings take their colours from each metal's own Elementus sword.
+
+## 1.3.0 for 1.20.1 Forge
+
+- Ignitium and Cursium weapons are smithed with Cataclysm's own upgrade templates
+- Ignitium, Cursium and Witherite weapons are Epic and survive explosions
+- Witherite, Ancient Metal and Black Steel weapons smelt back into ingots or nuggets
 - Cataclysm traits play Cataclysm's own sounds and particles. The trait key cataclysm_sounds_enabled turns the sounds off.
-- Mecha Smite can heal below a fixed health value instead of a fraction, and a zero wither or fire length switches that part off.
-- Each material's rarity is set in materials.json.
-- Trait effects have descriptions and the original Spartan Cataclysm icons.
+- Mecha Smite can heal below a fixed health value instead of a fraction
+- A zero wither or fire length on Mecha Smite switches that part off
+- Rarity per material in materials.json
+- Trait effect descriptions with the original Spartan Cataclysm icons
 
-## 1.2.0
+## 1.2.0 for 1.20.1 Forge
 
 - Trait numbers (chances, cooldowns, damage, effect levels) can now be changed by datapacks through files in data/<namespace>/spartan_compat/traits/. docs/DATA.md lists every key with its default and range.
 
+## 1.1.0 for 1.20.1 Forge
+
+- First build for Minecraft 1.20.1 on Forge and Spartan Weaponry 3.2.1, with 51 materials.
+- Thaumaturge and Eternal Starlight have no 1.20.1 version, so their materials are left out. Eidolon silver is left out too, since Spartan Weaponry 3.2.1 already makes silver weapons.
+
 ## 1.1.0
 
-- 23 new materials come from seven more mods, Botania, Ender IO, Psi, Eternal Starlight, Nature's Aura, Eidolon Repraised and L2 Complements.
-- Each one does what its mod's own sword does. Botania weapons repair from mana, Eternal Starlight ones freeze, poison or burn, and Psi weapons take bullets and cast spells.
+- Added 23 materials from Botania, Ender IO, Psi, Eternal Starlight, Nature's Aura, Eidolon Repraised and L2 Complements
+- Each one does what its mod's own sword does
+- Botania weapons repair from mana
+- Eternal Starlight weapons freeze, poison or burn
+- Psi weapons take bullets and cast spells
 - Dark steel weapons behead and hold their own energy. L2 Complements tooltips use L2's wording.
 
 ## 1.0.0

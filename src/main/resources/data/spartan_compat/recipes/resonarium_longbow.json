@@ -1,0 +1,47 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deeperdarker"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deeperdarker:resonarium_plate"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:resonarium_longbow"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longbow",
+  "key": {
+    "#": {
+      "item": "deeperdarker:resonarium_plate"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    },
+    "~": {
+      "tag": "forge:string"
+    }
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "item": "spartan_compat:resonarium_longbow",
+    "count": 1
+  }
+}

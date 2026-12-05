@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "l2complements"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "l2complements:poseidite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:poseidite_battleaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:battleaxe",
+  "key": {
+    "#": {
+      "item": "l2complements:poseidite_ingot"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    " | "
+  ],
+  "result": {
+    "item": "spartan_compat:poseidite_battleaxe",
+    "count": 1
+  }
+}

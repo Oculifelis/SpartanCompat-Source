@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ae2"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ae2:certus_quartz_crystal"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:certus_quartz_glaive"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:glaive",
+  "key": {
+    "#": {
+      "tag": "forge:gems/certus_quartz"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    " #",
+    " /"
+  ],
+  "result": {
+    "item": "spartan_compat:certus_quartz_glaive",
+    "count": 1
+  }
+}

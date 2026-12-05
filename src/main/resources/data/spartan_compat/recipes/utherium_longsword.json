@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:utherium_longsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longsword",
+  "key": {
+    "#": {
+      "item": "undergarden:utherium_crystal"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:utherium_longsword",
+    "count": 1
+  }
+}

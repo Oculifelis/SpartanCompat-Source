@@ -18,8 +18,8 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import net.neoforged.fml.ModList;
-import net.neoforged.fml.loading.FMLPaths;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.loading.FMLPaths;
 
 /**
  * Reads config/spartan_compat/materials.json at mod construction (items register from it, so it cannot be a
@@ -38,7 +38,7 @@ public final class CompatConfig {
 
     public record Material(String name, String display, String module, String ingot, String ingotTag,
                            boolean upgradeFromNetherite, boolean enabled, int durability, float speed, float damage,
-                           int enchantability, String incorrectFor, int primaryColour, int secondaryColour,
+                           int enchantability, int primaryColour, int secondaryColour,
                            boolean fireproof, boolean unbreakable, String rarity) {}
 
     private static final Map<String, Module> MODULES = new LinkedHashMap<>();
@@ -87,7 +87,10 @@ public final class CompatConfig {
             JsonObject d = e.getAsJsonObject();
             String name = d.get("name").getAsString();
             JsonObject u = obj(userMaterials, name);
-            boolean enabled = bool(u, "enabled", true);
+            // A material held for art review stays off unless the user turns it on; its default is not written,
+            // so it switches on by itself once the hold is lifted.
+            boolean held = bool(d, "held", false);
+            boolean enabled = bool(u, "enabled", !held);
             int durability = (u.has("durability") ? u : d).get("durability").getAsInt();
             float speed = (u.has("speed") ? u : d).get("speed").getAsFloat();
             float damage = (u.has("damage") ? u : d).get("damage").getAsFloat();
@@ -103,11 +106,11 @@ public final class CompatConfig {
             MATERIALS.add(new Material(name, d.get("display").getAsString(), d.get("module").getAsString(),
                     d.get("ingot").getAsString(), d.has("ingot_tag") ? d.get("ingot_tag").getAsString() : null,
                     bool(d, "upgrade_from_netherite", false), enabled, durability, speed, damage, ench,
-                    d.get("incorrect_for").getAsString(), Integer.parseInt(colours.get(0).getAsString(), 16),
+                    Integer.parseInt(colours.get(0).getAsString(), 16),
                     Integer.parseInt(colours.get(1).getAsString(), 16), bool(d, "fireproof", false), unbreakable,
                     "common".equals(rarity) ? null : rarity));
             JsonObject o = new JsonObject();
-            o.addProperty("enabled", enabled);
+            if (u.has("enabled") || !held) o.addProperty("enabled", enabled);
             o.addProperty("durability", durability);
             o.addProperty("speed", speed);
             o.addProperty("damage", damage);

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "elementus:diarkrite_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/diarkrite",
+      "required": false
+    }
+  ]
+}

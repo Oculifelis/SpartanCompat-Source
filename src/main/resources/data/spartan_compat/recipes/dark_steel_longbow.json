@@ -1,0 +1,47 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dark_steel_longbow"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longbow",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    },
+    "~": {
+      "tag": "forge:string"
+    }
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "item": "spartan_compat:dark_steel_longbow",
+    "count": 1
+  }
+}

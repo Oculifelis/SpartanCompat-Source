@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "forbidden_arcanus:deorum_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/deorum",
+      "required": false
+    }
+  ]
+}

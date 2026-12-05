@@ -1,0 +1,22 @@
+{
+ "title": "Spartan Elementus art",
+ "project": "Spartan Compat",
+ "owner": "spartan-compat-r4",
+ "whats_new": "Elementus metals for Spartan Compat 1.20.1, from the wave 5 pick \"Add them on 1.20.1\". Elementus (MIT, 1.20.1 only) has two endgame metals made by upgrading netherite gear with its Atelis smithing template, so these weapons are made the same way from Spartan netherite weapons. Stats copy Elementus's own tool tiers. Grips and bindings come from each metal's own Elementus sword, per the page note \"ensure these all have proper mod material handles and such if appropriate\". The module stays off by default until this art is Good.",
+ "items": [
+  {
+   "id": "el-anthektite",
+   "title": "Elementus: Anthektite weapons",
+   "detail": "Anthektite is the fast Elementus metal (its tools swing faster than netherite). Stats from its tier: 1946 durability, +3.0 damage, enchantability 15. Traits: Fireproof (like netherite) and Lightweight II (existing Spartan trait, same as Starsteel). Blade is Spartan iron recoloured to the Anthektite ingot; grip is the violet-blue wrap of the Anthektite Sword with its purple bindings. Top row: vanilla iron sword, Spartan iron longsword, source ingot; then all 24 kinds plus bow and crossbow states at 1x and 4x.",
+   "ask": "Good = ship these colours and traits, Needs changes = say what to shift, Bad = drop the material.",
+   "images": [{"src": "sheets/anthektite.png", "caption": "Anthektite with Anthektite Sword grip"}]
+  },
+  {
+   "id": "el-diarkrite",
+   "title": "Elementus: Diarkrite weapons",
+   "detail": "Diarkrite is the heavy Elementus metal (its tools swing slower but hit harder). Stats from its tier: 2546 durability, +6.0 damage, enchantability 15. Traits: Fireproof and Heavy II (existing Spartan trait, same as Refined Obsidian). Blade is Spartan iron recoloured to the Diarkrite ingot; grip is the dark plum wrap of the Diarkrite Sword with its slate-teal bindings. Same sheet layout as Anthektite.",
+   "ask": "Good = ship these colours and traits, Needs changes = say what to shift, Bad = drop the material.",
+   "images": [{"src": "sheets/diarkrite.png", "caption": "Diarkrite with Diarkrite Sword grip"}]
+  }
+ ]
+}

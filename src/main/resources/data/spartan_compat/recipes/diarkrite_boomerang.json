@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "elementus"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "elementus:diarkrite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:diarkrite_boomerang"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "elementus:atelis_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_boomerang"
+  },
+  "addition": {
+    "item": "elementus:diarkrite_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:diarkrite_boomerang"
+  }
+}

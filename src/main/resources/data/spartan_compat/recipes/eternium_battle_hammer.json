@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "l2complements"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "l2complements:eternium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:eternium_battle_hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:battle_hammer",
+  "key": {
+    "#": {
+      "item": "l2complements:eternium_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    " | "
+  ],
+  "result": {
+    "item": "spartan_compat:eternium_battle_hammer",
+    "count": 1
+  }
+}

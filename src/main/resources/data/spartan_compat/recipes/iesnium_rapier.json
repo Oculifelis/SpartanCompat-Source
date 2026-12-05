@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "occultism"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "occultism:iesnium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iesnium_rapier"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:rapier",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iesnium"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:iesnium_rapier",
+    "count": 1
+  }
+}

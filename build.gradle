@@ -1,37 +1,12 @@
 plugins {
-    id 'java-library'
-    id 'net.neoforged.moddev' version '2.0.148'
+    id 'eclipse'
     id 'idea'
+    id 'net.minecraftforge.gradle' version '6.0.54'
 }
-
-version = "${mod_version}+${minecraft_version}-neoforge"
-group = mod_group_id
-
-base {
-    archivesName = mod_id
-}
-
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
-
-repositories {
-    mavenCentral()
-}
-
-// Spartan Weaponry is compiled against its release jar in libs/, which tools/fetch_libs.sh fills.
-// Nothing from it ends up in the built jar. The mods present at runtime come from each run's mods/
-// folder (tools/set_mods.sh).
-def libJar = { String name ->
-    def f = file("libs/${name}")
-    if (!f.exists()) throw new GradleException("libs/${name} is missing: run tools/fetch_libs.sh first")
-    return f
-}
-
-dependencies {
-    compileOnly files(libJar(spartan_jar))
-    // Soft dependencies: only touched when the mod is loaded (ModList guards in SpartanCompat).
-    compileOnly files(libJar('botania-neoforge-1.21.1-457-SNAPSHOT.jar'))
-    compileOnly files(libJar('Psi-neoforge-1.21.1-110.jar'))
-}
+group = 'dev.oculifelis.spartancompat'
+version = "${mod_version}+1.20.1-forge"
+base.archivesName = 'spartan_compat'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 // Dev-only GameTests: a second mod, spartan_compat_gametest, loaded only in the gameTestServer run.
 sourceSets {
@@ -40,85 +15,101 @@ sourceSets {
         runtimeClasspath += sourceSets.main.output
     }
 }
-dependencies {
-    gametestCompileOnly files(libJar(spartan_jar))
-    gametestCompileOnly files(libJar('botania-neoforge-1.21.1-457-SNAPSHOT.jar'))
-    gametestCompileOnly files(libJar('Psi-neoforge-1.21.1-110.jar'))
+configurations {
+    gametestImplementation.extendsFrom implementation
+    gametestCompileOnly.extendsFrom compileOnly
+    gametestRuntimeOnly.extendsFrom runtimeOnly
 }
-
-neoForge {
-    version = project.neo_version
-    parchment {
-        mappingsVersion = project.parchment_mappings_version
-        minecraftVersion = project.parchment_minecraft_version
-    }
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
     runs {
-        client {
-            client()
-            gameDirectory = project.file('run/client')
-            if (project.hasProperty('smoke')) systemProperty 'spartancompat.smoke', 'true'
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            jvmArgs '-Xmx4G', '-XX:ActiveProcessorCount=4', '-Djava.awt.headless=true'
+            mods { spartan_compat { source sourceSets.main } }
         }
-        server {
-            server()
-            gameDirectory = project.file('run-server')
-            programArgument '--nogui'
+        client {
+            workingDirectory project.file('run-client-check')
         }
         gameTestServer {
-            type = "gameTestServer"
-            gameDirectory = project.file(project.findProperty('gameTestDir') ?: 'run-gametest')
-            jvmArgument '-XX:ActiveProcessorCount=4'
-            systemProperty 'neoforge.enabledGameTestNamespaces', 'spartan_compat_gametest'
-        }
-        configureEach {
-            logLevel = org.slf4j.event.Level.INFO
-            jvmArgument '-Xmx3G'
-        }
-    }
-    mods {
-        "${mod_id}" {
-            sourceSet(sourceSets.main)
-        }
-        spartan_compat_gametest {
-            sourceSet(sourceSets.gametest)
+            workingDirectory project.file(project.findProperty('gameTestDir') ?: 'run-gametest')
+            property 'forge.enabledGameTestNamespaces', 'spartan_compat_gametest'
+            mods { spartan_compat_gametest { source sourceSets.gametest } }
         }
     }
 }
-neoForge.addModdingDependenciesTo(sourceSets.gametest)
-
-neoForge.runs.client.loadedMods = [neoForge.mods.spartan_compat, neoForge.mods.spartan_compat_gametest]
-neoForge.runs.server.loadedMods = [neoForge.mods.spartan_compat]
-neoForge.runs.gameTestServer.loadedMods = [neoForge.mods.spartan_compat, neoForge.mods.spartan_compat_gametest]
-
-var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
-    var replaceProperties = [
-            minecraft_version      : minecraft_version,
-            minecraft_version_range: minecraft_version_range,
-            neo_version            : neo_version,
-            neo_version_range      : neo_version_range,
-            loader_version_range   : loader_version_range,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_version            : mod_version,
-            mod_authors            : mod_authors,
-            mod_description        : mod_description,
-    ]
-    inputs.properties replaceProperties
-    expand replaceProperties
-    from "src/main/templates"
-    into "build/modMetadata"
+// Jars live in libs/ (not committed). -Pfull adds the optional mods to the dev runs.
+repositories {
+    flatDir { dirs 'libs', 'libs/full', 'libs/all' }
 }
-sourceSets.main.resources.srcDir generateModMetadata
-neoForge.ideSyncTask generateModMetadata
-
-tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    implementation fg.deobf('local:SpartanWeaponry:1.20.1-forge-3.2.1-all')
+    // Soft dependencies: only touched when the mod is loaded (ModList guards in SpartanCompat).
+    compileOnly fg.deobf('local:Botania:1.20.1-456-FORGE')
+    compileOnly fg.deobf('local:Psi:1.20.1-102')
+    if (project.hasProperty('full')) {
+        runtimeOnly fg.deobf('local:Botania:1.20.1-456-FORGE')
+        runtimeOnly fg.deobf('local:Psi:1.20.1-102')
+        runtimeOnly fg.deobf('local:curios-forge:5.14.1+1.20.1')
+        runtimeOnly fg.deobf('local:twilightforest:1.20.1-4.3.2508-universal')
+        runtimeOnly fg.deobf('local:Aquaculture:1.20.1-2.5.7')
+        runtimeOnly fg.deobf('local:The_Undergarden:1.20.1-0.8.14')
+        runtimeOnly fg.deobf('local:deeperdarker-forge:1.20.1-1.3.3')
+        runtimeOnly fg.deobf('local:NaturesAura:39.4')
+        // libs/all: every other material mod, its dependencies and their former jar-in-jar libraries
+        // (nested jars extracted and stripped so they can be deobfed). KubeJS only with -PwithKubeJS.
+        fileTree('libs/all').matching { include '*.jar' }.files.sort { it.name }.each { f ->
+            def base = f.name - '.jar'
+            def kjs = base ==~ /(kubejs|rhino|architectury)-.*/
+            if (kjs && !project.hasProperty('withKubeJS')) return
+            def m = base =~ /^(.+?)-(\d.*)$/
+            if (!m.matches()) return
+            // plain Java libraries (no mods.toml, no Minecraft classes used, e.g. mclib, commonmark) are only
+            // visible to mods from minecraftLibrary; anything that touches Minecraft stays a runtime mod jar
+            def plain = new java.util.zip.ZipFile(f).withCloseable { z ->
+                z.getEntry('META-INF/mods.toml') == null && !z.entries().toList().any { e ->
+                    e.name.endsWith('.class') && new String(z.getInputStream(e).bytes, 'ISO-8859-1').contains('net/minecraft/')
+                }
+            }
+            def dep = fg.deobf("local:${m.group(1)}:${m.group(2)}")
+            if (plain) minecraftLibrary dep else runtimeOnly dep
+        }
+    }
 }
-
+// -PwithKubeJS: the GameTest run gets the check script that KubeJsChecks verifies; without it the script is removed.
+tasks.matching { it.name == 'runGameTestServer' }.configureEach {
+    doFirst {
+        def dir = project.file(project.findProperty('gameTestDir') ?: 'run-gametest')
+        if (project.hasProperty('withKubeJS')) {
+            project.copy { from 'src/gametest/kubejs'; into new File(dir, 'kubejs') }
+        } else {
+            project.delete(new File(dir, 'kubejs/server_scripts/sctest.js'))
+        }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+// mods.toml carries the plain mod version, so release tools read it from the jar.
+tasks.named('processResources', ProcessResources).configure {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/mods.toml') { expand(mod_version: mod_version) }
+}
 // Licence texts and credits ride inside the jar (Apache-2.0 and MIT both ask for it).
 tasks.named('jar', Jar).configure {
-    from('LICENSE') { into 'META-INF' }
-    from('NOTICE.md') { into 'META-INF' }
-    from('CREDITS.md') { into 'META-INF' }
+    from([file('LICENSE'), file('NOTICE.md'), file('CREDITS.md')]) { into 'META-INF' }
     from('licenses') { into 'META-INF/licenses' }
+    manifest {
+        attributes(['Implementation-Vendor': 'Oculifelis', 'Implementation-Version': project.version.toString()])
+    }
+    finalizedBy 'reobfJar'
+}
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("spartan_compat-1.20.1-${releaseVersion}.jar")
 }

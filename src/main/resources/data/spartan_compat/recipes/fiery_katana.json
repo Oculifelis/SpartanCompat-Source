@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:fiery_katana"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:katana",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/fiery"
+    },
+    "|": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    "  #",
+    " # ",
+    "|  "
+  ],
+  "result": {
+    "item": "spartan_compat:fiery_katana",
+    "count": 1
+  }
+}

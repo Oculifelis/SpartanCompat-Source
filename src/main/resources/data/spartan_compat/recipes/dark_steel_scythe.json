@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "scythe"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "enderio"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dark_steel_scythe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:scythe",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "## ",
+    "  #",
+    " / "
+  ],
+  "result": {
+    "item": "spartan_compat:dark_steel_scythe",
+    "count": 1
+  }
+}

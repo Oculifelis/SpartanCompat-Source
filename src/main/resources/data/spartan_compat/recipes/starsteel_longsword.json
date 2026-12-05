@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "quiverfall"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "quiverfall:starsteel_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:starsteel_longsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longsword",
+  "key": {
+    "#": {
+      "item": "quiverfall:starsteel_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:starsteel_longsword",
+    "count": 1
+  }
+}

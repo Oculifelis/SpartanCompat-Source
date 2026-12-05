@@ -1,5 +1,5 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/throwing_knife_throwing",
+  "parent": "spartanweaponry:item/base/throwing_knife_throwing",
   "textures": {
     "layer0": "spartan_compat:item/ignitium_throwing_knife"
   }

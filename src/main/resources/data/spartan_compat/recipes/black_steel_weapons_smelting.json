@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cataclysm:black_steel_nugget"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "spartan_compat:black_steel_weapons"
+  },
+  "result": "cataclysm:black_steel_nugget",
+  "experience": 1.0,
+  "cookingtime": 200
+}

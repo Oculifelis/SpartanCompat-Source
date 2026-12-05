@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "quiverfall"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "quiverfall:starsteel_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:starsteel_lance"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:lance",
+  "key": {
+    "#": {
+      "item": "quiverfall:starsteel_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:starsteel_lance",
+    "count": 1
+  }
+}

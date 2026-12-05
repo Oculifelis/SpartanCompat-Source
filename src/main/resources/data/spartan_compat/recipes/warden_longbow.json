@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deeperdarker"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deeperdarker:warden_carapace"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:warden_longbow"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_longbow"
+  },
+  "addition": {
+    "item": "deeperdarker:warden_carapace"
+  },
+  "result": {
+    "item": "spartan_compat:warden_longbow"
+  }
+}

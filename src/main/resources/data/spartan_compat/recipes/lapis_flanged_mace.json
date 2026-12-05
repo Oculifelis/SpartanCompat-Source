@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismtools"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:lapis_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:flanged_mace",
+  "key": {
+    "#": {
+      "tag": "forge:gems/lapis"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " ##",
+    " /#",
+    "|  "
+  ],
+  "result": {
+    "item": "spartan_compat:lapis_flanged_mace",
+    "count": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:fiery_lance"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:lance",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/fiery"
+    },
+    "/": {
+      "item": "spartan_compat:blaze_pole"
+    },
+    "|": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    "  #",
+    "#/ ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:fiery_lance",
+    "count": 1
+  }
+}

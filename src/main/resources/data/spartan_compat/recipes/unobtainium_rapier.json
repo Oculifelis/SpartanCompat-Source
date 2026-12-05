@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "allthemodium:unobtainium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:unobtainium_rapier"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_rapier"
+  },
+  "addition": {
+    "item": "allthemodium:unobtainium_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:unobtainium_rapier"
+  }
+}

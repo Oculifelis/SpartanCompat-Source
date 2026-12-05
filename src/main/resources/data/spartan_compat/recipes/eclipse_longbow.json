@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "quiverfall"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "quiverfall:eclipse_shell"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:eclipse_longbow"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_longbow"
+  },
+  "addition": {
+    "item": "quiverfall:eclipse_shell"
+  },
+  "result": {
+    "item": "spartan_compat:eclipse_longbow"
+  }
+}

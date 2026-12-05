@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:knightmetal_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:dagger",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/knightmetal"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "#",
+    "|"
+  ],
+  "result": {
+    "item": "spartan_compat:knightmetal_dagger",
+    "count": 1
+  }
+}

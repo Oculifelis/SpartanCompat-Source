@@ -1,5 +1,5 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/javelin_throwing",
+  "parent": "spartanweaponry:item/base/javelin_throwing",
   "textures": {
     "layer0": "spartan_compat:item/pyro_spellweave_javelin"
   }

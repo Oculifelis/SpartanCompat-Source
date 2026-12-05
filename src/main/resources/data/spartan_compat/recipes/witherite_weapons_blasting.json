@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cataclysm:witherite_ingot"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "spartan_compat:witherite_weapons"
+  },
+  "result": "cataclysm:witherite_ingot",
+  "experience": 1.0,
+  "cookingtime": 100
+}

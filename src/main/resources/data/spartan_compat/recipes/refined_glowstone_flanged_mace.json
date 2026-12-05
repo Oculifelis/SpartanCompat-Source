@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismtools"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "mekanism:ingot_refined_glowstone"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:refined_glowstone_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:flanged_mace",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/refined_glowstone"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " ##",
+    " /#",
+    "|  "
+  ],
+  "result": {
+    "item": "spartan_compat:refined_glowstone_flanged_mace",
+    "count": 1
+  }
+}

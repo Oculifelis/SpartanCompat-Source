@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "caverns_and_chasms:necromium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:necromium_parrying_dagger"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:diamond_parrying_dagger"
+  },
+  "addition": {
+    "item": "caverns_and_chasms:necromium_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:necromium_parrying_dagger"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "occultism:iesnium_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/iesnium",
+      "required": false
+    }
+  ]
+}

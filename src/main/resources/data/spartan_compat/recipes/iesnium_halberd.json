@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "occultism"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "occultism:iesnium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iesnium_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:halberd",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iesnium"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "item": "spartan_compat:iesnium_halberd",
+    "count": 1
+  }
+}

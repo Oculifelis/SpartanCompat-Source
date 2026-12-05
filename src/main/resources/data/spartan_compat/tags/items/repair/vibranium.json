@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "allthemodium:vibranium_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/vibranium",
+      "required": false
+    }
+  ]
+}

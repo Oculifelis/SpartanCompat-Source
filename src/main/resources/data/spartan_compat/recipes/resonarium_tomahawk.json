@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deeperdarker"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deeperdarker:resonarium_plate"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:resonarium_tomahawk"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:tomahawk",
+  "key": {
+    "#": {
+      "item": "deeperdarker:resonarium_plate"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "|#",
+    " #"
+  ],
+  "result": {
+    "item": "spartan_compat:resonarium_tomahawk",
+    "count": 1
+  }
+}

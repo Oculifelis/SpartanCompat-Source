@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ars_nouveau:source_gem"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:source_gem_longsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longsword",
+  "key": {
+    "#": {
+      "item": "ars_nouveau:source_gem"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:source_gem_longsword",
+    "count": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "traveloptics"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "traveloptics:tectonic_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:tectonic_tomahawk"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_tomahawk"
+  },
+  "addition": {
+    "item": "traveloptics:tectonic_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:tectonic_tomahawk"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "saber"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "l2complements"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "l2complements:totemic_gold_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:totemic_gold_saber"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:saber",
+  "key": {
+    "#": {
+      "item": "l2complements:totemic_gold_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    " #",
+    "#|"
+  ],
+  "result": {
+    "item": "spartan_compat:totemic_gold_saber",
+    "count": 1
+  }
+}

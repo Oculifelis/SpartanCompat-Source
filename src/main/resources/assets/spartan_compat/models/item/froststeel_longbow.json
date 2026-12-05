@@ -1,24 +1,24 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/longbow",
+  "parent": "spartanweaponry:item/base/longbow",
   "overrides": [
     {
       "model": "spartan_compat:item/froststeel_longbow_pulling_0",
       "predicate": {
-        "spartan_weaponry_unofficial:pulling": 1.0
+        "spartanweaponry:pulling": 1.0
       }
     },
     {
       "model": "spartan_compat:item/froststeel_longbow_pulling_1",
       "predicate": {
-        "spartan_weaponry_unofficial:pull": 0.65,
-        "spartan_weaponry_unofficial:pulling": 1.0
+        "spartanweaponry:pull": 0.65,
+        "spartanweaponry:pulling": 1.0
       }
     },
     {
       "model": "spartan_compat:item/froststeel_longbow_pulling_2",
       "predicate": {
-        "spartan_weaponry_unofficial:pull": 0.9,
-        "spartan_weaponry_unofficial:pulling": 1.0
+        "spartanweaponry:pull": 0.9,
+        "spartanweaponry:pulling": 1.0
       }
     }
   ],

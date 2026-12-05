@@ -49,16 +49,5 @@
   "empowered_hit_fe": 500,
   "empowered_hit_damage": 1,
   "empowered_fe_per_durability": 250,
-  "concentration_reset_ticks": 100,
-  "tidal_attack_speed": 0.2,
-  "overclock_reset_ticks": 60,
-  "overclock_max_stacks": 5,
-  "overclock_speed_per_stack": 0.06,
-  "overclock_knockback": 0.5,
-  "heat_sink_max_heat": 5,
-  "heat_sink_reset_ticks": 100,
-  "heat_sink_fire_damage": 4,
-  "heat_sink_fire_seconds": 4,
-  "echo_strike_fraction": 0.4,
-  "void_edge_bonus": 0.5
+  "tidal_attack_speed": 0.2
 }

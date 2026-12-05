@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "elementus:anthektite_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/anthektite",
+      "required": false
+    }
+  ]
+}

@@ -7,34 +7,34 @@ import dev.oculifelis.spartancompat.content.CompatItems;
 import dev.oculifelis.spartancompat.trait.CompatTraits;
 import dev.oculifelis.spartancompat.trait.SourceTraits;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffects;
+import dev.oculifelis.spartancompat.content.CompatEvents;
+import dev.oculifelis.spartancompat.content.WeaponKind;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.Attribute;
-import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.monster.Zombie;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.level.GameType;
-import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.neoforge.gametest.GameTestHolder;
-import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import org.xiyu.spartanweaponryunofficial.api.SpartanWeaponryAPI.WeaponItemType;
-import org.xiyu.spartanweaponryunofficial.api.WeaponMaterial;
-import org.xiyu.spartanweaponryunofficial.api.trait.IMeleeTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait;
+import net.minecraftforge.common.ForgeMod;
+import net.minecraftforge.common.capabilities.ForgeCapabilities;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.gametest.GameTestHolder;
+import net.minecraftforge.gametest.PrefixGameTestTemplate;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+import com.oblivioussp.spartanweaponry.api.WeaponMaterial;
+import com.oblivioussp.spartanweaponry.api.trait.IMeleeTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.WeaponTrait;
 
-/** One test per wave 3 trait (Botania, Ender IO, Psi, Eternal Starlight, Nature's Aura, L2 Complements). */
+/** One test per wave 3 trait (Botania, Ender IO, Psi, Nature's Aura, L2 Complements). */
 @GameTestHolder(SpartanCompatGameTestMod.ID)
 @PrefixGameTestTemplate(false)
 public final class SourceTraitTests {
@@ -43,7 +43,7 @@ public final class SourceTraitTests {
     private static final BlockPos A = new BlockPos(2, 2, 2), B = new BlockPos(4, 2, 2), C = new BlockPos(4, 2, 3);
 
     static ItemStack weapon(GameTestHelper helper, String material) {
-        Item item = BuiltInRegistries.ITEM.get(SpartanCompat.id(CompatItems.itemId(material, WeaponItemType.LONGSWORD)));
+        Item item = BuiltInRegistries.ITEM.get(SpartanCompat.id(CompatItems.itemId(material, WeaponKind.LONGSWORD)));
         helper.assertTrue(item != Items.AIR, material + " longsword not registered");
         return new ItemStack(item);
     }
@@ -54,16 +54,16 @@ public final class SourceTraitTests {
         return m;
     }
 
-    static IMeleeTraitCallback melee(DeferredHolder<WeaponTrait, WeaponTrait> t) {
+    static IMeleeTraitCallback melee(RegistryObject<WeaponTrait> t) {
         return t.get().getMeleeCallback().orElseThrow();
     }
 
-    static void assertCarries(GameTestHelper helper, String material, DeferredHolder<WeaponTrait, WeaponTrait> trait) {
+    static void assertCarries(GameTestHelper helper, String material, RegistryObject<WeaponTrait> trait) {
         helper.assertTrue(CompatTraits.has(weapon(helper, material), trait), material + " lacks " + trait.getId());
     }
 
-    static boolean hasModifier(ItemStack stack, Holder<Attribute> attribute) {
-        return stack.getAttributeModifiers().modifiers().stream().anyMatch(e -> e.attribute().equals(attribute));
+    static boolean hasModifier(ItemStack stack, Attribute attribute) {
+        return stack.getAttributeModifiers(EquipmentSlot.MAINHAND).containsKey(attribute);
     }
 
     static Zombie zombie(GameTestHelper helper, BlockPos pos) {
@@ -71,7 +71,9 @@ public final class SourceTraitTests {
     }
 
     static Player player(GameTestHelper helper, ItemStack held) {
-        Player p = helper.makeMockPlayer(GameType.SURVIVAL);
+        // A survival server player (Forge's fake player), like the 1.21.1 test's survival mock player.
+        Player p = net.minecraftforge.common.util.FakePlayerFactory.get(helper.getLevel(),
+                new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(), "sc_test"));
         var v = helper.absoluteVec(net.minecraft.world.phys.Vec3.atBottomCenterOf(new BlockPos(3, 2, 2)));
         p.moveTo(v.x, v.y, v.z, 0, 0);
         p.setItemSlot(EquipmentSlot.MAINHAND, held);
@@ -83,40 +85,10 @@ public final class SourceTraitTests {
     public static void manaRepair(GameTestHelper helper) {
         for (String m : new String[]{"manasteel", "elementium", "terrasteel"}) assertCarries(helper, m, SourceTraits.MANA_REPAIR);
         if (ModList.get().isLoaded("botania")) {
-            var type = BuiltInRegistries.DATA_COMPONENT_TYPE.get(ResourceLocation.parse("botania:mana_repair"));
-            // Botania 455 and older have no such component; legacyManaRepair covers those.
-            if (dev.oculifelis.spartancompat.compat.BotaniaCompat.HAS_REPAIR_COMPONENT) {
-                helper.assertTrue(type != null, "botania:mana_repair component missing");
-                for (String m : new String[]{"manasteel", "elementium", "terrasteel"})
-                    helper.assertTrue(weapon(helper, m).has(type), m + " has no mana repair component");
-            }
+            helper.assertTrue(BotaniaChecks.manaPerDamage(weapon(helper, "manasteel")) == 60
+                    && BotaniaChecks.manaPerDamage(weapon(helper, "elementium")) == 60
+                    && BotaniaChecks.manaPerDamage(weapon(helper, "terrasteel")) == 100, "mana repair costs differ from Botania's tools");
         }
-        helper.succeed();
-    }
-
-    /** Botania without the MANA_REPAIR component: damaged weapons mend from a mana tablet each player tick. */
-    @GameTest(template = "arena")
-    public static void legacyManaRepair(GameTestHelper helper) {
-        if (!ModList.get().isLoaded("botania") || dev.oculifelis.spartancompat.compat.BotaniaCompat.HAS_REPAIR_COMPONENT) {
-            helper.succeed();
-            return;
-        }
-        ItemStack mana = weapon(helper, "manasteel"), terra = weapon(helper, "terrasteel");
-        mana.setDamageValue(mana.getMaxDamage() - 1);
-        terra.setDamageValue(terra.getMaxDamage() - 1);
-        ItemStack tablet = BotaniaChecks.fullTablet();
-        Player p = player(helper, mana);
-        p.getInventory().setItem(1, terra);
-        p.getInventory().setItem(2, tablet);
-        int dm0 = mana.getDamageValue(), dt0 = terra.getDamageValue(), m0 = BotaniaChecks.mana(tablet);
-        for (int i = 0; i < 20; i++) BotaniaChecks.tick(p);
-        int dm1 = mana.getDamageValue(), dt1 = terra.getDamageValue(), m1 = BotaniaChecks.mana(tablet);
-        org.slf4j.LoggerFactory.getLogger("spartan_compat_gametest").info(
-                "legacyManaRepair: manasteel damage {} -> {} (max {}), terrasteel damage {} -> {} (max {}), tablet mana {} -> {}",
-                dm0, dm1, mana.getMaxDamage(), dt0, dt1, terra.getMaxDamage(), m0, m1);
-        helper.assertTrue(dm1 == dm0 - 20, "manasteel mended " + (dm0 - dm1) + " not 20");
-        helper.assertTrue(dt1 == dt0 - 20, "terrasteel mended " + (dt0 - dt1) + " not 20");
-        helper.assertTrue(m0 - m1 == 20 * (120 + 200), "tablet lost " + (m0 - m1) + " mana, expected 6400");
         helper.succeed();
     }
 
@@ -124,14 +96,14 @@ public final class SourceTraitTests {
     public static void pixieAffinity(GameTestHelper helper) {
         assertCarries(helper, "elementium", SourceTraits.PIXIE_AFFINITY);
         helper.assertTrue(SourceTraits.PIXIE_AFFINITY.get().getMagnitude() == 0.05f, "pixie chance not 5%");
-        BuiltInRegistries.ATTRIBUTE.getHolder(ResourceLocation.parse("botania:pixie_spawn_chance")).ifPresent(h ->
-                helper.assertTrue(hasModifier(weapon(helper, "elementium"), h), "elementium lacks the pixie modifier"));
+        Attribute pixie = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation("botania", "pixie_spawn_chance"));
+        if (pixie != null) helper.assertTrue(hasModifier(weapon(helper, "elementium"), pixie), "elementium lacks the pixie modifier");
         helper.succeed();
     }
 
     @GameTest(template = "arena")
     public static void terraBeam(GameTestHelper helper) {
-        // Terrasteel keeps mana repair only, no beam
+        // 2026-11-13: terrasteel keeps mana repair only, no beam
         helper.assertFalse(CompatTraits.has(weapon(helper, "terrasteel"), SourceTraits.TERRA_BEAM), "terrasteel still has the beam");
         if (!ModList.get().isLoaded("botania")) { helper.succeed(); return; }
         Player p = player(helper, weapon(helper, "terrasteel"));
@@ -153,8 +125,8 @@ public final class SourceTraitTests {
     public static void empowered(GameTestHelper helper) {
         ItemStack stack = weapon(helper, "dark_steel");
         helper.assertTrue(CompatTraits.has(stack, SourceTraits.EMPOWERED), "dark steel not empowered");
-        helper.assertTrue(stack.getCapability(Capabilities.EnergyStorage.ITEM) != null, "no energy capability");
-        var energy = stack.getCapability(Capabilities.EnergyStorage.ITEM);
+        var energy = stack.getCapability(ForgeCapabilities.ENERGY).resolve().orElse(null);
+        helper.assertTrue(energy != null, "no energy capability");
         helper.assertTrue(energy.receiveEnergy(1000, false) == 1000, "could not charge");
         var cb = SourceTraits.EMPOWERED.get().getGenericCallback().orElseThrow();
         Zombie z = zombie(helper, A);
@@ -180,68 +152,6 @@ public final class SourceTraitTests {
             String problem = PsiChecks.sockets(weapon(helper, "psimetal"));
             helper.assertTrue(problem == null, problem);
         }
-        helper.succeed();
-    }
-
-    // ---- Eternal Starlight ----
-    @GameTest(template = "arena")
-    public static void concentration(GameTestHelper helper) {
-        assertCarries(helper, "flowglaze", SourceTraits.CONCENTRATION);
-        Zombie attacker = zombie(helper, A), target = zombie(helper, B);
-        DamageSource src = helper.getLevel().damageSources().mobAttack(attacker);
-        WeaponMaterial m = mat(helper, "flowglaze");
-        float last = 0;
-        for (int i = 0; i < 5; i++) last = melee(SourceTraits.CONCENTRATION).modifyDamageDealt(m, 4f, src, attacker, target);
-        helper.assertTrue(last == 5f, "fifth hit on one target gave " + last + ", not 5");
-        float other = melee(SourceTraits.CONCENTRATION).modifyDamageDealt(m, 4f, src, attacker, zombie(helper, C));
-        helper.assertTrue(other == 4f, "focus carried to a new target");
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void frostbite(GameTestHelper helper) {
-        assertCarries(helper, "glacite", SourceTraits.FROSTBITE);
-        Zombie z = zombie(helper, A);
-        melee(SourceTraits.FROSTBITE).onHitEntity(mat(helper, "glacite"), ItemStack.EMPTY, z, z, null);
-        helper.assertTrue(z.getTicksFrozen() == 80, "frozen ticks " + z.getTicksFrozen());
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void malaritePoison(GameTestHelper helper) {
-        assertCarries(helper, "malarite", SourceTraits.MALARITE_POISON);
-        Zombie z = zombie(helper, A);
-        var cow = helper.spawnWithNoFreeWill(EntityType.COW, B);
-        melee(SourceTraits.MALARITE_POISON).onHitEntity(mat(helper, "malarite"), ItemStack.EMPTY, cow, z, null);
-        var e = cow.getEffect(MobEffects.POISON);
-        helper.assertTrue(e != null && e.getDuration() <= 60, "no poison: " + e);
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void starfire(GameTestHelper helper) {
-        assertCarries(helper, "starfire", SourceTraits.STARFIRE);
-        var cow = helper.spawnWithNoFreeWill(EntityType.COW, A);
-        melee(SourceTraits.STARFIRE).onHitEntity(mat(helper, "starfire"), ItemStack.EMPTY, cow, cow, null);
-        var effect = BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.parse("eternal_starlight:starfire"));
-        if (effect.isPresent()) helper.assertTrue(cow.hasEffect(effect.get()), "no starfire effect");
-        else helper.assertTrue(cow.getRemainingFireTicks() > 0, "not burning without Eternal Starlight");
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void scorching(GameTestHelper helper) {
-        assertCarries(helper, "thermal_springstone", SourceTraits.SCORCHING);
-        var cow = helper.spawnWithNoFreeWill(EntityType.COW, A);
-        melee(SourceTraits.SCORCHING).onHitEntity(mat(helper, "thermal_springstone"), ItemStack.EMPTY, cow, cow, null);
-        helper.assertTrue(cow.getRemainingFireTicks() >= 200, "fire ticks " + cow.getRemainingFireTicks());
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void unrealiumHeft(GameTestHelper helper) {
-        assertCarries(helper, "unrealium", SourceTraits.UNREALIUM_HEFT);
-        helper.assertTrue(hasModifier(weapon(helper, "unrealium"), Attributes.ATTACK_KNOCKBACK), "no knockback modifier");
         helper.succeed();
     }
 
@@ -314,7 +224,7 @@ public final class SourceTraitTests {
         ItemStack stack = weapon(helper, "shulkerate");
         helper.assertTrue(CompatTraits.has(stack, SourceTraits.SHULKER_REACH), "shulkerate lacks reach");
         helper.assertTrue(SourceTraits.SHULKER_REACH.get().getGenericCallback().orElseThrow().onDamageItem(stack, zombie(helper, A), 5) == 1, "wear not capped at 1");
-        helper.assertTrue(hasModifier(stack, Attributes.ENTITY_INTERACTION_RANGE) && hasModifier(stack, Attributes.BLOCK_INTERACTION_RANGE), "no reach modifiers");
+        helper.assertTrue(hasModifier(stack, ForgeMod.ENTITY_REACH.get()) && hasModifier(stack, ForgeMod.BLOCK_REACH.get()), "no reach modifiers");
         helper.succeed();
     }
 
@@ -323,7 +233,8 @@ public final class SourceTraitTests {
         ItemStack stack = weapon(helper, "eternium");
         helper.assertTrue(CompatTraits.has(stack, SourceTraits.ETERNIUM), "eternium lacks its trait");
         helper.assertTrue(SourceTraits.ETERNIUM.get().getGenericCallback().orElseThrow().onDamageItem(stack, zombie(helper, A), 5) == 0, "eternium took wear");
-        helper.assertTrue(stack.has(net.minecraft.core.component.DataComponents.UNBREAKABLE), "eternium not unbreakable");
+        CompatEvents.applyMaterialFlags(stack);
+        helper.assertTrue(stack.hasTag() && stack.getTag().getBoolean("Unbreakable"), "eternium not unbreakable");
         helper.succeed();
     }
 }

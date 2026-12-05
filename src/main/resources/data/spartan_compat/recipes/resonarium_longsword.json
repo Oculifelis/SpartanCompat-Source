@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deeperdarker"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deeperdarker:resonarium_plate"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:resonarium_longsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longsword",
+  "key": {
+    "#": {
+      "item": "deeperdarker:resonarium_plate"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:resonarium_longsword",
+    "count": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ae2"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ae2:certus_quartz_crystal"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:certus_quartz_greatsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:greatsword",
+  "key": {
+    "#": {
+      "tag": "forge:gems/certus_quartz"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:certus_quartz_greatsword",
+    "count": 1
+  }
+}

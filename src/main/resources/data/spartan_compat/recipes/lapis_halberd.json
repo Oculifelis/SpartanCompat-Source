@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismtools"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:lapis_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:halberd",
+  "key": {
+    "#": {
+      "tag": "forge:gems/lapis"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "item": "spartan_compat:lapis_halberd",
+    "count": 1
+  }
+}

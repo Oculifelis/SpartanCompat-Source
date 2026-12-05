@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "twilightforest:fiery_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/fiery",
+      "required": false
+    }
+  ]
+}

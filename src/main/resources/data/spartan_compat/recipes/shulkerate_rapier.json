@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "l2complements"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "l2complements:shulkerate_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shulkerate_rapier"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:rapier",
+  "key": {
+    "#": {
+      "item": "l2complements:shulkerate_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:shulkerate_rapier",
+    "count": 1
+  }
+}

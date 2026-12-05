@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:ancient_metal_greatsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:greatsword",
+  "key": {
+    "#": {
+      "item": "cataclysm:ancient_metal_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:ancient_metal_greatsword",
+    "count": 1
+  }
+}

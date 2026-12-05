@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "allthemodium:unobtainium_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/unobtainium",
+      "required": false
+    }
+  ]
+}

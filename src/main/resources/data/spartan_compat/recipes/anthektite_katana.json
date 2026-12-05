@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "elementus"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "elementus:anthektite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:anthektite_katana"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "elementus:atelis_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_katana"
+  },
+  "addition": {
+    "item": "elementus:anthektite_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:anthektite_katana"
+  }
+}

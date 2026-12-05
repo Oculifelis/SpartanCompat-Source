@@ -1,17 +1,17 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/javelin",
+  "parent": "spartanweaponry:item/base/javelin",
   "overrides": [
     {
       "model": "spartan_compat:item/totemic_gold_javelin_throwing",
       "predicate": {
-        "spartan_weaponry_unofficial:empty": 0.0,
-        "spartan_weaponry_unofficial:throwing": 1.0
+        "spartanweaponry:empty": 0.0,
+        "spartanweaponry:throwing": 1.0
       }
     },
     {
-      "model": "spartan_weaponry_unofficial:item/base/javelin_empty",
+      "model": "spartanweaponry:item/base/javelin_empty",
       "predicate": {
-        "spartan_weaponry_unofficial:empty": 1.0
+        "spartanweaponry:empty": 1.0
       }
     }
   ],

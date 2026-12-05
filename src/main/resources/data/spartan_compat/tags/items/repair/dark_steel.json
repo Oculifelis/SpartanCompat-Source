@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "enderio:dark_steel_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/dark_steel",
+      "required": false
+    }
+  ]
+}

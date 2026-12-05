@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "forbidden_arcanus:dragon_scale"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:draco_arcanus_parrying_dagger"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_parrying_dagger"
+  },
+  "addition": {
+    "item": "forbidden_arcanus:dragon_scale"
+  },
+  "result": {
+    "item": "spartan_compat:draco_arcanus_parrying_dagger"
+  }
+}

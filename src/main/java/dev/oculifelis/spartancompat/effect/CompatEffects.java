@@ -2,41 +2,44 @@ package dev.oculifelis.spartancompat.effect;
 
 import dev.oculifelis.spartancompat.SpartanCompat;
 import dev.oculifelis.spartancompat.config.TraitConfig;
-import net.minecraft.core.registries.Registries;
+import java.util.List;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.registries.DeferredRegister;
+import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
 
 public final class CompatEffects {
-    public static final DeferredRegister<MobEffect> EFFECTS = DeferredRegister.create(Registries.MOB_EFFECT, SpartanCompat.MOD_ID);
+    public static final DeferredRegister<MobEffect> EFFECTS = DeferredRegister.create(ForgeRegistries.MOB_EFFECTS, SpartanCompat.MOD_ID);
 
-    public static final DeferredHolder<MobEffect, MobEffect> BLAZING_BRAND = EFFECTS.register("blazing_brand",
+    public static final RegistryObject<MobEffect> BLAZING_BRAND = EFFECTS.register("blazing_brand",
             () -> new CompatEffect(MobEffectCategory.HARMFUL, 0xF2A23A)
-                    .addAttributeModifier(Attributes.ARMOR, SpartanCompat.id("effect.blazing_brand"),
-                            -TraitConfig.number("blazing_brand_armor_fraction"), AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
-                    .addAttributeModifier(Attributes.ARMOR_TOUGHNESS, SpartanCompat.id("effect.blazing_brand_toughness"),
-                            -TraitConfig.number("blazing_brand_toughness_fraction"), AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
+                    .addAttributeModifier(Attributes.ARMOR, "5d0a1c0e-6a51-4f43-9a8e-2b1f1b6a0c01",
+                            -TraitConfig.number("blazing_brand_armor_fraction"), AttributeModifier.Operation.MULTIPLY_TOTAL)
+                    .addAttributeModifier(Attributes.ARMOR_TOUGHNESS, "5d0a1c0e-6a51-4f43-9a8e-2b1f1b6a0c02",
+                            -TraitConfig.number("blazing_brand_toughness_fraction"), AttributeModifier.Operation.MULTIPLY_TOTAL));
 
     // Rage only affects Cursium damage through its trait, not every item the wielder holds.
-    public static final DeferredHolder<MobEffect, MobEffect> ACCURSED_RAGE = EFFECTS.register("accursed_rage",
+    public static final RegistryObject<MobEffect> ACCURSED_RAGE = EFFECTS.register("accursed_rage",
             () -> new CompatEffect(MobEffectCategory.BENEFICIAL, 0x39D2B2));
-    public static final DeferredHolder<MobEffect, MobEffect> PULSE_CHARGE = EFFECTS.register("pulse_charge",
+    public static final RegistryObject<MobEffect> PULSE_CHARGE = EFFECTS.register("pulse_charge",
             () -> new CompatEffect(MobEffectCategory.BENEFICIAL, 0xAE2334));
-    public static final DeferredHolder<MobEffect, MobEffect> PULSE_COOLDOWN = EFFECTS.register("pulse_cooldown",
+    public static final RegistryObject<MobEffect> PULSE_COOLDOWN = EFFECTS.register("pulse_cooldown",
             () -> new CompatEffect(MobEffectCategory.NEUTRAL, 0x575757) {
                 @Override
-                public void fillEffectCures(java.util.Set<net.neoforged.neoforge.common.EffectCure> cures,
-                                            net.minecraft.world.effect.MobEffectInstance instance) {}
+                public List<ItemStack> getCurativeItems() {
+                    return new java.util.ArrayList<>();
+                }
             });
-    public static final DeferredHolder<MobEffect, MobEffect> STUN = EFFECTS.register("stun",
+    public static final RegistryObject<MobEffect> STUN = EFFECTS.register("stun",
             () -> new CompatEffect(MobEffectCategory.HARMFUL, 0x575757)
-                    .addAttributeModifier(Attributes.MOVEMENT_SPEED, SpartanCompat.id("effect.stun_movement"), -1,
-                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
-                    .addAttributeModifier(Attributes.ATTACK_SPEED, SpartanCompat.id("effect.stun_attack"), -1,
-                            AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
+                    .addAttributeModifier(Attributes.MOVEMENT_SPEED, "5d0a1c0e-6a51-4f43-9a8e-2b1f1b6a0c03", -1,
+                            AttributeModifier.Operation.MULTIPLY_TOTAL)
+                    .addAttributeModifier(Attributes.ATTACK_SPEED, "5d0a1c0e-6a51-4f43-9a8e-2b1f1b6a0c04", -1,
+                            AttributeModifier.Operation.MULTIPLY_TOTAL));
 
     private CompatEffects() {}
 

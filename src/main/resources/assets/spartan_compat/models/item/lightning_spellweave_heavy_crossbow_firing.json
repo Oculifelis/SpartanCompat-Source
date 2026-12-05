@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/heavy_crossbow_firing",
+  "textures": {
+    "layer0": "spartan_compat:item/lightning_spellweave_heavy_crossbow_loaded"
+  }
+}

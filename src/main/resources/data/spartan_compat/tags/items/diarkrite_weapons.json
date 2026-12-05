@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "spartan_compat:diarkrite_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diarkrite_scythe",
+      "required": false
+    }
+  ]
+}

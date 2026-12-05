@@ -6,10 +6,8 @@ import dev.oculifelis.spartancompat.content.CompatItems;
 import dev.oculifelis.spartancompat.content.TwilightEnchantments;
 import dev.oculifelis.spartancompat.effect.CompatEffects;
 import dev.oculifelis.spartancompat.trait.CompatTraits;
-import java.util.Map;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.ResourceLocation;
@@ -19,25 +17,25 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.SimpleContainer;
+import net.minecraft.world.inventory.TransientCraftingContainer;
 import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraft.world.item.crafting.ShapelessRecipe;
-import net.minecraft.world.item.crafting.SmithingRecipeInput;
 import net.minecraft.world.item.crafting.SmithingTransformRecipe;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
-import net.neoforged.neoforge.gametest.GameTestHolder;
-import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
-import org.xiyu.spartanweaponryunofficial.api.SpartanWeaponryAPI.WeaponItemType;
-import org.xiyu.spartanweaponryunofficial.util.WeaponType;
+import dev.oculifelis.spartancompat.content.WeaponKind;
+import net.minecraftforge.gametest.GameTestHolder;
+import net.minecraftforge.gametest.PrefixGameTestTemplate;
+import net.minecraftforge.registries.ForgeRegistries;
 
 @GameTestHolder(SpartanCompatGameTestMod.ID)
 @PrefixGameTestTemplate(false)
 public final class ParityTests {
     private ParityTests() {}
 
-    private static final class ThrownProbe extends org.xiyu.spartanweaponryunofficial.entity.projectile.ThrowingWeaponEntity {
+    private static final class ThrownProbe extends com.oblivioussp.spartanweaponry.entity.projectile.ThrowingWeaponEntity {
         ThrownProbe(net.minecraft.world.entity.LivingEntity owner, ItemStack stack) {
-            super(org.xiyu.spartanweaponryunofficial.init.ModEntities.THROWING_WEAPON.get(), owner, owner.level(), stack);
+            super(com.oblivioussp.spartanweaponry.init.ModEntities.THROWING_WEAPON.get(), owner, owner.level());
             setWeapon(stack);
             setBaseDamage(4);
         }
@@ -78,8 +76,7 @@ public final class ParityTests {
         if (material == null) { h.succeed(); return; }
         var attacker = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(2, 2, 2));
         var target = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(4, 2, 2));
-        var arrow = new net.minecraft.world.entity.projectile.Arrow(h.getLevel(), attacker,
-                new ItemStack(Items.ARROW), new ItemStack(Items.BOW));
+        var arrow = new net.minecraft.world.entity.projectile.Arrow(h.getLevel(), attacker);
         CompatTraits.NUMBING.get().getRangedCallback().orElseThrow().onProjectileSpawn(material, arrow);
         attacker.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(Items.STICK));
         target.hurt(h.getLevel().damageSources().arrow(arrow, attacker), 4);
@@ -91,29 +88,29 @@ public final class ParityTests {
 
     @GameTest(template = "arena")
     public static void enchantmentPackages(GameTestHelper h) {
-        var registry = h.getLevel().registryAccess().registryOrThrow(Registries.ENCHANTMENT);
         for (String material : new String[]{"ironwood", "steeleaf"}) {
             if (!CompatItems.MATERIALS.containsKey(material)) continue;
             var keys = material.equals("ironwood")
-                    ? new String[]{"minecraft:knockback", "minecraft:fortune", "spartan_weaponry_unofficial:propel", "minecraft:punch"}
-                    : new String[]{"minecraft:looting", "minecraft:efficiency", "spartan_weaponry_unofficial:lucky_throw", "minecraft:quick_charge"};
-            for (WeaponItemType type : WeaponItemType.values()) {
+                    ? new String[]{"minecraft:knockback", "minecraft:fortune", "spartanweaponry:propel", "minecraft:punch"}
+                    : new String[]{"minecraft:looting", "minecraft:efficiency", "spartanweaponry:lucky_throw", "minecraft:quick_charge"};
+            for (WeaponKind type : WeaponKind.values()) {
                 ItemStack stack = new ItemStack(BuiltInRegistries.ITEM.get(SpartanCompat.id(CompatItems.itemId(material, type))));
-                TwilightEnchantments.initialize(stack, h.getLevel().registryAccess());
+                TwilightEnchantments.initialize(stack);
                 int supported = 0;
                 for (String key : keys) {
-                    var enchantment = registry.getHolder(ResourceLocation.parse(key)).orElseThrow();
-                    if (!enchantment.value().isSupportedItem(stack)) continue;
+                    var enchantment = ForgeRegistries.ENCHANTMENTS.getValue(new ResourceLocation(key));
+                    h.assertTrue(enchantment != null, "missing enchantment " + key);
+                    if (!enchantment.canEnchant(stack)) continue;
                     supported++;
                     h.assertTrue(EnchantmentHelper.getItemEnchantmentLevel(enchantment, stack) == (material.equals("ironwood") ? 1 : 2),
                             material + " " + type + " missing " + key);
                 }
-                boolean noApplicableEnchantment = material.equals("ironwood") && type == WeaponItemType.HEAVY_CROSSBOW
-                        || material.equals("steeleaf") && type == WeaponItemType.LONGBOW;
+                boolean noApplicableEnchantment = material.equals("ironwood") && type == WeaponKind.HEAVY_CROSSBOW
+                        || material.equals("steeleaf") && type == WeaponKind.LONGBOW;
                 h.assertTrue(supported > 0 || noApplicableEnchantment, "No package enchantment supports " + material + " " + type);
-                EnchantmentHelper.updateEnchantments(stack, mutable -> mutable.removeIf(e -> true));
-                TwilightEnchantments.initialize(stack, h.getLevel().registryAccess());
-                h.assertTrue(stack.getEnchantments().isEmpty(), "Grindstone removal did not persist");
+                EnchantmentHelper.setEnchantments(java.util.Map.of(), stack);
+                TwilightEnchantments.initialize(stack);
+                h.assertTrue(EnchantmentHelper.getEnchantments(stack).isEmpty(), "Grindstone removal did not persist");
             }
         }
         h.succeed();
@@ -125,7 +122,7 @@ public final class ParityTests {
         var target = h.spawnWithNoFreeWill(EntityType.HUSK, new BlockPos(4, 2, 2));
         var material = CompatItems.MATERIALS.values().iterator().next();
         var source = h.getLevel().damageSources().mobAttack(attacker);
-        for (var trait : new org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait[]{
+        for (var trait : new com.oblivioussp.spartanweaponry.api.trait.WeaponTrait[]{
                 CompatTraits.NUMBING.get(), CompatTraits.IGNITE.get(), CompatTraits.ARMORED_DAMAGE_BONUS.get(),
                 CompatTraits.BLAZING_BRAND.get(), CompatTraits.ACCURSED_RAGE.get(), CompatTraits.MECHA_SMITE.get(), CompatTraits.MECHA_PULSE.get()}) {
             h.assertTrue(trait.isMeleeTrait() && trait.isRangedTrait() && trait.isThrowingTrait(), trait + " not universal");
@@ -137,15 +134,15 @@ public final class ParityTests {
         attacker.getRandom().setSeed(0); // first roll is below 0.75
         attacker.setHealth(5);
         brand.modifyDamageDealt(material, 5, source, attacker, target);
-        var effect = target.getEffect(CompatEffects.BLAZING_BRAND);
+        var effect = target.getEffect(CompatEffects.BLAZING_BRAND.get());
         h.assertTrue(effect != null && effect.getDuration() == 240 && effect.getAmplifier() == 0, "Brand default differs from checked source");
         h.assertTrue(Math.abs(attacker.getHealth() - 6.25f) < 0.001, "Brand healing is not per stack");
         double attackBeforeRage = attacker.getAttributeValue(Attributes.ATTACK_DAMAGE);
         var rage = CompatTraits.ACCURSED_RAGE.get().getMeleeCallback().orElseThrow();
         attacker.getRandom().setSeed(4096); // first roll is below 0.66
         float rageDamage = rage.modifyDamageDealt(material, 5, source, attacker, target);
-        h.assertTrue(attacker.hasEffect(CompatEffects.ACCURSED_RAGE) && rageDamage == 6, "Rage did not add weapon-specific damage");
-        h.assertTrue(attacker.getEffect(CompatEffects.ACCURSED_RAGE).getDuration() == 110, "Rage duration");
+        h.assertTrue(attacker.hasEffect(CompatEffects.ACCURSED_RAGE.get()) && rageDamage == 6, "Rage did not add weapon-specific damage");
+        h.assertTrue(attacker.getEffect(CompatEffects.ACCURSED_RAGE.get()).getDuration() == 110, "Rage duration");
         h.assertTrue(attacker.getAttributeValue(Attributes.ATTACK_DAMAGE) == attackBeforeRage, "Rage affects unrelated weapons");
         // Zombies resist regeneration; use a living animal to verify all Smite effects.
         var living = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(2, 2, 4));
@@ -164,44 +161,61 @@ public final class ParityTests {
             attacker.getRandom().setSeed(0);
             h.assertTrue(pulse.modifyDamageDealt(material, 5, source, attacker, target) == 5, "Pulse fired before ten charges");
         }
-        h.assertTrue(attacker.getEffect(CompatEffects.PULSE_CHARGE).getAmplifier() == 8, "Charge amplifier");
+        h.assertTrue(attacker.getEffect(CompatEffects.PULSE_CHARGE.get()).getAmplifier() == 8, "Charge amplifier");
         attacker.getRandom().setSeed(0);
         h.assertTrue(pulse.modifyDamageDealt(material, 5, source, attacker, target) == 9, "Pulse damage");
-        h.assertTrue(attacker.hasEffect(CompatEffects.PULSE_COOLDOWN) && !attacker.hasEffect(CompatEffects.PULSE_CHARGE), "Pulse reset and cooldown");
-        h.assertTrue(attacker.getEffect(CompatEffects.PULSE_COOLDOWN).getDuration() == 800, "Pulse cooldown length");
-        h.assertTrue(pulse.modifyDamageDealt(material, 5, source, attacker, target) == 5 && !attacker.hasEffect(CompatEffects.PULSE_CHARGE), "Pulse charged during cooldown");
-        var stun = BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.parse("cataclysm:stun"));
-        h.assertTrue(stun.isPresent() ? target.hasEffect(stun.get()) : target.hasEffect(CompatEffects.STUN), "Pulse stun missing");
+        h.assertTrue(attacker.hasEffect(CompatEffects.PULSE_COOLDOWN.get()) && !attacker.hasEffect(CompatEffects.PULSE_CHARGE.get()), "Pulse reset and cooldown");
+        h.assertTrue(attacker.getEffect(CompatEffects.PULSE_COOLDOWN.get()).getDuration() == TraitConfig.integer("mecha_pulse_cooldown_ticks"), "Pulse cooldown length");
+        h.assertTrue(pulse.modifyDamageDealt(material, 5, source, attacker, target) == 5 && !attacker.hasEffect(CompatEffects.PULSE_CHARGE.get()), "Pulse charged during cooldown");
+        var stun = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation("cataclysm", "stun"));
+        h.assertTrue(stun != null ? target.hasEffect(stun) : target.hasEffect(CompatEffects.STUN.get()), "Pulse stun missing");
         h.succeed();
     }
 
-    /** Spartan Cataclysm extras: rarity, templates, smelting, explosion tag, the fixed regen threshold and zero-length switches. */
+    private static TransientCraftingContainer grid(int w, int hgt, java.util.List<ItemStack> stacks) {
+        var menu = new net.minecraft.world.inventory.AbstractContainerMenu(null, -1) {
+            @Override
+            public ItemStack quickMoveStack(net.minecraft.world.entity.player.Player player, int index) {
+                return ItemStack.EMPTY;
+            }
+
+            @Override
+            public boolean stillValid(net.minecraft.world.entity.player.Player player) {
+                return true;
+            }
+        };
+        var grid = new TransientCraftingContainer(menu, w, hgt);
+        for (int i = 0; i < stacks.size() && i < w * hgt; i++) grid.setItem(i, stacks.get(i));
+        return grid;
+    }
+
+    /** Rarity, explosion immunity, Cataclysm templates, smelting and the Mecha Smite switches. */
     @GameTest(template = "arena")
     public static void cataclysmExtras(GameTestHelper h) {
         var level = h.getLevel();
-        boolean cataclysm = net.neoforged.fml.ModList.get().isLoaded("cataclysm");
+        boolean cataclysm = net.minecraftforge.fml.ModList.get().isLoaded("cataclysm");
         if (CompatItems.MATERIALS.containsKey("fiery"))
             h.assertTrue(new ItemStack(BuiltInRegistries.ITEM.get(SpartanCompat.id("fiery_dagger"))).getRarity() == net.minecraft.world.item.Rarity.UNCOMMON, "Fiery rarity");
         for (String mat : new String[]{"ignitium", "cursium", "witherite"}) {
             if (!CompatItems.MATERIALS.containsKey(mat)) continue;
             var stack = new ItemStack(BuiltInRegistries.ITEM.get(SpartanCompat.id(mat + "_dagger")));
             h.assertTrue(stack.getRarity() == net.minecraft.world.item.Rarity.EPIC, mat + " is not Epic");
-            var immune = net.minecraft.tags.TagKey.create(Registries.ITEM, ResourceLocation.parse("cataclysm:explosion_immune_item"));
+            var immune = net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM, new ResourceLocation("cataclysm", "explosion_immune_item"));
             h.assertTrue(stack.is(immune), mat + " weapons are not explosion immune");
         }
         for (String mat : new String[]{"ignitium", "cursium"}) {
             if (!cataclysm || !CompatItems.MATERIALS.containsKey(mat)) continue;
-            var holder = level.getRecipeManager().byKey(SpartanCompat.id(mat + "_dagger")).orElseThrow();
-            var template = BuiltInRegistries.ITEM.get(ResourceLocation.parse("cataclysm:" + mat + "_upgrade_smithing_template"));
-            h.assertTrue(((SmithingTransformRecipe) holder.value()).isTemplateIngredient(new ItemStack(template)), mat + " template");
-            h.assertFalse(((SmithingTransformRecipe) holder.value()).isTemplateIngredient(new ItemStack(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE)), mat + " takes a netherite template");
+            var recipe = (SmithingTransformRecipe) level.getRecipeManager().byKey(SpartanCompat.id(mat + "_dagger")).orElseThrow();
+            var template = BuiltInRegistries.ITEM.get(new ResourceLocation("cataclysm", mat + "_upgrade_smithing_template"));
+            h.assertTrue(recipe.isTemplateIngredient(new ItemStack(template)), mat + " template");
+            h.assertFalse(recipe.isTemplateIngredient(new ItemStack(Items.NETHERITE_UPGRADE_SMITHING_TEMPLATE)), mat + " takes a netherite template");
         }
         int cooked = 0;
-        for (var holder : level.getRecipeManager().getRecipes()) {
-            if (!holder.id().getNamespace().equals(SpartanCompat.MOD_ID)
-                    || !(holder.value() instanceof net.minecraft.world.item.crafting.AbstractCookingRecipe cooking)) continue;
-            var input = new net.minecraft.world.item.crafting.SingleRecipeInput(cooking.getIngredients().get(0).getItems()[0].copy());
-            h.assertTrue(cooking.matches(input, level) && !cooking.assemble(input, level.registryAccess()).isEmpty(), holder.id() + " does not smelt");
+        for (var recipe : level.getRecipeManager().getRecipes()) {
+            if (!recipe.getId().getNamespace().equals(SpartanCompat.MOD_ID)
+                    || !(recipe instanceof net.minecraft.world.item.crafting.AbstractCookingRecipe cooking)) continue;
+            var input = new SimpleContainer(cooking.getIngredients().get(0).getItems()[0].copy());
+            h.assertTrue(cooking.matches(input, level) && !cooking.assemble(input, level.registryAccess()).isEmpty(), recipe.getId() + " does not smelt");
             cooked++;
         }
         if (cataclysm && CompatItems.MATERIALS.containsKey("black_steel")) h.assertTrue(cooked == 6, "Expected six smelting recipes, got " + cooked);
@@ -210,10 +224,10 @@ public final class ParityTests {
         var smite = CompatTraits.MECHA_SMITE.get().getMeleeCallback().orElseThrow();
         var living = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(2, 2, 2));
         var victim = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(4, 2, 2));
-        var restore = Map.<ResourceLocation, com.google.gson.JsonElement>of(ResourceLocation.fromNamespaceAndPath("spartan_compat_gametest", "override_test"),
-                com.google.gson.JsonParser.parseString("{\"concentration_reset_ticks\": 101}"));
+        var restore = java.util.Map.<ResourceLocation, com.google.gson.JsonElement>of(new ResourceLocation("spartan_compat_gametest", "override_test"),
+                com.google.gson.JsonParser.parseString("{\"mecha_pulse_cooldown_ticks\": 801}"));
         try {
-            TraitConfig.applyDatapacks(Map.of(ResourceLocation.fromNamespaceAndPath("t", "smite"), com.google.gson.JsonParser.parseString(
+            TraitConfig.applyDatapacks(java.util.Map.of(new ResourceLocation("t", "smite"), com.google.gson.JsonParser.parseString(
                     "{\"mecha_smite_regen_uses_fraction\": 0, \"mecha_smite_regen_health\": 3, \"mecha_smite_regen_chance\": 1,"
                     + " \"mecha_smite_chance\": 1, \"mecha_smite_wither_ticks\": 0, \"mecha_smite_fire_seconds\": 0, \"cataclysm_sounds_enabled\": 0}")));
             living.setHealth(4); // below half of 10, above the fixed 3
@@ -235,34 +249,33 @@ public final class ParityTests {
         var level = h.getLevel();
         int checked = 0;
         var shadowed = new java.util.ArrayList<String>();
-        for (var holder : level.getRecipeManager().getRecipes()) {
-            if (!holder.id().getNamespace().equals(SpartanCompat.MOD_ID)) continue;
-            var recipe = holder.value();
+        for (var recipe : level.getRecipeManager().getRecipes()) {
+            if (!recipe.getId().getNamespace().equals(SpartanCompat.MOD_ID)) continue;
+            var id = recipe.getId();
             var ingredients = recipe.getIngredients();
             var stacks = ingredients.stream().map(i -> i.isEmpty() ? ItemStack.EMPTY : i.getItems()[0].copy()).toList();
             ItemStack result;
             if (recipe instanceof ShapedRecipe shaped) {
-                var input = CraftingInput.of(shaped.getWidth(), shaped.getHeight(), stacks);
-                h.assertTrue(shaped.matches(input, level), holder.id() + " shaped match failed");
+                var input = grid(shaped.getWidth(), shaped.getHeight(), stacks);
+                h.assertTrue(shaped.matches(input, level), id + " shaped match failed");
                 var winner = level.getRecipeManager().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING, input, level);
-                if (winner.isPresent() && !winner.get().id().equals(holder.id())) shadowed.add(holder.id() + " (taken by " + winner.get().id() + ")");
+                if (winner.isPresent() && !winner.get().getId().equals(id)) shadowed.add(id + " (taken by " + winner.get().getId() + ")");
                 result = shaped.assemble(input, level.registryAccess());
             } else if (recipe instanceof ShapelessRecipe shapeless) {
-                var input = CraftingInput.of(3, 3, java.util.stream.IntStream.range(0, 9)
-                        .mapToObj(i -> i < stacks.size() ? stacks.get(i) : ItemStack.EMPTY).toList());
-                h.assertTrue(shapeless.matches(input, level), holder.id() + " shapeless match failed");
+                var input = grid(3, 3, stacks);
+                h.assertTrue(shapeless.matches(input, level), id + " shapeless match failed");
                 result = shapeless.assemble(input, level.registryAccess());
             } else if (recipe instanceof SmithingTransformRecipe smithing) {
                 ItemStack template = BuiltInRegistries.ITEM.stream().map(ItemStack::new).filter(smithing::isTemplateIngredient).findFirst().orElseThrow();
                 ItemStack base = BuiltInRegistries.ITEM.stream().map(ItemStack::new).filter(smithing::isBaseIngredient).findFirst().orElseThrow();
                 ItemStack addition = BuiltInRegistries.ITEM.stream().map(ItemStack::new).filter(smithing::isAdditionIngredient).findFirst().orElseThrow();
-                base.set(net.minecraft.core.component.DataComponents.CUSTOM_NAME, net.minecraft.network.chat.Component.literal("Tempered"));
-                var input = new SmithingRecipeInput(template, base, addition);
-                h.assertTrue(smithing.matches(input, level), holder.id() + " smithing match failed");
+                base.setHoverName(net.minecraft.network.chat.Component.literal("Tempered"));
+                var input = new SimpleContainer(template, base, addition);
+                h.assertTrue(smithing.matches(input, level), id + " smithing match failed");
                 result = smithing.assemble(input, level.registryAccess());
-                h.assertTrue(result.getHoverName().getString().equals("Tempered"), holder.id() + " lost the base weapon name");
+                h.assertTrue(result.getHoverName().getString().equals("Tempered"), id + " lost the base weapon name");
             } else continue;
-            h.assertTrue(!result.isEmpty() && result.getItem() == recipe.getResultItem(level.registryAccess()).getItem(), holder.id() + " assemble failed");
+            h.assertTrue(!result.isEmpty() && result.getItem() == recipe.getResultItem(level.registryAccess()).getItem(), id + " assemble failed");
             checked++;
         }
         SpartanCompat.LOG.info("[test] matched and assembled {} recipes", checked);

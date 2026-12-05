@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "traveloptics"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "traveloptics:hullbreaker_steel"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:hullbreaker_steel_rapier"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_rapier"
+  },
+  "addition": {
+    "item": "traveloptics:hullbreaker_steel"
+  },
+  "result": {
+    "item": "spartan_compat:hullbreaker_steel_rapier"
+  }
+}

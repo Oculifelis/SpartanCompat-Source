@@ -10,7 +10,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
@@ -22,18 +21,19 @@ import net.minecraft.world.entity.monster.Zombie;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.RecipeHolder;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Blocks;
-import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.gametest.GameTestHolder;
-import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
-import net.neoforged.neoforge.registries.DeferredItem;
-import org.xiyu.spartanweaponryunofficial.api.SpartanWeaponryAPI;
-import org.xiyu.spartanweaponryunofficial.api.SpartanWeaponryAPI.WeaponItemType;
-import org.xiyu.spartanweaponryunofficial.api.WeaponClassification;
-import org.xiyu.spartanweaponryunofficial.api.WeaponMaterial;
-import org.xiyu.spartanweaponryunofficial.api.trait.IMeleeTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.gametest.GameTestHolder;
+import net.minecraftforge.gametest.PrefixGameTestTemplate;
+import net.minecraftforge.registries.RegistryObject;
+import net.minecraftforge.registries.RegistryManager;
+import dev.oculifelis.spartancompat.content.CompatEvents;
+import dev.oculifelis.spartancompat.content.WeaponKind;
+import com.oblivioussp.spartanweaponry.api.IWeaponTraitContainer;
+import com.oblivioussp.spartanweaponry.api.WeaponMaterial;
+import com.oblivioussp.spartanweaponry.api.trait.IMeleeTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.WeaponTrait;
 
 @GameTestHolder(SpartanCompatGameTestMod.ID)
 @PrefixGameTestTemplate(false)
@@ -45,7 +45,7 @@ public final class WeaponTests {
     public static void modelsUseOwnTextures(GameTestHelper helper) {
         List<String> problems = new ArrayList<>();
         int models = 0;
-        for (DeferredItem<Item> item : CompatItems.WEAPONS) {
+        for (RegistryObject<Item> item : CompatItems.WEAPONS) {
             String base = "/assets/" + SpartanCompat.MOD_ID + "/models/item/" + item.getId().getPath();
             for (String suffix : new String[] {"", "_blocking", "_throwing", "_loaded", "_firing", "_pulling_0", "_pulling_1", "_pulling_2"}) {
                 try (java.io.InputStream in = SpartanCompat.class.getResourceAsStream(base + suffix + ".json")) {
@@ -71,20 +71,35 @@ public final class WeaponTests {
         helper.succeed();
     }
 
+    /** Spartan 3.2.1's longbow and heavy crossbow keep their material in a protected field with no getter. */
+    static WeaponMaterial materialOf(Item item) {
+        if (item instanceof IWeaponTraitContainer<?> c) return c.getMaterial();
+        Class<?> k = item instanceof com.oblivioussp.spartanweaponry.item.LongbowItem ? com.oblivioussp.spartanweaponry.item.LongbowItem.class
+                : item instanceof com.oblivioussp.spartanweaponry.item.HeavyCrossbowItem ? com.oblivioussp.spartanweaponry.item.HeavyCrossbowItem.class : null;
+        if (k == null) return null;
+        try {
+            var f = k.getDeclaredField("material");
+            f.setAccessible(true);
+            return (WeaponMaterial) f.get(item);
+        } catch (ReflectiveOperationException ex) {
+            return null;
+        }
+    }
+
     /** Every active material has all 24 weapon types, each classified back to its own material and type. */
     @GameTest(template = "arena")
     public static void everyWeaponRegisters(GameTestHelper helper) {
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
-            for (WeaponItemType type : WeaponItemType.values()) {
+            for (WeaponKind type : WeaponKind.values()) {
                 String id = CompatItems.itemId(e.getKey(), type);
                 Item item = BuiltInRegistries.ITEM.get(SpartanCompat.id(id));
                 if (item == Items.AIR) { problems.add(id + " missing"); continue; }
-                WeaponClassification c = SpartanWeaponryAPI.getWeaponClassification(item).orElse(null);
-                if (c == null || c.weaponItemType() != type || c.material() != e.getValue()) problems.add(id + " classified as " + c);
+                WeaponMaterial got = materialOf(item);
+                if (got != e.getValue() || CompatItems.KIND_OF.get(id) != type) problems.add(id + " has material " + got);
             }
         }
-        int expected = CompatItems.MATERIALS.size() * WeaponItemType.values().length;
+        int expected = CompatItems.MATERIALS.size() * WeaponKind.values().length;
         helper.assertTrue(CompatItems.WEAPONS.size() == expected, "weapon count " + CompatItems.WEAPONS.size() + " != " + expected);
         helper.assertTrue(problems.isEmpty(), "weapon problems: " + problems);
         SpartanCompat.LOG.info("[test] {} materials, {} weapons registered", CompatItems.MATERIALS.size(), CompatItems.WEAPONS.size());
@@ -99,24 +114,21 @@ public final class WeaponTests {
     public static void everyRecipeResolves(GameTestHelper helper) {
         var access = helper.getLevel().registryAccess();
         Map<Item, Integer> counts = new java.util.HashMap<>();
-        for (RecipeHolder<?> holder : helper.getLevel().getRecipeManager().getRecipes()) {
-            if (!holder.id().getNamespace().equals(SpartanCompat.MOD_ID)) continue;
-            ItemStack out = holder.value().getResultItem(access);
+        for (Recipe<?> recipe : helper.getLevel().getRecipeManager().getRecipes()) {
+            if (!recipe.getId().getNamespace().equals(SpartanCompat.MOD_ID)) continue;
+            ItemStack out = recipe.getResultItem(access);
             counts.merge(out.getItem(), 1, Integer::sum);
         }
         List<String> problems = new ArrayList<>();
         int resolved = 0;
-        for (DeferredItem<Item> item : CompatItems.WEAPONS) {
+        for (RegistryObject<Item> item : CompatItems.WEAPONS) {
             String path = item.getId().getPath();
             CompatConfig.Material m = CompatItems.SETTINGS.get(CompatItems.MATERIAL_OF.get(path));
             // recipes also need the module's mod: a vanilla ingot (lapis) with the mod absent gives none
-            boolean ingotExists = BuiltInRegistries.ITEM.containsKey(ResourceLocation.parse(m.ingot()))
+            boolean ingotExists = BuiltInRegistries.ITEM.containsKey(new ResourceLocation(m.ingot()))
                     && ModList.get().isLoaded(m.module());
             int n = counts.getOrDefault(item.get(), 0);
-            // base_twin materials step aside while base Spartan Weaponry crafts the same weapon from the same ingot
-            if (ingotExists && BASE_TWINS.contains(m.name())) {
-                if (n != 0) problems.add(path + " has " + n + " recipes but base Spartan Weaponry already makes it");
-            } else if (ingotExists && n != (m.name().equals("fiery") ? 2 : 1)) problems.add(path + " has " + n + " recipes");
+            if (ingotExists && n != (m.name().equals("fiery") ? 2 : 1)) problems.add(path + " has " + n + " recipes");
             if (!ingotExists && n != 0) problems.add(path + " has a recipe but " + m.ingot() + " is missing");
             if (n > 0) resolved++;
         }
@@ -124,9 +136,6 @@ public final class WeaponTests {
         SpartanCompat.LOG.info("[test] {} of {} weapon recipes resolved", resolved, CompatItems.WEAPONS.size());
         helper.succeed();
     }
-
-    /** materials_default.json entries with base_twin (base material left on in the test config). */
-    private static final Set<String> BASE_TWINS = Set.of("silver");
 
     /** Materials whose source tool has no weapon ability of its own, so they carry no trait. */
     private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium");
@@ -142,18 +151,19 @@ public final class WeaponTests {
         helper.succeed();
     }
 
-    /** Unbreakable and fireproof materials carry those components on every weapon. */
+    /** Unbreakable materials carry the Unbreakable flag on every weapon, fireproof ones resist fire. */
     @GameTest(template = "arena")
     public static void componentsApplied(GameTestHelper helper) {
         List<String> problems = new ArrayList<>();
-        for (DeferredItem<Item> item : CompatItems.WEAPONS) {
+        for (RegistryObject<Item> item : CompatItems.WEAPONS) {
             String path = item.getId().getPath();
             CompatConfig.Material m = CompatItems.SETTINGS.get(CompatItems.MATERIAL_OF.get(path));
             ItemStack stack = new ItemStack(item.get());
-            if (m.unbreakable() != stack.has(DataComponents.UNBREAKABLE)) problems.add(path + " unbreakable");
-            if (m.fireproof() != stack.has(DataComponents.FIRE_RESISTANT)) problems.add(path + " fireproof");
+            CompatEvents.applyMaterialFlags(stack);
+            if (m.unbreakable() != (stack.hasTag() && stack.getTag().getBoolean("Unbreakable"))) problems.add(path + " unbreakable");
+            if (m.fireproof() != item.get().isFireResistant()) problems.add(path + " fireproof");
         }
-        helper.assertTrue(problems.isEmpty(), "component problems: " + problems);
+        helper.assertTrue(problems.isEmpty(), "flag problems: " + problems);
         helper.succeed();
     }
 
@@ -203,33 +213,31 @@ public final class WeaponTests {
                 Map.entry("ignitium", "spartan_compat:blazing_brand"),
                 Map.entry("cursium", "spartan_compat:accursed_rage"),
                 Map.entry("witherite", "spartan_compat:mecha_pulse"),
-                Map.entry("ancient_metal", "spartan_weaponry_unofficial:armor_piercing"),
-                Map.entry("black_steel", "spartan_weaponry_unofficial:shield_breach"),
+                Map.entry("ancient_metal", "spartanweaponry:armour_piercing"),
+                Map.entry("black_steel", "spartanweaponry:shield_breach"),
                 Map.entry("necromium", "spartan_compat:numbing"),
-                Map.entry("thaumium", "spartan_weaponry_unofficial:lightweight_1"),
-                Map.entry("void_metal", "spartan_compat:self_repair"),
-                Map.entry("starsteel", "spartan_weaponry_unofficial:lightweight_2"),
+                Map.entry("starsteel", "spartanweaponry:lightweight_2"),
                 Map.entry("eclipse", "spartan_compat:weakening"),
-                Map.entry("cloggrum", "spartan_weaponry_unofficial:heavy_1"),
+                Map.entry("cloggrum", "spartanweaponry:heavy_1"),
                 Map.entry("froststeel", "spartan_compat:numbing"),
                 Map.entry("utherium", "spartan_compat:rotbane"),
-                Map.entry("forgotten", "spartan_weaponry_unofficial:armor_piercing"),
-                Map.entry("resonarium", "spartan_weaponry_unofficial:extra_knockback"),
+                Map.entry("forgotten", "spartanweaponry:armour_piercing"),
+                Map.entry("resonarium", "spartanweaponry:extra_knockback"),
                 Map.entry("warden", "spartan_compat:darkening"),
                 Map.entry("zanite", "spartan_compat:zanite_strength"),
                 Map.entry("gravitite", "spartan_compat:gravity_strike"),
-                Map.entry("allthemodium", "spartan_weaponry_unofficial:shield_breach"),
-                Map.entry("vibranium", "spartan_weaponry_unofficial:armor_piercing"),
+                Map.entry("allthemodium", "spartanweaponry:shield_breach"),
+                Map.entry("vibranium", "spartanweaponry:armour_piercing"),
                 Map.entry("unobtainium", "spartan_compat:self_repair"),
-                Map.entry("osmium", "spartan_weaponry_unofficial:heavy_2"),
-                Map.entry("refined_obsidian", "spartan_weaponry_unofficial:heavy_2"),
+                Map.entry("osmium", "spartanweaponry:heavy_2"),
+                Map.entry("refined_obsidian", "spartanweaponry:heavy_2"),
                 Map.entry("refined_glowstone", "spartan_compat:glow_mark"),
                 Map.entry("lapis", "spartan_compat:bountiful"),
-                Map.entry("soul_stained_steel", "spartan_weaponry_unofficial:armor_piercing"),
-                Map.entry("hallowed_gold", "spartan_weaponry_unofficial:undead_damage_bonus"),
-                Map.entry("deorum", "spartan_weaponry_unofficial:lightweight_2"),
+                Map.entry("soul_stained_steel", "spartanweaponry:armour_piercing"),
+                Map.entry("hallowed_gold", "spartanweaponry:undead_damage_bonus"),
+                Map.entry("deorum", "spartanweaponry:lightweight_2"),
                 Map.entry("draco_arcanus", "spartan_compat:ignite"),
-                Map.entry("silver", "spartan_weaponry_unofficial:undead_damage_bonus"),
+                Map.entry("silver", "spartanweaponry:undead_damage_bonus"),
                 Map.entry("manasteel", "spartan_compat:mana_repair"),
                 Map.entry("elementium", "spartan_compat:pixie_affinity"),
                 Map.entry("terrasteel", "spartan_compat:mana_repair"),
@@ -248,15 +256,16 @@ public final class WeaponTests {
                 Map.entry("poseidite", "spartan_compat:tidal"),
                 Map.entry("shulkerate", "spartan_compat:shulker_reach"),
                 Map.entry("eternium", "spartan_compat:eternium"),
-                Map.entry("arcane", "spartan_weaponry_unofficial:lightweight_1"),
-                Map.entry("mithril", "spartan_weaponry_unofficial:armor_piercing"),
-                Map.entry("pyrium", "spartan_compat:ignite"),
-                Map.entry("shimmersteel", "spartan_compat:self_repair"),
+                Map.entry("anthektite", "spartanweaponry:lightweight_2"),
+                Map.entry("diarkrite", "spartanweaponry:heavy_2"),
                 Map.entry("pyro_spellweave", "spartan_compat:ignite"),
                 Map.entry("verdant_spellweave", "spartan_compat:na_slowing"),
                 Map.entry("void_spellweave", "spartan_compat:darkening"),
-                Map.entry("abyssal_spellweave", "spartan_compat:neptunes_might"));
-        var registry = helper.getLevel().registryAccess().registryOrThrow(org.xiyu.spartanweaponryunofficial.api.WeaponTraits.REGISTRY_KEY);
+                Map.entry("abyssal_spellweave", "spartan_compat:neptunes_might"),
+                Map.entry("tectonic", "spartan_compat:gravity_strike"),
+                Map.entry("hullbreaker_steel", "spartan_compat:neptunes_strike"),
+                Map.entry("lightning_spellweave", "spartan_compat:numbing"));
+        var registry = RegistryManager.ACTIVE.getRegistry(com.oblivioussp.spartanweaponry.api.WeaponTraits.REGISTRY_KEY);
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
             String want = expected.get(e.getKey());

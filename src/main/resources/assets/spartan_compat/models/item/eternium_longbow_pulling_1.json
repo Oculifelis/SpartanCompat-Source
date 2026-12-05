@@ -1,5 +1,5 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/longbow_pulling",
+  "parent": "spartanweaponry:item/base/longbow_pulling",
   "textures": {
     "layer0": "spartan_compat:item/eternium_longbow_pulling_1"
   }

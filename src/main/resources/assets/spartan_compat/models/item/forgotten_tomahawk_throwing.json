@@ -1,5 +1,5 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/tomahawk_throwing",
+  "parent": "spartanweaponry:item/base/tomahawk_throwing",
   "textures": {
     "layer0": "spartan_compat:item/forgotten_tomahawk"
   }

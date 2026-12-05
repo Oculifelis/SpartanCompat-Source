@@ -28,7 +28,8 @@ The licence texts are in `licenses/`. CREDITS.md lists which add-on each materia
 ## Other thanks
 
 To the authors above, whose material lists and trait ideas this mod follows, to ObliviousSpartan for Spartan
-Weaponry, and to the authors of its unofficial NeoForge port, which this mod builds on.
+Weaponry, which this 1.20.1 build runs on, and to the authors of its unofficial NeoForge port, which the 1.21.1 build
+runs on.
 
 Twilight Forest, Aquaculture 2, L_Ender's Cataclysm, Caverns and Chasms, Thaumaturge, The Undergarden, Deeper and
 Darker, The Aether, Allthemodium, Mekanism Tools, Malum and Forbidden Arcanus belong to their authors. This mod refers

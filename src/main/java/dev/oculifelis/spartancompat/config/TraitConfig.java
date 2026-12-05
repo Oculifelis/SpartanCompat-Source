@@ -14,7 +14,7 @@ import dev.oculifelis.spartancompat.SpartanCompat;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
-import net.neoforged.fml.loading.FMLPaths;
+import net.minecraftforge.fml.loading.FMLPaths;
 
 /** Startup settings for trait probabilities, effect lengths, damage and enchantment packages. */
 public final class TraitConfig {

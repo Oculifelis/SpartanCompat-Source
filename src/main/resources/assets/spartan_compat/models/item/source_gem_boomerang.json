@@ -1,17 +1,17 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/boomerang",
+  "parent": "spartanweaponry:item/base/boomerang",
   "overrides": [
     {
       "model": "spartan_compat:item/source_gem_boomerang_throwing",
       "predicate": {
-        "spartan_weaponry_unofficial:empty": 0.0,
-        "spartan_weaponry_unofficial:throwing": 1.0
+        "spartanweaponry:empty": 0.0,
+        "spartanweaponry:throwing": 1.0
       }
     },
     {
-      "model": "spartan_weaponry_unofficial:item/base/boomerang_empty",
+      "model": "spartanweaponry:item/base/boomerang_empty",
       "predicate": {
-        "spartan_weaponry_unofficial:empty": 1.0
+        "spartanweaponry:empty": 1.0
       }
     }
   ],

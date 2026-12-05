@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "undergarden:cloggrum_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/cloggrum",
+      "required": false
+    }
+  ]
+}

@@ -5,17 +5,18 @@ import dev.oculifelis.spartancompat.SpartanCompat;
 import dev.oculifelis.spartancompat.config.TraitConfig;
 import dev.oculifelis.spartancompat.trait.CompatTraits;
 import dev.oculifelis.spartancompat.trait.SourceTraits;
-import io.netty.buffer.ByteBuf;
+import java.util.UUID;
 import net.minecraft.ChatFormatting;
-import net.minecraft.core.component.DataComponents;
-import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.NbtUtils;
+import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.codec.StreamCodec;
-import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -24,44 +25,52 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.component.ResolvableProfile;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.ModList;
-import net.neoforged.neoforge.event.ItemAttributeModifierEvent;
-import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
-import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
-import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
-import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
-import net.neoforged.neoforge.event.tick.PlayerTickEvent;
-import net.neoforged.neoforge.network.PacketDistributor;
-import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
+import net.minecraftforge.common.ForgeMod;
+import net.minecraftforge.event.ItemAttributeModifierEvent;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.event.entity.living.LivingDropsEvent;
+import net.minecraftforge.event.entity.player.AttackEntityEvent;
+import net.minecraftforge.event.entity.player.ItemTooltipEvent;
+import net.minecraftforge.event.entity.player.PlayerInteractEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.minecraftforge.network.NetworkEvent;
+import net.minecraftforge.network.NetworkRegistry;
+import net.minecraftforge.network.simple.SimpleChannel;
+import net.minecraftforge.registries.ForgeRegistries;
 
 /** Game-bus handlers for the source-mod traits that are not plain hit callbacks. */
 public final class SourceEvents {
     private SourceEvents() {}
 
-    private static final ResourceLocation PIXIE_ID = SpartanCompat.id("pixie_affinity");
-    private static final ResourceLocation REACH_ID = SpartanCompat.id("shulker_reach");
-    private static final ResourceLocation HEFT_ID = SpartanCompat.id("unrealium_heft");
-    public static final ResourceLocation TIDAL_ID = SpartanCompat.id("tidal_speed");
-    public static final ResourceLocation OVERCLOCK_ID = SpartanCompat.id("overclock_speed");
+    private static final UUID PIXIE_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d01");
+    private static final UUID REACH_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d02");
+    private static final UUID BLOCK_REACH_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d03");
+    public static final UUID TIDAL_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d04");
+
+    private static final String PROTOCOL = "1";
+    public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(SpartanCompat.id("main"),
+            () -> PROTOCOL, v -> PROTOCOL.equals(v) || NetworkRegistry.ABSENT.version().equals(v) || NetworkRegistry.ACCEPTVANILLA.equals(v),
+            v -> PROTOCOL.equals(v) || NetworkRegistry.ABSENT.version().equals(v) || NetworkRegistry.ACCEPTVANILLA.equals(v));
+
+    public static void commonSetup(FMLCommonSetupEvent event) {
+        CHANNEL.registerMessage(0, BeamPayload.class, (msg, buf) -> {}, buf -> BeamPayload.INSTANCE, BeamPayload::handle);
+    }
 
     @SubscribeEvent
     public static void onAttributes(ItemAttributeModifierEvent event) {
+        if (event.getSlotType() != EquipmentSlot.MAINHAND) return;
         ItemStack stack = event.getItemStack();
         if (CompatTraits.has(stack, SourceTraits.PIXIE_AFFINITY)) {
-            BuiltInRegistries.ATTRIBUTE.getHolder(ResourceLocation.parse("botania:pixie_spawn_chance")).ifPresent(h ->
-                    event.addModifier(h, new AttributeModifier(PIXIE_ID, SourceTraits.PIXIE_AFFINITY.get().getMagnitude(),
-                            AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND));
+            Attribute pixie = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation("botania", "pixie_spawn_chance"));
+            if (pixie != null) event.addModifier(pixie, new AttributeModifier(PIXIE_ID, "Pixie affinity",
+                    SourceTraits.PIXIE_AFFINITY.get().getMagnitude(), AttributeModifier.Operation.ADDITION));
         }
         if (CompatTraits.has(stack, SourceTraits.SHULKER_REACH)) {
             double add = SourceTraits.SHULKER_REACH.get().getMagnitude();
-            event.addModifier(Attributes.ENTITY_INTERACTION_RANGE, new AttributeModifier(REACH_ID, add, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND);
-            event.addModifier(Attributes.BLOCK_INTERACTION_RANGE, new AttributeModifier(REACH_ID, add, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND);
-        }
-        if (CompatTraits.has(stack, SourceTraits.UNREALIUM_HEFT)) {
-            event.addModifier(Attributes.ATTACK_KNOCKBACK, new AttributeModifier(HEFT_ID, -SourceTraits.UNREALIUM_HEFT.get().getMagnitude(),
-                    AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL), EquipmentSlotGroup.MAINHAND);
+            event.addModifier(ForgeMod.ENTITY_REACH.get(), new AttributeModifier(REACH_ID, "Shulker reach", add, AttributeModifier.Operation.ADDITION));
+            event.addModifier(ForgeMod.BLOCK_REACH.get(), new AttributeModifier(BLOCK_REACH_ID, "Shulker reach", add, AttributeModifier.Operation.ADDITION));
         }
     }
 
@@ -79,7 +88,7 @@ public final class SourceEvents {
 
     public static ItemStack headOf(LivingEntity victim) {
         EntityType<?> t = victim.getType();
-        if (t == EntityType.SKELETON || t == EntityType.STRAY || t == EntityType.BOGGED) return new ItemStack(Items.SKELETON_SKULL);
+        if (t == EntityType.SKELETON || t == EntityType.STRAY) return new ItemStack(Items.SKELETON_SKULL);
         if (t == EntityType.WITHER_SKELETON) return new ItemStack(Items.WITHER_SKELETON_SKULL);
         if (t == EntityType.ZOMBIE || t == EntityType.HUSK || t == EntityType.DROWNED || t == EntityType.ZOMBIE_VILLAGER)
             return new ItemStack(Items.ZOMBIE_HEAD);
@@ -87,13 +96,13 @@ public final class SourceEvents {
         if (t == EntityType.ENDER_DRAGON) return new ItemStack(Items.DRAGON_HEAD);
         if (t == EntityType.PIGLIN || t == EntityType.PIGLIN_BRUTE) return new ItemStack(Items.PIGLIN_HEAD);
         if (t == EntityType.ENDERMAN) {
-            Item eh = BuiltInRegistries.ITEM.get(ResourceLocation.parse("enderio:enderman_head"));
-            return eh == Items.AIR ? ItemStack.EMPTY : new ItemStack(eh);
+            Item eh = ForgeRegistries.ITEMS.getValue(new ResourceLocation("enderio", "enderman_head"));
+            return eh == null || eh == Items.AIR ? ItemStack.EMPTY : new ItemStack(eh);
         }
         if (victim instanceof Player p) {
             ItemStack s = new ItemStack(Items.PLAYER_HEAD);
             GameProfile profile = p.getGameProfile();
-            s.set(DataComponents.PROFILE, new ResolvableProfile(profile));
+            s.getOrCreateTag().put("SkullOwner", NbtUtils.writeGameProfile(new CompoundTag(), profile));
             return s;
         }
         return ItemStack.EMPTY;
@@ -101,27 +110,17 @@ public final class SourceEvents {
 
     /** Poseidite: faster swings in rain or water (transient modifier while it applies). */
     @SubscribeEvent
-    public static void onPlayerTick(PlayerTickEvent.Post event) {
-        Player player = event.getEntity();
-        if (player.level().isClientSide() || !SourceTraits.TIDAL.isBound()) return;
+    public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
+        if (event.phase != TickEvent.Phase.END) return;
+        Player player = event.player;
+        if (player.level().isClientSide() || !SourceTraits.TIDAL.isPresent()) return;
         AttributeInstance speed = player.getAttribute(Attributes.ATTACK_SPEED);
         if (speed == null) return;
         boolean want = player.isInWaterRainOrBubble() && CompatTraits.has(player.getMainHandItem(), SourceTraits.TIDAL);
-        boolean has = speed.hasModifier(TIDAL_ID);
-        if (want && !has) speed.addTransientModifier(new AttributeModifier(TIDAL_ID, TraitConfig.number("tidal_attack_speed"),
-                AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
+        boolean has = speed.getModifier(TIDAL_ID) != null;
+        if (want && !has) speed.addTransientModifier(new AttributeModifier(TIDAL_ID, "Tidal speed", TraitConfig.number("tidal_attack_speed"),
+                AttributeModifier.Operation.MULTIPLY_BASE));
         else if (!want && has) speed.removeModifier(TIDAL_ID);
-        overclock(player, speed);
-    }
-
-    /** Accelerite: attack speed from live Overclock stacks, only while an Overclock weapon is in the main hand. */
-    private static void overclock(Player player, AttributeInstance speed) {
-        int stacks = CompatTraits.has(player.getMainHandItem(), SourceTraits.OVERCLOCK) ? SourceTraits.overclockStacks(player) : 0;
-        double want = stacks * TraitConfig.number("overclock_speed_per_stack");
-        AttributeModifier cur = speed.getModifier(OVERCLOCK_ID);
-        if (cur != null && cur.amount() == want) return;
-        if (cur != null) speed.removeModifier(OVERCLOCK_ID);
-        if (want > 0) speed.addTransientModifier(new AttributeModifier(OVERCLOCK_ID, want, AttributeModifier.Operation.ADD_MULTIPLIED_BASE));
     }
 
     @SubscribeEvent
@@ -146,23 +145,25 @@ public final class SourceEvents {
     public static void onLeftClickEmpty(PlayerInteractEvent.LeftClickEmpty event) {
         if (ModList.get().isLoaded("botania") && SourceTraits.flag("terra_beam_enabled")
                 && CompatTraits.has(event.getItemStack(), SourceTraits.TERRA_BEAM))
-            PacketDistributor.sendToServer(BeamPayload.INSTANCE);
+            CHANNEL.sendToServer(BeamPayload.INSTANCE);
     }
 
-    public record BeamPayload() implements CustomPacketPayload {
+    public static final class BeamPayload {
         public static final BeamPayload INSTANCE = new BeamPayload();
-        public static final Type<BeamPayload> TYPE = new Type<>(SpartanCompat.id("terra_beam"));
-        public static final StreamCodec<ByteBuf, BeamPayload> CODEC = StreamCodec.unit(INSTANCE);
 
-        @Override
-        public Type<? extends CustomPacketPayload> type() {
-            return TYPE;
+        private BeamPayload() {}
+
+        static void handle(BeamPayload msg, java.util.function.Supplier<NetworkEvent.Context> ctx) {
+            NetworkEvent.Context c = ctx.get();
+            c.enqueueWork(() -> {
+                ServerPlayer player = c.getSender();
+                if (player != null && ModList.get().isLoaded("botania"))
+                    BotaniaCompat.trySpawnBeam(player, player.getAttackStrengthScale(0));
+            });
+            c.setPacketHandled(true);
         }
-    }
 
-    public static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        event.registrar("1").optional().playToServer(BeamPayload.TYPE, BeamPayload.CODEC, (payload, ctx) -> ctx.enqueueWork(() -> {
-            if (ModList.get().isLoaded("botania")) BotaniaCompat.trySpawnBeam(ctx.player(), ctx.player().getAttackStrengthScale(0));
-        }));
+        @SuppressWarnings("unused")
+        static void write(BeamPayload msg, FriendlyByteBuf buf) {}
     }
 }

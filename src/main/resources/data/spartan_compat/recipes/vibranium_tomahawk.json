@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "allthemodium"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "allthemodium:vibranium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:vibranium_tomahawk"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_tomahawk"
+  },
+  "addition": {
+    "item": "allthemodium:vibranium_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:vibranium_tomahawk"
+  }
+}

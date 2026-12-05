@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "twilightforest:knightmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/knightmetal",
+      "required": false
+    }
+  ]
+}

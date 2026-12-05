@@ -2,11 +2,11 @@ package dev.oculifelis.spartancompat.trait;
 
 import dev.oculifelis.spartancompat.SpartanCompat;
 import java.util.Optional;
-import org.xiyu.spartanweaponryunofficial.api.trait.IGenericTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.IMeleeTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.IRangedTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.IThrowingTraitCallback;
-import org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait;
+import com.oblivioussp.spartanweaponry.api.trait.IGenericTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.IMeleeTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.IRangedTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.IThrowingTraitCallback;
+import com.oblivioussp.spartanweaponry.api.trait.WeaponTrait;
 
 /**
  * Base for this mod's traits: one class that can answer every callback kind. Which callbacks the base mod asks for
@@ -18,7 +18,7 @@ public class CompatTrait extends WeaponTrait implements IMeleeTraitCallback, IRa
     }
 
     @Override
-    public void onProjectileSpawn(org.xiyu.spartanweaponryunofficial.api.WeaponMaterial material,
+    public void onProjectileSpawn(com.oblivioussp.spartanweaponry.api.WeaponMaterial material,
                                   net.minecraft.world.entity.projectile.AbstractArrow projectile) {
         projectile.getPersistentData().putString(CompatTraits.RANGED_MATERIAL, material.getMaterialName());
     }

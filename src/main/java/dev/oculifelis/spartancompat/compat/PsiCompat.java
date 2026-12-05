@@ -1,25 +1,20 @@
 package dev.oculifelis.spartancompat.compat;
 
+import dev.oculifelis.spartancompat.SpartanCompat;
 import dev.oculifelis.spartancompat.content.CompatItems;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.neoforge.capabilities.ItemCapability;
-import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.items.ComponentItemHandler;
+import net.minecraftforge.event.AttachCapabilitiesEvent;
+import net.minecraftforge.registries.ForgeRegistries;
 import vazkii.psi.api.PsiAPI;
-import vazkii.psi.api.cad.IPsiBarDisplay;
 import vazkii.psi.api.cad.ISocketable;
-import vazkii.psi.api.capability.PsiCapabilities;
-import vazkii.psi.api.spell.ISpellAcceptor;
+import vazkii.psi.common.core.handler.PlayerDataHandler;
 import vazkii.psi.common.item.ItemCAD;
-import vazkii.psi.common.item.base.ModDataComponents;
 import vazkii.psi.common.item.tool.IPsimetalTool;
 import vazkii.psi.common.item.tool.ToolSocketable;
-import vazkii.psi.common.core.handler.PsiPlayerData;
 
 /**
  * Psimetal weapons behave like Psi's own psimetal tools: three bullet sockets (CAD Assembler and the socket radial
@@ -28,34 +23,30 @@ import vazkii.psi.common.core.handler.PsiPlayerData;
  */
 public final class PsiCompat {
     public static final int SOCKETS = 3;
-    private static final ItemCapability<ISocketable, Void> SOCKETABLE = ItemCapability.createVoid(PsiCapabilities.SOCKETABLE, ISocketable.class);
-    private static final ItemCapability<IPsiBarDisplay, Void> BAR = ItemCapability.createVoid(PsiCapabilities.PSI_BAR_DISPLAY, IPsiBarDisplay.class);
-    private static final ItemCapability<ISpellAcceptor, Void> ACCEPTOR = ItemCapability.createVoid(PsiCapabilities.SPELL_ACCEPTOR, ISpellAcceptor.class);
+    private static final ResourceLocation CAP_ID = SpartanCompat.id("psi_sockets");
 
     private PsiCompat() {}
 
-    public static void registerCapabilities(RegisterCapabilitiesEvent event) {
-        Item[] items = CompatItems.WEAPONS.stream()
-                .filter(w -> "psimetal".equals(CompatItems.MATERIAL_OF.get(w.getId().getPath())))
-                .map(w -> (Item) w.get()).toArray(Item[]::new);
-        if (items.length == 0) return;
-        event.registerItem(SOCKETABLE, (stack, ctx) -> new ToolSocketable(stack, SOCKETS), items);
-        event.registerItem(BAR, (stack, ctx) -> new ToolSocketable(stack, SOCKETS), items);
-        event.registerItem(ACCEPTOR, (stack, ctx) -> new ToolSocketable(stack, SOCKETS), items);
-        event.registerItem(Capabilities.ItemHandler.ITEM,
-                (stack, ctx) -> new ComponentItemHandler(stack, ModDataComponents.BULLETS.get(), SOCKETS), items);
+    public static boolean isPsimetal(ItemStack stack) {
+        var id = ForgeRegistries.ITEMS.getKey(stack.getItem());
+        return id != null && id.getNamespace().equals(SpartanCompat.MOD_ID)
+                && "psimetal".equals(CompatItems.MATERIAL_OF.get(id.getPath()));
+    }
+
+    /** Psi's ToolSocketable provides the socket, Psi bar and spell acceptor capabilities, as on psimetal tools. */
+    public static void attachCapabilities(AttachCapabilitiesEvent<ItemStack> event) {
+        ItemStack stack = event.getObject();
+        if (isPsimetal(stack)) event.addCapability(CAP_ID, new ToolSocketable(stack, SOCKETS));
     }
 
     /** The psimetal sword's hurtEnemy: cast the selected bullet through the player's CAD, with the target set. */
     public static void castOnHit(ItemStack stack, LivingEntity target, Player player) {
         if (player.level().isClientSide() || !enabled(stack)) return;
         ItemStack cad = PsiAPI.getPlayerCAD(player);
-        if (cad.isEmpty()) return;
-        ISocketable sockets = stack.getCapability(SOCKETABLE);
-        if (sockets == null) return;
-        ItemStack bullet = sockets.getSelectedBullet();
+        if (cad.isEmpty() || !ISocketable.isSocketable(stack)) return;
+        ItemStack bullet = ISocketable.socketable(stack).getSelectedBullet();
         if (bullet.isEmpty()) return;
-        ItemCAD.cast(player.level(), player, PsiPlayerData.get(player), bullet, cad, 5, 10, 0.05F, ctx -> {
+        ItemCAD.cast(player.level(), player, PlayerDataHandler.get(player), bullet, cad, 5, 10, 0.05F, ctx -> {
             ctx.attackedEntity = target;
             ctx.tool = stack;
         });

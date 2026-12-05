@@ -1,5 +1,5 @@
 {
-  "parent": "spartan_weaponry_unofficial:item/base/heavy_crossbow_loaded",
+  "parent": "spartanweaponry:item/base/heavy_crossbow_loaded",
   "textures": {
     "layer0": "spartan_compat:item/froststeel_heavy_crossbow_loaded"
   }

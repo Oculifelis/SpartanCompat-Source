@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "twilightforest:ironwood_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/ironwood",
+      "required": false
+    }
+  ]
+}

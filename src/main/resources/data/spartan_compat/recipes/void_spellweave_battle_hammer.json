@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "traveloptics"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "traveloptics:void_spellweave_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:void_spellweave_battle_hammer"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_battle_hammer"
+  },
+  "addition": {
+    "item": "traveloptics:void_spellweave_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:void_spellweave_battle_hammer"
+  }
+}

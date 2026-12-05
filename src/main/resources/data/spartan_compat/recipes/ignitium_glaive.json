@@ -1,0 +1,35 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "cataclysm:ignitium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:ignitium_glaive"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "cataclysm:ignitium_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartanweaponry:netherite_glaive"
+  },
+  "addition": {
+    "item": "cataclysm:ignitium_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:ignitium_glaive"
+  }
+}
