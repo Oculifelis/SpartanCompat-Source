@@ -11,7 +11,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.energy.ComponentEnergyStorage;
+import net.neoforged.neoforge.transfer.energy.ItemAccessEnergyHandler;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -38,8 +38,8 @@ public final class DarkSteelEnergy {
                 .filter(w -> "dark_steel".equals(CompatItems.MATERIAL_OF.get(w.getId().getPath())))
                 .map(w -> (Item) w.get()).toArray(Item[]::new);
         if (items.length == 0) return;
-        event.registerItem(Capabilities.EnergyStorage.ITEM,
-                (stack, ctx) -> new ComponentEnergyStorage(stack, ENERGY.get(), capacity()), items);
+        event.registerItem(Capabilities.Energy.ITEM,
+                (stack, access) -> new ItemAccessEnergyHandler(access, ENERGY.get(), capacity()), items);
     }
 
     public static int get(ItemStack stack) {

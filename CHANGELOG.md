@@ -2,7 +2,7 @@
 
 ## 1.6.0
 
-- Added Pyro, Verdant, Void and Abyssal Spellweave weapons for T.O Magic 'n Extras
+- Added Minecraft 26.3 support
 
 ## 1.5.0
 

@@ -11,27 +11,21 @@
       "modid": "ae2"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "ae2:fluix_crystal"
+      "type": "neoforge:registered",
+      "value": "ae2:fluix_crystal"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fluix_flanged_mace"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fluix_flanged_mace"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:flanged_mace",
   "key": {
-    "#": {
-      "tag": "c:gems/fluix"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:gems/fluix",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " ##",

@@ -7,7 +7,8 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
@@ -29,10 +30,10 @@ public final class TwilightEnchantments {
         if (!id.getNamespace().equals(SpartanCompat.MOD_ID)) return;
         String material = CompatItems.MATERIAL_OF.get(id.getPath());
         Map<String, String> pack = "ironwood".equals(material) ? IRONWOOD : "steeleaf".equals(material) ? STEELEAF : Map.of();
-        if (pack.isEmpty() || stack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBoolean(APPLIED)) return;
-        var registry = access.registryOrThrow(Registries.ENCHANTMENT);
+        if (pack.isEmpty() || stack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getBooleanOr(APPLIED, false)) return;
+        var registry = access.lookupOrThrow(Registries.ENCHANTMENT);
         EnchantmentHelper.updateEnchantments(stack, enchants -> pack.forEach((key, setting) ->
-                registry.getHolder(ResourceLocation.parse(key)).ifPresent(holder -> {
+                registry.get(ResourceKey.create(Registries.ENCHANTMENT, Identifier.parse(key))).ifPresent(holder -> {
                     int level = TraitConfig.integer(setting);
                     if (level > 0 && holder.value().isSupportedItem(stack)) enchants.upgrade(holder, level);
                 })));

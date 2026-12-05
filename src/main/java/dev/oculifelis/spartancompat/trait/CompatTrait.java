@@ -19,7 +19,7 @@ public class CompatTrait extends WeaponTrait implements IMeleeTraitCallback, IRa
 
     @Override
     public void onProjectileSpawn(org.xiyu.spartanweaponryunofficial.api.WeaponMaterial material,
-                                  net.minecraft.world.entity.projectile.AbstractArrow projectile) {
+                                  net.minecraft.world.entity.projectile.arrow.AbstractArrow projectile) {
         projectile.getPersistentData().putString(CompatTraits.RANGED_MATERIAL, material.getMaterialName());
     }
 
