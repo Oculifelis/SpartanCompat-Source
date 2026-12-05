@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:cloggrum_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:cloggrum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:cloggrum_glaive"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:cloggrum_glaive"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:glaive",
   "key": {
-    "#": {
-      "tag": "c:ingots/cloggrum"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "#c:ingots/cloggrum",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     " #",

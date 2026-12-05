@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:knightmetal_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:knightmetal_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:knightmetal_dagger"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:knightmetal_dagger"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:dagger",
   "key": {
-    "#": {
-      "tag": "c:ingots/knightmetal"
-    },
-    "|": {
-      "tag": "spartan_weaponry_unofficial:handles"
-    }
+    "#": "#c:ingots/knightmetal",
+    "|": "#spartan_weaponry_unofficial:handles"
   },
   "pattern": [
     "#",

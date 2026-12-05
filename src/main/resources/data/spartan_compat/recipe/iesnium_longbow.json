@@ -11,30 +11,22 @@
       "modid": "occultism"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "occultism:iesnium_ingot"
+      "type": "neoforge:registered",
+      "value": "occultism:iesnium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:iesnium_longbow"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:iesnium_longbow"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longbow",
   "key": {
-    "#": {
-      "tag": "c:ingots/iesnium"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    },
-    "~": {
-      "tag": "c:strings"
-    }
+    "#": "#c:ingots/iesnium",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle",
+    "~": "#c:strings"
   },
   "pattern": [
     "|/#",

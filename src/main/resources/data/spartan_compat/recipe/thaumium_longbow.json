@@ -11,30 +11,22 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "thaumaturge:ingot_thaumium"
+      "type": "neoforge:registered",
+      "value": "thaumaturge:ingot_thaumium"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:thaumium_longbow"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:thaumium_longbow"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longbow",
   "key": {
-    "#": {
-      "tag": "c:ingots/thaumium"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    },
-    "~": {
-      "tag": "c:strings"
-    }
+    "#": "#c:ingots/thaumium",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle",
+    "~": "#c:strings"
   },
   "pattern": [
     "|/#",

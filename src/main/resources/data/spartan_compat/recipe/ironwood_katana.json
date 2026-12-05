@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:ironwood_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:ironwood_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:ironwood_katana"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:ironwood_katana"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:katana",
   "key": {
-    "#": {
-      "tag": "c:ingots/ironwood"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/ironwood",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

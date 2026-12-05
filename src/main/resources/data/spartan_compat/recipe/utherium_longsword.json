@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:utherium_crystal"
+      "type": "neoforge:registered",
+      "value": "undergarden:utherium_crystal"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:utherium_longsword"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:utherium_longsword"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longsword",
   "key": {
-    "#": {
-      "tag": "c:gems/utherium"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:gems/utherium",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " # ",

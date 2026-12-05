@@ -11,24 +11,20 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "thaumaturge:ingot_thaumium"
+      "type": "neoforge:registered",
+      "value": "thaumaturge:ingot_thaumium"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:thaumium_katana"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:thaumium_katana"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:katana",
   "key": {
-    "#": {
-      "tag": "c:ingots/thaumium"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/thaumium",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

@@ -11,27 +11,21 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:froststeel_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:froststeel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:froststeel_lance"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:froststeel_lance"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:lance",
   "key": {
-    "#": {
-      "tag": "c:ingots/froststeel"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/froststeel",
+    "/": "spartan_weaponry_unofficial:pole",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

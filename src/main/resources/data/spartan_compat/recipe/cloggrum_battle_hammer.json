@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:cloggrum_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:cloggrum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:cloggrum_battle_hammer"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:cloggrum_battle_hammer"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:battle_hammer",
   "key": {
-    "#": {
-      "tag": "c:ingots/cloggrum"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/cloggrum",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "###",

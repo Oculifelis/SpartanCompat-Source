@@ -11,24 +11,20 @@
       "modid": "enderio"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "enderio:dark_steel_ingot"
+      "type": "neoforge:registered",
+      "value": "enderio:dark_steel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:dark_steel_throwing_knife"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:dark_steel_throwing_knife"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:throwing_knife",
   "key": {
-    "#": {
-      "tag": "c:ingots/dark_steel"
-    },
-    "|": {
-      "tag": "spartan_weaponry_unofficial:handles"
-    }
+    "#": "#c:ingots/dark_steel",
+    "|": "#spartan_weaponry_unofficial:handles"
   },
   "pattern": [
     "|#"

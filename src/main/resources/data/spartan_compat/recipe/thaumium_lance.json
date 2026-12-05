@@ -11,27 +11,21 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "thaumaturge:ingot_thaumium"
+      "type": "neoforge:registered",
+      "value": "thaumaturge:ingot_thaumium"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:thaumium_lance"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:thaumium_lance"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:lance",
   "key": {
-    "#": {
-      "tag": "c:ingots/thaumium"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/thaumium",
+    "/": "spartan_weaponry_unofficial:pole",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

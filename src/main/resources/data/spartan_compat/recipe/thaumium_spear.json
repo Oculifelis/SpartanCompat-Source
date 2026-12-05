@@ -11,24 +11,20 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "thaumaturge:ingot_thaumium"
+      "type": "neoforge:registered",
+      "value": "thaumaturge:ingot_thaumium"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:thaumium_spear"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:thaumium_spear"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:spear",
   "key": {
-    "#": {
-      "tag": "c:ingots/thaumium"
-    },
-    "/": {
-      "tag": "spartan_weaponry_unofficial:poles"
-    }
+    "#": "#c:ingots/thaumium",
+    "/": "#spartan_weaponry_unofficial:poles"
   },
   "pattern": [
     "#",

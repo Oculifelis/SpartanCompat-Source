@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:knightmetal_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:knightmetal_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:knightmetal_spear"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:knightmetal_spear"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:spear",
   "key": {
-    "#": {
-      "tag": "c:ingots/knightmetal"
-    },
-    "/": {
-      "tag": "spartan_weaponry_unofficial:poles"
-    }
+    "#": "#c:ingots/knightmetal",
+    "/": "#spartan_weaponry_unofficial:poles"
   },
   "pattern": [
     "#",

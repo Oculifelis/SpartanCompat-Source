@@ -11,27 +11,21 @@
       "modid": "occultism"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "occultism:iesnium_ingot"
+      "type": "neoforge:registered",
+      "value": "occultism:iesnium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:iesnium_lance"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:iesnium_lance"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:lance",
   "key": {
-    "#": {
-      "tag": "c:ingots/iesnium"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/iesnium",
+    "/": "spartan_weaponry_unofficial:pole",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

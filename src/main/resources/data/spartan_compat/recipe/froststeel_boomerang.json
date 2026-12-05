@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:froststeel_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:froststeel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:froststeel_boomerang"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:froststeel_boomerang"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:boomerang",
   "key": {
-    "#": {
-      "tag": "c:ingots/froststeel"
-    },
-    "P": {
-      "tag": "minecraft:planks"
-    }
+    "#": "#c:ingots/froststeel",
+    "P": "#minecraft:planks"
   },
   "pattern": [
     "#PP",

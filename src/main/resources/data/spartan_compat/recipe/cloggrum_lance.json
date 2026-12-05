@@ -11,27 +11,21 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:cloggrum_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:cloggrum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:cloggrum_lance"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:cloggrum_lance"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:lance",
   "key": {
-    "#": {
-      "tag": "c:ingots/cloggrum"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/cloggrum",
+    "/": "spartan_weaponry_unofficial:pole",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

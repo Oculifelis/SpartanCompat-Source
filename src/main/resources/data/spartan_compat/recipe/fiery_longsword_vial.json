@@ -11,35 +11,23 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:fiery_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fiery_longsword"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_longsword"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "equipment",
   "ingredients": [
-    {
-      "item": "spartan_weaponry_unofficial:iron_longsword"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "item": "minecraft:blaze_rod"
-    }
+    "spartan_weaponry_unofficial:iron_longsword",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "minecraft:blaze_rod"
   ],
   "result": {
     "id": "spartan_compat:fiery_longsword",

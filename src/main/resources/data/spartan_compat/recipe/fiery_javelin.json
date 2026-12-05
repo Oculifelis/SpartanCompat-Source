@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:fiery_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fiery_javelin"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_javelin"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:javelin",
   "key": {
-    "#": {
-      "tag": "c:ingots/fiery"
-    },
-    "/": {
-      "item": "spartan_compat:blaze_pole"
-    }
+    "#": "#c:ingots/fiery",
+    "/": "spartan_compat:blaze_pole"
   },
   "pattern": [
     "/#"

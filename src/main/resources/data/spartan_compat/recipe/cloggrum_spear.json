@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:cloggrum_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:cloggrum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:cloggrum_spear"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:cloggrum_spear"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:spear",
   "key": {
-    "#": {
-      "tag": "c:ingots/cloggrum"
-    },
-    "/": {
-      "tag": "spartan_weaponry_unofficial:poles"
-    }
+    "#": "#c:ingots/cloggrum",
+    "/": "#spartan_weaponry_unofficial:poles"
   },
   "pattern": [
     "#",

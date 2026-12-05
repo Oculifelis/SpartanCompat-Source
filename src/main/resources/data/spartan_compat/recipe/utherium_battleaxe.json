@@ -11,27 +11,21 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:utherium_crystal"
+      "type": "neoforge:registered",
+      "value": "undergarden:utherium_crystal"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:utherium_battleaxe"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:utherium_battleaxe"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:battleaxe",
   "key": {
-    "#": {
-      "tag": "c:gems/utherium"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:gems/utherium",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "###",

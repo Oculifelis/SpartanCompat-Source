@@ -11,24 +11,20 @@
       "modid": "enderio"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "enderio:dark_steel_ingot"
+      "type": "neoforge:registered",
+      "value": "enderio:dark_steel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:dark_steel_halberd"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:dark_steel_halberd"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:halberd",
   "key": {
-    "#": {
-      "tag": "c:ingots/dark_steel"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "#c:ingots/dark_steel",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     " #",

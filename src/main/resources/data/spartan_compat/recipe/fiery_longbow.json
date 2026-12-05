@@ -11,30 +11,22 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:fiery_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fiery_longbow"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_longbow"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longbow",
   "key": {
-    "#": {
-      "tag": "c:ingots/fiery"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "minecraft:blaze_rod"
-    },
-    "~": {
-      "tag": "c:strings"
-    }
+    "#": "#c:ingots/fiery",
+    "/": "#c:rods/wooden",
+    "|": "minecraft:blaze_rod",
+    "~": "#c:strings"
   },
   "pattern": [
     "|/#",

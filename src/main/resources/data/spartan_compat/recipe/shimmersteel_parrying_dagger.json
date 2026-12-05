@@ -11,24 +11,20 @@
       "modid": "auroral"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "auroral:shimmersteel_ingot"
+      "type": "neoforge:registered",
+      "value": "auroral:shimmersteel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:shimmersteel_parrying_dagger"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:shimmersteel_parrying_dagger"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:parrying_dagger",
   "key": {
-    "#": {
-      "item": "auroral:shimmersteel_ingot"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "auroral:shimmersteel_ingot",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " #",

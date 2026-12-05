@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.7.0
+
+- Changed the issue tracker link to the public source page
+
 ## 1.6.0
 
-- Added Pyro, Verdant, Void and Abyssal Spellweave weapons for T.O Magic 'n Extras
+- Added Minecraft 26.1.2 support
 
 ## 1.5.0
 

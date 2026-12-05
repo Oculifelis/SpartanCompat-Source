@@ -27,7 +27,7 @@ side = "BOTH"
 [[dependencies.${mod_id}]]
 modId = "spartan_weaponry_unofficial"
 type = "required"
-versionRange = "[1.2.3,)"
+versionRange = "[1.0.8,)"
 ordering = "AFTER"
 side = "BOTH"
 
@@ -46,204 +46,64 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
-modId = "cataclysm"
-type = "optional"
-versionRange = "*"
-ordering = "AFTER"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "caverns_and_chasms"
-type = "optional"
-versionRange = "*"
-ordering = "AFTER"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "eternal_starlight"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "l2complements"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "undergarden"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "mekanismtools"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "naturesaura"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "irons_spellbooks"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "botania"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "allthemodium"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
 modId = "thaumaturge"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "quiverfall"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
-modId = "malum"
+modId = "undergarden"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "allthemodium"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "forbidden_arcanus"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "deeperdarker"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "create"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "aether"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "ae2"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "psi"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "occultism"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
-modId = "nexus"
+modId = "ae2"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "legendary_monsters"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "enderio"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "embers"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "eidolon_repraised"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "create_deep_dark"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "auroral"
 type = "optional"
 versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "ars_nouveau"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.${mod_id}]]
-modId = "traveloptics"
-type = "optional"
-versionRange = "*"
-ordering = "NONE"
+ordering = "AFTER"
 side = "BOTH"

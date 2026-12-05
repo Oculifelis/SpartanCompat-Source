@@ -11,30 +11,22 @@
       "modid": "forbidden_arcanus"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "forbidden_arcanus:deorum_ingot"
+      "type": "neoforge:registered",
+      "value": "forbidden_arcanus:deorum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:deorum_longbow"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:deorum_longbow"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longbow",
   "key": {
-    "#": {
-      "tag": "c:ingots/deorum"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    },
-    "~": {
-      "tag": "c:strings"
-    }
+    "#": "#c:ingots/deorum",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle",
+    "~": "#c:strings"
   },
   "pattern": [
     "|/#",

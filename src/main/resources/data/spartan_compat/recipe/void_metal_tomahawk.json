@@ -11,24 +11,20 @@
       "modid": "thaumaturge"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "thaumaturge:ingot_void"
+      "type": "neoforge:registered",
+      "value": "thaumaturge:ingot_void"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:void_metal_tomahawk"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:void_metal_tomahawk"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:tomahawk",
   "key": {
-    "#": {
-      "tag": "c:ingots/void_metal"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/void_metal",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "|#",

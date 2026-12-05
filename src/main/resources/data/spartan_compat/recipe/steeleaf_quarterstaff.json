@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:steeleaf_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:steeleaf_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:steeleaf_quarterstaff"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:steeleaf_quarterstaff"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:quarterstaff",
   "key": {
-    "#": {
-      "tag": "c:ingots/steeleaf"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "#c:ingots/steeleaf",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     "  #",

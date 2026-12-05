@@ -11,27 +11,21 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:forgotten_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:forgotten_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:forgotten_flanged_mace"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:forgotten_flanged_mace"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:flanged_mace",
   "key": {
-    "#": {
-      "tag": "c:ingots/forgotten_metal"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/forgotten_metal",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " ##",

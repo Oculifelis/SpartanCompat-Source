@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:forgotten_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:forgotten_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:forgotten_throwing_knife"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:forgotten_throwing_knife"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:throwing_knife",
   "key": {
-    "#": {
-      "tag": "c:ingots/forgotten_metal"
-    },
-    "|": {
-      "tag": "spartan_weaponry_unofficial:handles"
-    }
+    "#": "#c:ingots/forgotten_metal",
+    "|": "#spartan_weaponry_unofficial:handles"
   },
   "pattern": [
     "|#"

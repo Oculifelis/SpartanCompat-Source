@@ -11,27 +11,21 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:steeleaf_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:steeleaf_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:steeleaf_battleaxe"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:steeleaf_battleaxe"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:battleaxe",
   "key": {
-    "#": {
-      "tag": "c:ingots/steeleaf"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/steeleaf",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "###",

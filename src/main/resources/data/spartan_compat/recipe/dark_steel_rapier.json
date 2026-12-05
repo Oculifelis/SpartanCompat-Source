@@ -11,24 +11,20 @@
       "modid": "enderio"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "enderio:dark_steel_ingot"
+      "type": "neoforge:registered",
+      "value": "enderio:dark_steel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:dark_steel_rapier"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:dark_steel_rapier"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:rapier",
   "key": {
-    "#": {
-      "tag": "c:ingots/dark_steel"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/dark_steel",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

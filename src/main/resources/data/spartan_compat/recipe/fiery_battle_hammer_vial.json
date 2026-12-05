@@ -11,41 +11,25 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:fiery_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fiery_battle_hammer"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_battle_hammer"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "equipment",
   "ingredients": [
-    {
-      "item": "spartan_weaponry_unofficial:iron_battle_hammer"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "tag": "twilightforest:fiery_vial"
-    },
-    {
-      "item": "minecraft:blaze_rod"
-    }
+    "spartan_weaponry_unofficial:iron_battle_hammer",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "minecraft:blaze_rod"
   ],
   "result": {
     "id": "spartan_compat:fiery_battle_hammer",

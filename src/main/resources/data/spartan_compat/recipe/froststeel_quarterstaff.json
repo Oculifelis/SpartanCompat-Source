@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:froststeel_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:froststeel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:froststeel_quarterstaff"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:froststeel_quarterstaff"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:quarterstaff",
   "key": {
-    "#": {
-      "tag": "c:ingots/froststeel"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "#c:ingots/froststeel",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     "  #",

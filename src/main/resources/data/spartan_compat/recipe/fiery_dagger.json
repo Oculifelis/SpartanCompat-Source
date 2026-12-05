@@ -11,24 +11,20 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:fiery_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fiery_dagger"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_dagger"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:dagger",
   "key": {
-    "#": {
-      "tag": "c:ingots/fiery"
-    },
-    "|": {
-      "item": "minecraft:blaze_rod"
-    }
+    "#": "#c:ingots/fiery",
+    "|": "minecraft:blaze_rod"
   },
   "pattern": [
     "#",

@@ -11,27 +11,21 @@
       "modid": "auroral"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "auroral:shimmersteel_ingot"
+      "type": "neoforge:registered",
+      "value": "auroral:shimmersteel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:shimmersteel_battleaxe"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:shimmersteel_battleaxe"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:battleaxe",
   "key": {
-    "#": {
-      "item": "auroral:shimmersteel_ingot"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "auroral:shimmersteel_ingot",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "###",

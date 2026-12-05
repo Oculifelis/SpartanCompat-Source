@@ -11,27 +11,21 @@
       "modid": "forbidden_arcanus"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "forbidden_arcanus:deorum_ingot"
+      "type": "neoforge:registered",
+      "value": "forbidden_arcanus:deorum_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:deorum_lance"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:deorum_lance"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:lance",
   "key": {
-    "#": {
-      "tag": "c:ingots/deorum"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/deorum",
+    "/": "spartan_weaponry_unofficial:pole",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "  #",

@@ -11,24 +11,20 @@
       "modid": "undergarden"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "undergarden:forgotten_ingot"
+      "type": "neoforge:registered",
+      "value": "undergarden:forgotten_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:forgotten_halberd"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:forgotten_halberd"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:halberd",
   "key": {
-    "#": {
-      "tag": "c:ingots/forgotten_metal"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "#c:ingots/forgotten_metal",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     " #",

@@ -11,33 +11,23 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "twilightforest:steeleaf_ingot"
+      "type": "neoforge:registered",
+      "value": "twilightforest:steeleaf_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:steeleaf_heavy_crossbow"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:steeleaf_heavy_crossbow"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:heavy_crossbow",
   "key": {
-    "#": {
-      "tag": "c:ingots/steeleaf"
-    },
-    "D": {
-      "item": "minecraft:bow"
-    },
-    "H": {
-      "item": "minecraft:tripwire_hook"
-    },
-    "P": {
-      "tag": "minecraft:planks"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/steeleaf",
+    "D": "minecraft:bow",
+    "H": "minecraft:tripwire_hook",
+    "P": "#minecraft:planks",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "#D#",
