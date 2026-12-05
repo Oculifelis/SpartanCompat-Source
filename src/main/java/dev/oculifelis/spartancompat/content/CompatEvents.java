@@ -1,7 +1,6 @@
 package dev.oculifelis.spartancompat.content;
 
 import dev.oculifelis.spartancompat.config.CompatConfig;
-import dev.oculifelis.spartancompat.effect.CompatEffects;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import org.xiyu.spartanweaponryunofficial.util.WeaponType;
@@ -12,10 +11,9 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.entity.projectile.AbstractArrow;
+import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.component.Unbreakable;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.ModifyDefaultComponentsEvent;
@@ -36,8 +34,7 @@ public final class CompatEvents {
                 net.minecraft.world.item.Rarity r = net.minecraft.world.item.Rarity.valueOf(m.rarity().toUpperCase(java.util.Locale.ROOT));
                 event.modify(item, b -> b.set(DataComponents.RARITY, r));
             }
-            if (m.unbreakable()) event.modify(item, b -> b.set(DataComponents.UNBREAKABLE, new Unbreakable(true)));
-            if (m.fireproof()) event.modify(item, b -> b.set(DataComponents.FIRE_RESISTANT, net.minecraft.util.Unit.INSTANCE));
+            if (m.unbreakable()) event.modify(item, b -> b.set(DataComponents.UNBREAKABLE, net.minecraft.util.Unit.INSTANCE));
         }
     }
 
@@ -49,13 +46,9 @@ public final class CompatEvents {
     /** The modern ranged API has spawn callbacks only. Thrown weapons already dispatch melee callbacks. */
     @SubscribeEvent
     public static void onRangedHit(LivingIncomingDamageEvent event) {
-        if (event.getSource().getEntity() instanceof LivingEntity attacker && attacker.hasEffect(CompatEffects.STUN)) {
-            event.setCanceled(true);
-            return;
-        }
         if (!(event.getSource().getDirectEntity() instanceof AbstractArrow arrow)
                 || !(arrow.getOwner() instanceof LivingEntity attacker)) return;
-        String name = arrow.getPersistentData().getString(CompatTraits.RANGED_MATERIAL);
+        String name = arrow.getPersistentData().getStringOr(CompatTraits.RANGED_MATERIAL, "");
         var material = CompatItems.MATERIALS.get(name);
         if (material == null) return;
         float damage = event.getAmount();
@@ -87,12 +80,8 @@ public final class CompatEvents {
     /** Neptune's Strike: undo water drag on marked projectiles (vanilla slows arrows to 0.6 per tick in water). */
     @SubscribeEvent
     public static void onEntityTick(EntityTickEvent.Post event) {
-        if (event.getEntity() instanceof LivingEntity living && living.hasEffect(CompatEffects.STUN)) {
-            living.setDeltaMovement(0, Math.min(0, living.getDeltaMovement().y), 0);
-            if (living instanceof net.minecraft.world.entity.Mob mob) mob.getNavigation().stop();
-        }
         if (!(event.getEntity() instanceof AbstractArrow arrow)) return;
-        if (!arrow.isInWater() || !arrow.getPersistentData().getBoolean(CompatTraits.NEPTUNE_TAG)) return;
+        if (!arrow.isInWater() || !arrow.getPersistentData().getBooleanOr(CompatTraits.NEPTUNE_TAG, false)) return;
         if (arrow.onGround() || arrow.getDeltaMovement().lengthSqr() < 1.0E-4) return;
         Vec3 v = arrow.getDeltaMovement();
         arrow.setDeltaMovement(v.scale(0.99 / 0.6));
@@ -105,7 +94,7 @@ public final class CompatEvents {
         if (player.level().isClientSide() || !CompatTraits.SELF_REPAIR.isBound()) return;
         int every = Math.max(1, (int) CompatTraits.SELF_REPAIR.get().getMagnitude());
         if ((player.level().getGameTime() + player.getId()) % every != 0) return;
-        for (ItemStack stack : player.getInventory().items) mend(stack);
+        for (ItemStack stack : player.getInventory().getNonEquipmentItems()) mend(stack);
         mend(player.getOffhandItem());
     }
 

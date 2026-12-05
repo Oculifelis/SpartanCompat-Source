@@ -11,24 +11,20 @@
       "modid": "ae2"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "ae2:certus_quartz_crystal"
+      "type": "neoforge:registered",
+      "value": "ae2:certus_quartz_crystal"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:certus_quartz_dagger"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:certus_quartz_dagger"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:dagger",
   "key": {
-    "#": {
-      "tag": "c:gems/certus_quartz"
-    },
-    "|": {
-      "tag": "spartan_weaponry_unofficial:handles"
-    }
+    "#": "#c:gems/certus_quartz",
+    "|": "#spartan_weaponry_unofficial:handles"
   },
   "pattern": [
     "#",

@@ -11,27 +11,21 @@
       "modid": "aquaculture"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "aquaculture:neptunium_ingot"
+      "type": "neoforge:registered",
+      "value": "aquaculture:neptunium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:neptunium_flanged_mace"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:neptunium_flanged_mace"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:flanged_mace",
   "key": {
-    "#": {
-      "item": "aquaculture:neptunium_ingot"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "aquaculture:neptunium_ingot",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " ##",

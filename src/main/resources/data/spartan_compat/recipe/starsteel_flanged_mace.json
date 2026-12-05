@@ -11,27 +11,21 @@
       "modid": "quiverfall"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "quiverfall:starsteel_ingot"
+      "type": "neoforge:registered",
+      "value": "quiverfall:starsteel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:starsteel_flanged_mace"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:starsteel_flanged_mace"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:flanged_mace",
   "key": {
-    "#": {
-      "item": "quiverfall:starsteel_ingot"
-    },
-    "/": {
-      "tag": "c:rods/wooden"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "quiverfall:starsteel_ingot",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " ##",

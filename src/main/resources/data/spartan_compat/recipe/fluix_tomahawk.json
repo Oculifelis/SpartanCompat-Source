@@ -11,24 +11,20 @@
       "modid": "ae2"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "ae2:fluix_crystal"
+      "type": "neoforge:registered",
+      "value": "ae2:fluix_crystal"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:fluix_tomahawk"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fluix_tomahawk"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:tomahawk",
   "key": {
-    "#": {
-      "tag": "c:gems/fluix"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:gems/fluix",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "|#",

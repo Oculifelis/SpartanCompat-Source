@@ -11,24 +11,20 @@
       "modid": "occultism"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "occultism:iesnium_ingot"
+      "type": "neoforge:registered",
+      "value": "occultism:iesnium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:iesnium_tomahawk"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:iesnium_tomahawk"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:tomahawk",
   "key": {
-    "#": {
-      "tag": "c:ingots/iesnium"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "#c:ingots/iesnium",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     "|#",

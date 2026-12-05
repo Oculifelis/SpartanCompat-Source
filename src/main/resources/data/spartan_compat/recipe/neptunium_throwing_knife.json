@@ -11,24 +11,20 @@
       "modid": "aquaculture"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "aquaculture:neptunium_ingot"
+      "type": "neoforge:registered",
+      "value": "aquaculture:neptunium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:neptunium_throwing_knife"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:neptunium_throwing_knife"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:throwing_knife",
   "key": {
-    "#": {
-      "item": "aquaculture:neptunium_ingot"
-    },
-    "|": {
-      "tag": "spartan_weaponry_unofficial:handles"
-    }
+    "#": "aquaculture:neptunium_ingot",
+    "|": "#spartan_weaponry_unofficial:handles"
   },
   "pattern": [
     "|#"

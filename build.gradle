@@ -1,7 +1,6 @@
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.148'
-    id 'idea'
 }
 
 version = "${mod_version}+${minecraft_version}-neoforge"
@@ -11,15 +10,19 @@ base {
     archivesName = mod_id
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 repositories {
     mavenCentral()
 }
 
-// Spartan Weaponry is compiled against its release jar in libs/, which tools/fetch_libs.sh fills.
-// Nothing from it ends up in the built jar. The mods present at runtime come from each run's mods/
-// folder (tools/set_mods.sh).
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+// Spartan Weaponry Unofficial is compiled against its release jar in libs/, which tools/fetch_libs.sh fills.
+// Nothing from it ends up in the built jar. Dev runs load it and the material mods from libs/runtime.
 def libJar = { String name ->
     def f = file("libs/${name}")
     if (!f.exists()) throw new GradleException("libs/${name} is missing: run tools/fetch_libs.sh first")
@@ -28,46 +31,26 @@ def libJar = { String name ->
 
 dependencies {
     compileOnly files(libJar(spartan_jar))
-    // Soft dependencies: only touched when the mod is loaded (ModList guards in SpartanCompat).
-    compileOnly files(libJar('botania-neoforge-1.21.1-457-SNAPSHOT.jar'))
-    compileOnly files(libJar('Psi-neoforge-1.21.1-110.jar'))
+    localRuntime fileTree('libs/runtime') { include '*.jar' }
 }
 
-// Dev-only GameTests: a second mod, spartan_compat_gametest, loaded only in the gameTestServer run.
-sourceSets {
-    gametest {
-        compileClasspath += sourceSets.main.output
-        runtimeClasspath += sourceSets.main.output
-    }
-}
-dependencies {
-    gametestCompileOnly files(libJar(spartan_jar))
-    gametestCompileOnly files(libJar('botania-neoforge-1.21.1-457-SNAPSHOT.jar'))
-    gametestCompileOnly files(libJar('Psi-neoforge-1.21.1-110.jar'))
+// -Pselftest: the in-game check (src/selftest), loaded only in that dev run; never in a release jar
+if (project.hasProperty('selftest')) {
+    sourceSets.main.java.srcDir 'src/selftest/java'
 }
 
 neoForge {
     version = project.neo_version
-    parchment {
-        mappingsVersion = project.parchment_mappings_version
-        minecraftVersion = project.parchment_minecraft_version
-    }
     runs {
         client {
             client()
             gameDirectory = project.file('run/client')
-            if (project.hasProperty('smoke')) systemProperty 'spartancompat.smoke', 'true'
         }
         server {
             server()
             gameDirectory = project.file('run-server')
             programArgument '--nogui'
-        }
-        gameTestServer {
-            type = "gameTestServer"
-            gameDirectory = project.file(project.findProperty('gameTestDir') ?: 'run-gametest')
-            jvmArgument '-XX:ActiveProcessorCount=4'
-            systemProperty 'neoforge.enabledGameTestNamespaces', 'spartan_compat_gametest'
+            if (project.hasProperty('selftest')) systemProperty 'spartan_compat.selftest', 'true'
         }
         configureEach {
             logLevel = org.slf4j.event.Level.INFO
@@ -78,16 +61,8 @@ neoForge {
         "${mod_id}" {
             sourceSet(sourceSets.main)
         }
-        spartan_compat_gametest {
-            sourceSet(sourceSets.gametest)
-        }
     }
 }
-neoForge.addModdingDependenciesTo(sourceSets.gametest)
-
-neoForge.runs.client.loadedMods = [neoForge.mods.spartan_compat, neoForge.mods.spartan_compat_gametest]
-neoForge.runs.server.loadedMods = [neoForge.mods.spartan_compat]
-neoForge.runs.gameTestServer.loadedMods = [neoForge.mods.spartan_compat, neoForge.mods.spartan_compat_gametest]
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
     var replaceProperties = [
@@ -106,7 +81,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
     inputs.properties replaceProperties
     expand replaceProperties
     from "src/main/templates"
-    into "build/modMetadata"
+    into "build/generated/sources/modMetadata"
 }
 sourceSets.main.resources.srcDir generateModMetadata
 neoForge.ideSyncTask generateModMetadata

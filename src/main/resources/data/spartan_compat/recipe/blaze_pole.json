@@ -7,8 +7,8 @@
       "modid": "twilightforest"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:blaze_pole"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:blaze_pole"
     }
   ],
   "pattern": [
@@ -16,9 +16,7 @@
     "# "
   ],
   "key": {
-    "#": {
-      "item": "minecraft:blaze_rod"
-    }
+    "#": "minecraft:blaze_rod"
   },
   "result": {
     "id": "spartan_compat:blaze_pole",

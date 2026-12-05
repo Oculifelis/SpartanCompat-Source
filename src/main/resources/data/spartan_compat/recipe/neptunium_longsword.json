@@ -11,24 +11,20 @@
       "modid": "aquaculture"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "aquaculture:neptunium_ingot"
+      "type": "neoforge:registered",
+      "value": "aquaculture:neptunium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:neptunium_longsword"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:neptunium_longsword"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:longsword",
   "key": {
-    "#": {
-      "item": "aquaculture:neptunium_ingot"
-    },
-    "|": {
-      "item": "spartan_weaponry_unofficial:handle"
-    }
+    "#": "aquaculture:neptunium_ingot",
+    "|": "spartan_weaponry_unofficial:handle"
   },
   "pattern": [
     " # ",

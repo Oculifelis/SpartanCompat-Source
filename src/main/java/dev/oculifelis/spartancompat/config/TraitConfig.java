@@ -1,10 +1,11 @@
 package dev.oculifelis.spartancompat.config;
 
-import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonElement;
 import java.util.Map;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.FileToIdConverter;
+import net.minecraft.resources.Identifier;
+import net.minecraft.util.ExtraCodecs;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
@@ -66,10 +67,10 @@ public final class TraitConfig {
 
     /**
      * Datapack layer: every data/&lt;namespace&gt;/spartan_compat/traits/*.json is applied on top of the config values,
-     * in id order, on each world load and /reload. Values read at startup (trait magnitudes shown in tooltips,
-     * Blazing Brand armour cuts, Twilight enchantment levels) keep their startup value.
+     * in id order, on each world load and /reload. Values read at startup (trait magnitudes shown in tooltips)
+     * keep their startup value.
      */
-    public static void applyDatapacks(Map<ResourceLocation, JsonElement> files) {
+    public static void applyDatapacks(Map<Identifier, JsonElement> files) {
         JsonObject next = base.deepCopy();
         files.entrySet().stream().sorted(Map.Entry.comparingByKey()).forEach(e -> {
             if (e.getValue().isJsonObject()) merge(next, e.getValue().getAsJsonObject(), e.getKey().toString());
@@ -78,11 +79,11 @@ public final class TraitConfig {
         values = next;
     }
 
-    public static final class Reloader extends SimpleJsonResourceReloadListener {
-        public Reloader() { super(new Gson(), "spartan_compat/traits"); }
+    public static final class Reloader extends SimpleJsonResourceReloadListener<JsonElement> {
+        public Reloader() { super(ExtraCodecs.JSON, FileToIdConverter.json("spartan_compat/traits")); }
 
         @Override
-        protected void apply(Map<ResourceLocation, JsonElement> files, ResourceManager manager, ProfilerFiller profiler) {
+        protected void apply(Map<Identifier, JsonElement> files, ResourceManager manager, ProfilerFiller profiler) {
             applyDatapacks(files);
         }
     }

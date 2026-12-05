@@ -11,24 +11,20 @@
       "modid": "occultism"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "occultism:iesnium_ingot"
+      "type": "neoforge:registered",
+      "value": "occultism:iesnium_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:iesnium_spear"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:iesnium_spear"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:spear",
   "key": {
-    "#": {
-      "tag": "c:ingots/iesnium"
-    },
-    "/": {
-      "tag": "spartan_weaponry_unofficial:poles"
-    }
+    "#": "#c:ingots/iesnium",
+    "/": "#spartan_weaponry_unofficial:poles"
   },
   "pattern": [
     "#",

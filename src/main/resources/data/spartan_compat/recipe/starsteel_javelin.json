@@ -11,24 +11,20 @@
       "modid": "quiverfall"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "quiverfall:starsteel_ingot"
+      "type": "neoforge:registered",
+      "value": "quiverfall:starsteel_ingot"
     },
     {
-      "type": "neoforge:item_exists",
-      "item": "spartan_compat:starsteel_javelin"
+      "type": "neoforge:registered",
+      "value": "spartan_compat:starsteel_javelin"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "group": "spartan_weaponry_unofficial:javelin",
   "key": {
-    "#": {
-      "item": "quiverfall:starsteel_ingot"
-    },
-    "/": {
-      "item": "spartan_weaponry_unofficial:pole"
-    }
+    "#": "quiverfall:starsteel_ingot",
+    "/": "spartan_weaponry_unofficial:pole"
   },
   "pattern": [
     "/#"
