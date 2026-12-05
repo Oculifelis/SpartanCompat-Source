@@ -129,6 +129,12 @@ public final class WeaponTests {
     private static final Set<String> BASE_TWINS = Set.of("silver");
 
     /** Materials whose source tool has no weapon ability of its own, so they carry no trait. */
+    /** Silver following Caverns and Chasms trades its undead bonus for magic damage (checked in MetalSourceTests). */
+    private static boolean silverIsMagic(String material) {
+        return "silver".equals(material) && dev.oculifelis.spartancompat.config.MetalSourceConfig.CAVERNS_AND_CHASMS
+                .equals(dev.oculifelis.spartancompat.config.MetalSourceConfig.resolve("silver"));
+    }
+
     private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium");
 
     /** Every material's trait tag loaded and holds at least one trait; force-enabled ones too. */
@@ -136,7 +142,7 @@ public final class WeaponTests {
     public static void everyMaterialHasTraits(GameTestHelper helper) {
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
-            if (!e.getValue().hasAnyBonusTraits() && !NO_TRAIT.contains(e.getKey())) problems.add(e.getKey());
+            if (!e.getValue().hasAnyBonusTraits() && !NO_TRAIT.contains(e.getKey()) && !silverIsMagic(e.getKey())) problems.add(e.getKey());
         }
         helper.assertTrue(problems.isEmpty(), "materials without traits: " + problems);
         helper.succeed();
@@ -260,7 +266,7 @@ public final class WeaponTests {
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
             String want = expected.get(e.getKey());
-            if (want == null) continue;
+            if (want == null || silverIsMagic(e.getKey())) continue;
             Set<String> have = new HashSet<>();
             for (WeaponTrait t : e.getValue().getBonusTraits()) have.add(String.valueOf(registry.getKey(t)));
             if (!have.contains(want)) problems.add(e.getKey() + " lacks " + want + " (has " + have + ")");

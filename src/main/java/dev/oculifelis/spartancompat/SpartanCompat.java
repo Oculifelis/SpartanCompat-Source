@@ -20,10 +20,17 @@ public final class SpartanCompat {
     public static final String MOD_ID = "spartan_compat";
     public static final Logger LOG = LoggerFactory.getLogger("Spartan Compat");
 
-    public SpartanCompat(IEventBus modBus) {
+    public SpartanCompat(IEventBus modBus, net.neoforged.fml.ModContainer container) {
         SpartanWeaponryAPI.assertAPIVersion(MOD_ID, 15);
         CompatConfig.load();
         TraitConfig.load();
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.COMMON, dev.oculifelis.spartancompat.config.MetalSourceConfig.SPEC, MOD_ID + "/metal_sources.toml");
+        modBus.addListener((net.neoforged.fml.event.config.ModConfigEvent.Reloading e) -> {
+            if (e.getConfig().getSpec() != dev.oculifelis.spartancompat.config.MetalSourceConfig.SPEC) return;
+            var server = net.neoforged.neoforge.server.ServerLifecycleHooks.getCurrentServer();
+            if (server != null) server.execute(dev.oculifelis.spartancompat.content.MetalSources::apply);
+        });
+        if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) dev.oculifelis.spartancompat.client.ClientSetup.init(container);
         CompatEffects.EFFECTS.register(modBus);
         dev.oculifelis.spartancompat.trait.SourceTraits.init();
         CompatTraits.TRAITS.register(modBus);
@@ -32,6 +39,7 @@ public final class SpartanCompat {
         modBus.addListener(CompatEvents::modifyComponents);
         modBus.addListener(CompatItems::addToCreativeTab);
         NeoForge.EVENT_BUS.register(CompatEvents.class);
+        NeoForge.EVENT_BUS.register(dev.oculifelis.spartancompat.content.MetalSources.class);
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.AddReloadListenerEvent e) -> e.addListener(new TraitConfig.Reloader()));
         NeoForge.EVENT_BUS.register(dev.oculifelis.spartancompat.compat.SourceEvents.class);
         modBus.addListener(dev.oculifelis.spartancompat.compat.SourceEvents::registerPayloads);

@@ -1970,5 +1970,18 @@
   "effect.spartan_compat.pulse_cooldown": "Pulse Cooldown",
   "effect.spartan_compat.pulse_cooldown.description": "Pulse Charge can't build up until this effect ends.",
   "effect.spartan_compat.stun": "Stun",
-  "effect.spartan_compat.stun.description": "Can't move or attack."
+  "effect.spartan_compat.stun.description": "Can't move or attack.",
+  "spartan_compat.configuration.metals": "Shared metals",
+  "spartan_compat.configuration.metal.silver": "Silver follows",
+  "spartan_compat.metal_sources.title": "Shared Metals",
+  "spartan_compat.metal_sources.metal.silver": "Silver",
+  "spartan_compat.metal_sources.follows": "%s follows:",
+  "spartan_compat.metal_sources.auto": "Auto",
+  "spartan_compat.metal_sources.auto.desc": "%s while it is loaded.",
+  "spartan_compat.metal_sources.auto.current": "Currently: %s",
+  "spartan_compat.metal_sources.version.silver.caverns_and_chasms": "Magic damage on hit, x3 against withers.",
+  "spartan_compat.metal_sources.version.silver.spartan": "Bonus damage against undead.",
+  "spartan_compat.metal_sources.footer": "Applies on /reload or the next world load",
+  "spartan_compat.metal_sources.none": "No shared metals in this game.",
+  "spartan_compat.metal_sources.none.desc": "A metal shows up here when two supported mods that add it are loaded, such as silver from Spartan Weaponry and Caverns and Chasms."
 }
