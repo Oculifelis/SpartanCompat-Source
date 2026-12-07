@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.11.0
+
+- Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
+- Added burning, freezing and shocking hits and extra damage against dragons for the Ice and Fire weapons
+- Added rose gold weapons for any mod that adds rose gold ingots
+- Added Gany's Collection weapons in endium, blaze and ice
+- Added Ender Warping, which lets endium weapons teleport a struck foe a few blocks away
+- Changed the Undergarden weapons to KreloX's original textures
+- Fixed missing trait names in weapon tooltips
+- Fixed weapons not taking enchantments
+- Fixed Ironwood and Steeleaf weapons missing some of their built-in enchantments
+
 ## 1.9.0
 
 - Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
