@@ -35,6 +35,50 @@
     {
       "id": "spartan_compat:fluix_throwing_knife",
       "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_throwing_knife",
+      "required": false
     }
   ]
 }

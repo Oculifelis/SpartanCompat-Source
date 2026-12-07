@@ -1,23 +1,39 @@
 # Changelog
 
+## 1.9.0
+
+- Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
+- Added burning, freezing and shocking hits and extra damage against dragons for the Ice and Fire weapons
+- Added Thaumaturge aspects for every weapon
+
+## 1.7.0
+
+- Added Thaumaturge aspects for every weapon
+- Changed the issue tracker link to the public source page
+
 ## 1.6.0
 
 - Added Minecraft 26.2 support
 
 ## 1.5.0
 
-- Arcane, Mithril and Pyrium weapons come from Iron's Spellbooks, and Shimmersteel weapons come from Auroral.
-- Pyrium weapons are fireproof and set targets on fire. Mithril weapons pierce armor, and Shimmersteel weapons repair themselves.
+- Added Arcane, Mithril and Pyrium weapons for Iron's Spells 'n Spellbooks
+- Added Shimmersteel weapons for Auroral
+- Pyrium weapons are fireproof and set targets on fire
+- Mithril weapons pierce armor
+- Shimmersteel weapons repair themselves
 - Grips and bindings on these weapons take their colours from each mod's own weapons.
 
 ## 1.3.0
 
-- Ignitium and Cursium weapons are smithed with Cataclysm's own upgrade templates, as in Spartan Cataclysm.
-- Ignitium, Cursium and Witherite weapons are Epic and survive explosions. Witherite, Ancient Metal and Black Steel weapons smelt back into ingots or nuggets.
+- Ignitium and Cursium weapons are smithed with Cataclysm's own upgrade templates
+- Ignitium, Cursium and Witherite weapons are Epic and survive explosions
+- Witherite, Ancient Metal and Black Steel weapons smelt back into ingots or nuggets
 - Cataclysm traits play Cataclysm's own sounds and particles. The trait key cataclysm_sounds_enabled turns the sounds off.
-- Mecha Smite can heal below a fixed health value instead of a fraction, and a zero wither or fire length switches that part off.
-- Each material's rarity is set in materials.json.
-- Trait effects have descriptions and the original Spartan Cataclysm icons.
+- Mecha Smite can heal below a fixed health value instead of a fraction
+- A zero wither or fire length on Mecha Smite switches that part off
+- Rarity per material in materials.json
+- Trait effect descriptions with the original Spartan Cataclysm icons
 
 ## 1.2.0
 
@@ -26,7 +42,10 @@
 ## 1.1.0
 
 - 23 new materials come from seven more mods, Botania, Ender IO, Psi, Eternal Starlight, Nature's Aura, Eidolon Repraised and L2 Complements.
-- Each one does what its mod's own sword does. Botania weapons repair from mana, Eternal Starlight ones freeze, poison or burn, and Psi weapons take bullets and cast spells.
+- Each one does what its mod's own sword does
+- Botania weapons repair from mana
+- Eternal Starlight weapons freeze, poison or burn
+- Psi weapons take bullets and cast spells
 - Dark steel weapons behead and hold their own energy. L2 Complements tooltips use L2's wording.
 
 ## 1.0.0

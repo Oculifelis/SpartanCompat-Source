@@ -10,6 +10,7 @@ Spartan Compat by Oculifelis.
 | ignitium, cursium, witherite, ancient metal, black steel | Spartan Cataclysm | Cephelo | MIT / MIT / MIT | github.com/Cephelo/SpartanCataclysm |
 | neptunium | Spartan Aquaculture | denispionicul | MIT / MIT / MIT | gitlab.com/denispionicul/SpartanWeaponryAquaculture2 |
 | necromium | Spartan Caverns and Chasms | denispionicul | MIT / MIT / MIT | gitlab.com/denispionicul/SpartanCavernsAndChasms |
+| dragonbone, flamed, iced and shocked dragonbone, fire, ice and lightning dragonsteel | Spartan Weaponry: Ice and Fire | KreloX, textures by ChoglixVT | MIT / MIT / MIT | github.com/KreloX/SpartanFire |
 | all other materials | none (Spartan Weaponry's iron sprites, recoloured by this mod) | ObliviousSpartan | Apache-2.0 | github.com/ObliviousSpartan/SpartanWeaponry |
 
 None of these pages carries a separate licence for the artwork. The add-ons' sprites are modified versions of

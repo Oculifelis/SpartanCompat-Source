@@ -1,4 +1,7 @@
 {
+  "ender_warping_chance": 0.25,
+  "ender_warping_range": 8,
+  "ender_warping_cooldown_ticks": 40,
   "neptunes_might_bonus": 0.5,
   "knightmetal_bonus": 2,
   "fiery_seconds": 15,
@@ -17,5 +20,17 @@
   "dark_steel_energy_enabled": 1,
   "empowered_hit_fe": 500,
   "empowered_hit_damage": 1,
-  "empowered_fe_per_durability": 250
+  "empowered_fe_per_durability": 250,
+  "dragonblood_flame_seconds": 5,
+  "dragonblood_frost_ticks": 100,
+  "dragonblood_frost_amplifier": 2,
+  "dragonsteel_frost_ticks": 300,
+  "dragonsteel_frost_amplifier": 2,
+  "thunderstrike_swing_fraction": 0.2,
+  "chain_lightning_range": 10,
+  "chain_lightning_targets": 10,
+  "chain_lightning_fraction": 0.5,
+  "ice_dragon_bane_bonus": 8,
+  "fire_dragon_bane_bonus": 8,
+  "dragon_bane_bonus": 4
 }

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "spartan_compat:ingredients/shocked_dragonbone"
+      }
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:shocked_dragonbone_flanged_mace"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:dragonbone_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:flanged_mace",
+  "ingredients": [
+    "spartan_compat:dragonbone_flanged_mace",
+    "#spartan_compat:ingredients/shocked_dragonbone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:shocked_dragonbone_flanged_mace"
+  }
+}

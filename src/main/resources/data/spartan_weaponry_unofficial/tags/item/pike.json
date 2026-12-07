@@ -35,6 +35,50 @@
     {
       "id": "spartan_compat:fluix_pike",
       "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_pike",
+      "required": false
     }
   ]
 }

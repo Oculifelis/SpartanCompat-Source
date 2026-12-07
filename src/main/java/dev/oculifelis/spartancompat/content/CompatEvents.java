@@ -62,6 +62,13 @@ public final class CompatEvents {
         event.setAmount(damage);
     }
 
+    /** Thunderstrike bolts spare the wielder, whose UUID rides on the bolt as a tag. */
+    @SubscribeEvent
+    public static void onLightning(net.neoforged.neoforge.event.entity.EntityStruckByLightningEvent event) {
+        var tags = event.getLightning().entityTags();
+        if (tags.contains(CompatTraits.BOLT_TAG) && tags.contains(event.getEntity().getStringUUID())) event.setCanceled(true);
+    }
+
     /** Bountiful: each drop has a chance to come twice. */
     @SubscribeEvent
     public static void onDrops(LivingDropsEvent event) {

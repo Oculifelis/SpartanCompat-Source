@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL = "https://github.com/Oculifelis/SpartanCompat/issues"
+issueTrackerURL = "https://github.com/Oculifelis/SpartanCompat-Source/issues"
 
 [[mods]]
 modId = "${mod_id}"
@@ -61,6 +61,13 @@ side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "ae2"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "ganyscollection"
 type = "optional"
 versionRange = "*"
 ordering = "AFTER"

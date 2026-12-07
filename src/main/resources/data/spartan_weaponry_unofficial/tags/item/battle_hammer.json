@@ -35,6 +35,50 @@
     {
       "id": "spartan_compat:fluix_battle_hammer",
       "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_battle_hammer",
+      "required": false
     }
   ]
 }

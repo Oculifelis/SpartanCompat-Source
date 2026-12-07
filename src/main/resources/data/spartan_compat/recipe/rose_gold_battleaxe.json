@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/rose_gold"
+      }
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:rose_gold_battleaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:battleaxe",
+  "key": {
+    "#": "#c:ingots/rose_gold",
+    "/": "#c:rods/wooden",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    " | "
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:rose_gold_battleaxe"
+  }
+}

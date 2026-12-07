@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/dagger_blocking",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/dagger",
+    "layer0": "spartan_compat:item/shocked_dragonbone_dagger"
+  }
+}

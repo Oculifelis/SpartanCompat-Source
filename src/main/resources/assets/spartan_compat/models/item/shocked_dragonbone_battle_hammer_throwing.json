@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/battle_hammer_throwing",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/battle_hammer",
+    "layer0": "spartan_compat:item/shocked_dragonbone_battle_hammer"
+  }
+}
