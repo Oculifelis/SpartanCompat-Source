@@ -64,6 +64,7 @@ public final class SelfTest {
         checks += expectTrait(fails, "ice_halberd", CompatTraits.NUMBING, true);
         checks += expectTrait(fails, "rose_gold_dagger", CompatTraits.ENDER_WARPING, false);
         checks += checkWarp(fails, server);
+        checks += PartnerTest.run(fails, server);
 
         if (fails.isEmpty()) {
             SpartanCompat.LOG.info("SELFTEST PASS {} checks", checks);
@@ -79,6 +80,12 @@ public final class SelfTest {
         var level = server.overworld();
         level.getChunk(0, 0);
         int y = level.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, 8, 8);
+        // a dry stone floor with open air above, so the spot does not depend on the seed (ocean or trees at 0,0)
+        for (int dx = -10; dx <= 10; dx++) for (int dz = -10; dz <= 10; dz++) {
+            var p = new net.minecraft.core.BlockPos(8 + dx, y - 1, 8 + dz);
+            level.setBlockAndUpdate(p, net.minecraft.world.level.block.Blocks.STONE.defaultBlockState());
+            for (int dy = 1; dy <= 4; dy++) level.setBlockAndUpdate(p.above(dy), net.minecraft.world.level.block.Blocks.AIR.defaultBlockState());
+        }
         var reason = net.minecraft.world.entity.EntitySpawnReason.COMMAND;
         var zombie = net.minecraft.world.entity.EntityTypes.ZOMBIE.create(level, reason);
         var attacker = net.minecraft.world.entity.EntityTypes.ZOMBIE.create(level, reason);

@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/greatsword_blocking",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/greatsword",
+    "layer0": "spartan_compat:item/knightmetal_greatsword"
+  }
+}

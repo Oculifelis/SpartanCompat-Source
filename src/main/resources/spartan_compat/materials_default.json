@@ -1,9 +1,11 @@
 {
   "_comment": "Built-in material table. config/spartan_compat/materials.json overrides the numbers and switches.",
   "modules": [
+    "twilightforest",
     "aquaculture",
     "quiverfall",
     "allthemodium",
+    "forbidden_arcanus",
     "occultism",
     "ae2",
     "iceandfire",
@@ -11,6 +13,85 @@
     "ganyscollection"
   ],
   "materials": [
+    {
+      "name": "ironwood",
+      "display": "Ironwood",
+      "module": "twilightforest",
+      "ingot": "twilightforest:ironwood_ingot",
+      "ingot_tag": "c:ingots/ironwood",
+      "durability": 512,
+      "speed": 6.5,
+      "damage": 2.0,
+      "enchantability": 25,
+      "incorrect_for": "twilightforest:incorrect_for_ironwood_tool",
+      "colours": [
+        "6b5a3c",
+        "a99a6b"
+      ],
+      "traits": [
+        "ironwood_enchantments"
+      ]
+    },
+    {
+      "name": "steeleaf",
+      "display": "Steeleaf",
+      "module": "twilightforest",
+      "ingot": "twilightforest:steeleaf_ingot",
+      "ingot_tag": "c:ingots/steeleaf",
+      "durability": 131,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 9,
+      "incorrect_for": "twilightforest:incorrect_for_steeleaf_tool",
+      "colours": [
+        "2e5d1f",
+        "6fae3a"
+      ],
+      "traits": [
+        "steeleaf_enchantments"
+      ]
+    },
+    {
+      "name": "knightmetal",
+      "display": "Knightmetal",
+      "module": "twilightforest",
+      "ingot": "twilightforest:knightmetal_ingot",
+      "ingot_tag": "c:ingots/knightmetal",
+      "durability": 512,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 8,
+      "incorrect_for": "twilightforest:incorrect_for_knightmetal_tool",
+      "colours": [
+        "7c8a6a",
+        "d6e0c2"
+      ],
+      "traits": [
+        "spartan_compat:armored_damage_bonus"
+      ]
+    },
+    {
+      "name": "fiery",
+      "display": "Fiery",
+      "module": "twilightforest",
+      "ingot": "twilightforest:fiery_ingot",
+      "ingot_tag": "c:ingots/fiery",
+      "durability": 1024,
+      "speed": 9.0,
+      "damage": 4.0,
+      "enchantability": 10,
+      "incorrect_for": "twilightforest:incorrect_for_fiery_tool",
+      "colours": [
+        "3a1a10",
+        "f0a020"
+      ],
+      "fireproof": true,
+      "rarity": "uncommon",
+      "traits": [
+        "spartan_weaponry_unofficial:fireproof",
+        "spartan_compat:ignite"
+      ]
+    },
     {
       "name": "neptunium",
       "display": "Neptunium",
@@ -133,6 +214,46 @@
       "traits": [
         "spartan_weaponry_unofficial:fireproof",
         "spartan_compat:self_repair"
+      ]
+    },
+    {
+      "name": "deorum",
+      "display": "Deorum",
+      "module": "forbidden_arcanus",
+      "ingot": "forbidden_arcanus:deorum_ingot",
+      "ingot_tag": "c:ingots/deorum",
+      "durability": 280,
+      "speed": 10.0,
+      "damage": 2.5,
+      "enchantability": 24,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "c17d18",
+        "ffe595"
+      ],
+      "traits": [
+        "spartan_weaponry_unofficial:lightweight_2"
+      ]
+    },
+    {
+      "name": "draco_arcanus",
+      "display": "Draco Arcanus",
+      "module": "forbidden_arcanus",
+      "ingot": "forbidden_arcanus:dragon_scale",
+      "upgrade_from_netherite": true,
+      "durability": 2661,
+      "speed": 12.0,
+      "damage": 5.0,
+      "enchantability": 20,
+      "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+      "colours": [
+        "382542",
+        "7a5e8a"
+      ],
+      "fireproof": true,
+      "traits": [
+        "spartan_weaponry_unofficial:fireproof",
+        "spartan_compat:ignite"
       ]
     },
     {

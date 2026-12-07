@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.11.0
+
+- Added Twilight Forest weapons in Ironwood, Steeleaf, Knightmetal and Fiery
+- Added Forbidden Arcanus weapons in Deorum and Draco Arcanus
+- Fixed weapons not taking enchantments
+
+## 1.10.0
+
+- Added rose gold weapons for any mod that adds rose gold ingots
+- Added Gany's Collection weapons in endium, blaze and ice
+- Added Ender Warping, which lets endium weapons teleport a struck foe a few blocks away
+- Fixed missing trait names in weapon tooltips
+
 ## 1.9.0
 
 - Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel

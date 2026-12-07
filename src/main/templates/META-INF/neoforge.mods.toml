@@ -8,6 +8,7 @@ modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "${mod_authors}"
+logoFile="spartan_compat_logo.png"
 description = '''${mod_description}'''
 
 [[dependencies.${mod_id}]]
@@ -32,6 +33,13 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${mod_id}]]
+modId = "twilightforest"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
 modId = "aquaculture"
 type = "optional"
 versionRange = "*"
@@ -47,6 +55,13 @@ side = "BOTH"
 
 [[dependencies.${mod_id}]]
 modId = "allthemodium"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "forbidden_arcanus"
 type = "optional"
 versionRange = "*"
 ordering = "AFTER"

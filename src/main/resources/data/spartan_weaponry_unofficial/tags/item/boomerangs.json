@@ -1,0 +1,108 @@
+{
+  "values": [
+    {
+      "id": "spartan_compat:ironwood_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:neptunium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:eclipse_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:allthemodium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:vibranium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:unobtainium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iesnium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:certus_quartz_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fluix_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_boomerang",
+      "required": false
+    }
+  ]
+}

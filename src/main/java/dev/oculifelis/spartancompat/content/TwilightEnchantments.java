@@ -9,6 +9,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
@@ -25,6 +26,13 @@ public final class TwilightEnchantments {
 
     private TwilightEnchantments() {}
 
+    /** Vanilla allows Knockback and Looting on its own swords and spears only; our melee weapons carry them built in. */
+    private static boolean meleeEnchantment(String key, ItemStack stack) {
+        return (key.equals("minecraft:knockback") || key.equals("minecraft:looting"))
+                && stack.is(ItemTags.create(Identifier.parse("minecraft:enchantable/sword")))
+                && !stack.is(ItemTags.create(Identifier.parse("spartan_weaponry_unofficial:enchantable/throwing_weapon")));
+    }
+
     public static void initialize(ItemStack stack, RegistryAccess access) {
         var id = BuiltInRegistries.ITEM.getKey(stack.getItem());
         if (!id.getNamespace().equals(SpartanCompat.MOD_ID)) return;
@@ -35,8 +43,9 @@ public final class TwilightEnchantments {
         EnchantmentHelper.updateEnchantments(stack, enchants -> pack.forEach((key, setting) ->
                 registry.get(ResourceKey.create(Registries.ENCHANTMENT, Identifier.parse(key))).ifPresent(holder -> {
                     int level = TraitConfig.integer(setting);
-                    if (level > 0 && holder.value().isSupportedItem(stack)) enchants.upgrade(holder, level);
+                    if (level > 0 && (holder.value().isSupportedItem(stack) || meleeEnchantment(key, stack))) enchants.upgrade(holder, level);
                 })));
-        CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> tag.putBoolean(APPLIED, true));
+        // mark only once something landed, so a stack that got nothing is looked at again
+        if (!stack.getEnchantments().isEmpty()) CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> tag.putBoolean(APPLIED, true));
     }
 }
