@@ -69,6 +69,35 @@ public final class CompatEvents {
         event.setAmount(damage);
     }
 
+    /** Thunderstrike bolts spare the wielder, whose UUID rides on the bolt as a tag. */
+    @SubscribeEvent
+    public static void onLightning(net.neoforged.neoforge.event.entity.EntityStruckByLightningEvent event) {
+        var tags = event.getLightning().getTags();
+        if (tags.contains(CompatTraits.BOLT_TAG) && tags.contains(event.getEntity().getStringUUID())) event.setCanceled(true);
+    }
+
+    /** The attack bar resets before damage is dealt, so the swing's strength is read here (Prospect). */
+    @SubscribeEvent
+    public static void onSwing(net.neoforged.neoforge.event.entity.player.AttackEntityEvent event) {
+        Player player = event.getEntity();
+        CompatTraits.markSwing(player, player.getAttackStrengthScale(0.5f) >= 1.0f);
+    }
+
+    private static final net.minecraft.tags.TagKey<net.minecraft.world.entity.EntityType<?>> NO_DOUBLE_DROPS = net.minecraft.tags.TagKey.create(
+            net.minecraft.core.registries.Registries.ENTITY_TYPE, net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("aether", "no_skyroot_double_drops"));
+
+    /** Double Drops: every drop comes twice, except from mobs the Aether's own tag leaves out, and never players. */
+    @SubscribeEvent
+    public static void onDoubleDrops(LivingDropsEvent event) {
+        if (!(event.getSource().getEntity() instanceof LivingEntity killer)) return;
+        if (!CompatTraits.has(killer.getMainHandItem(), CompatTraits.DOUBLE_DROPS)) return;
+        if (event.getEntity().getType().is(NO_DOUBLE_DROPS) || event.getEntity() instanceof Player) return;
+        List<ItemEntity> extra = new ArrayList<>();
+        for (ItemEntity drop : event.getDrops())
+            extra.add(new ItemEntity(drop.level(), drop.getX(), drop.getY(), drop.getZ(), drop.getItem().copy()));
+        event.getDrops().addAll(extra);
+    }
+
     /** Bountiful: each drop has a chance to come twice. */
     @SubscribeEvent
     public static void onDrops(LivingDropsEvent event) {

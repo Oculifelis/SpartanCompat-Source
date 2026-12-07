@@ -1,0 +1,17 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/throwing_knife_throwing",
+  "textures": {
+    "layer0": "spartan_compat:item/shinerite_throwing_knife",
+    "layer1": "spartan_compat:item/shinerite_empty",
+    "layer2": "spartan_compat:item/shinerite_throwing_knife_fittings"
+  },
+  "loader": "neoforge:item_layers",
+  "neoforge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

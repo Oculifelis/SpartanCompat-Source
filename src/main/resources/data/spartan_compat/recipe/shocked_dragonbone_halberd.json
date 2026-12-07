@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "spartan_compat:ingredients/shocked_dragonbone"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:shocked_dragonbone_halberd"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:dragonbone_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:halberd",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_halberd"
+    },
+    {
+      "tag": "spartan_compat:ingredients/shocked_dragonbone"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:shocked_dragonbone_halberd"
+  }
+}

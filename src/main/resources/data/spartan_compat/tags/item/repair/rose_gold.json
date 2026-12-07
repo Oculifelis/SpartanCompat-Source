@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "additionaladditions:rose_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/rose_gold",
+      "required": false
+    }
+  ]
+}

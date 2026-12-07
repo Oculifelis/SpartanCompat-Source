@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.9.0
+
+- Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
+- Added burning, freezing and shocking hits and extra damage against dragons for the Ice and Fire weapons
+- Added weapon tags and Thaumaturge aspects for the Spartan Weaponry Ice and Fire addon's weapons
+
+## 1.8.0
+
+- Added 24 Shinerite weapons with dyeable luminous metal, protective coating and potion imbuement from Jaam's Shinerite.
+
 ## 1.7.0
 
 - Added a Shared Metals config screen to choose which mod's silver behavior the weapons follow

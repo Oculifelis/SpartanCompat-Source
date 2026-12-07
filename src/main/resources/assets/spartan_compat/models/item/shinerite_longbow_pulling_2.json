@@ -1,0 +1,17 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/longbow_pulling",
+  "textures": {
+    "layer0": "spartan_compat:item/shinerite_longbow_pulling_2",
+    "layer1": "spartan_compat:item/shinerite_empty",
+    "layer2": "spartan_compat:item/shinerite_longbow_pulling_2_fittings"
+  },
+  "loader": "neoforge:item_layers",
+  "neoforge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyroot_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_rapier",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_rapier",
       "required": false
     },
@@ -298,6 +306,98 @@
     },
     {
       "id": "spartan_compat:abyssal_spellweave_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_rapier",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_rapier",
       "required": false
     }
   ]

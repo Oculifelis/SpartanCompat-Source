@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "spartan_compat:ingredients/fire_dragonsteel"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:fire_dragonsteel_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "key": {
+    "#": {
+      "tag": "spartan_compat:ingredients/fire_dragonsteel"
+    },
+    "/": {
+      "item": "spartan_weaponry_unofficial:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:fire_dragonsteel_javelin"
+  }
+}

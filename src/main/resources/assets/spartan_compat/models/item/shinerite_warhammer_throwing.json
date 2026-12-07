@@ -1,0 +1,18 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/warhammer_throwing",
+  "loader": "spartan_weaponry_unofficial:oil_coated_item",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/warhammer",
+    "layer0": "spartan_compat:item/shinerite_warhammer",
+    "layer1": "spartan_compat:item/shinerite_empty",
+    "layer2": "spartan_compat:item/shinerite_warhammer_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

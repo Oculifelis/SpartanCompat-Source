@@ -135,7 +135,8 @@ public final class WeaponTests {
                 .equals(dev.oculifelis.spartancompat.config.MetalSourceConfig.resolve("silver"));
     }
 
-    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium");
+    // Plain dragonbone has no trait, like Ice and Fire's own dragonbone tools; its blooded forms carry them.
+    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium", "dragonbone", "rose_gold");
 
     /** Every material's trait tag loaded and holds at least one trait; force-enabled ones too. */
     @GameTest(template = "arena")

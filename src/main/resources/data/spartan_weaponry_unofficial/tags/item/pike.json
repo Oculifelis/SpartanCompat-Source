@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyroot_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_pike",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_pike",
       "required": false
     },
@@ -298,6 +306,98 @@
     },
     {
       "id": "spartan_compat:abyssal_spellweave_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_pike",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_pike",
       "required": false
     }
   ]

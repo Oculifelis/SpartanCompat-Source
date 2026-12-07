@@ -31,8 +31,16 @@
   "legendary_monsters",
   "irons_spellbooks",
   "auroral",
-  "traveloptics"
+  "traveloptics",
+  "jaams_shinerite",
+  "iceandfire",
+  "rose_gold",
+  "ganyscollection"
  ],
+ "stand_aside": {
+  "_comment": "module -> mod id. While that mod is loaded the module registers no weapons, so a dedicated add-on for the same mod is not duplicated. Spartan Compat then only adds tags and aspects for the add-on's weapons.",
+  "iceandfire": "spartanfire"
+ },
  "materials": [
   {
    "name": "ironwood",
@@ -492,6 +500,50 @@
    ],
    "traits": [
     "spartan_compat:gravity_strike"
+   ]
+  },
+  {
+   "name": "skyroot",
+   "display": "Skyroot",
+   "module": "aether",
+   "ingot": "aether:skyroot_planks",
+   "ingot_tag": "aether:skyroot_repairing",
+   "durability": 59,
+   "speed": 2.0,
+   "damage": 0.0,
+   "enchantability": 15,
+   "incorrect_for": "minecraft:incorrect_for_wooden_tool",
+   "colours": [
+    "6a6a4a",
+    "c8c89a"
+   ],
+   "aspects": {
+    "base": "herba"
+   },
+   "traits": [
+    "spartan_compat:double_drops"
+   ]
+  },
+  {
+   "name": "holystone",
+   "display": "Holystone",
+   "module": "aether",
+   "ingot": "aether:holystone",
+   "ingot_tag": "aether:holystone_repairing",
+   "durability": 131,
+   "speed": 4.0,
+   "damage": 1.0,
+   "enchantability": 5,
+   "incorrect_for": "minecraft:incorrect_for_stone_tool",
+   "colours": [
+    "8a8a8a",
+    "e0e0e0"
+   ],
+   "aspects": {
+    "base": "terra"
+   },
+   "traits": [
+    "spartan_compat:prospect"
    ]
   },
   {
@@ -1478,6 +1530,386 @@
    "explosion_immune": true,
    "traits": [
     "spartan_compat:neptunes_might"
+   ]
+  },
+  {
+   "name": "shinerite",
+   "display": "Shinerite",
+   "module": "jaams_shinerite",
+   "ingot": "jaams_shinerite:shinerite_ingot",
+   "ingot_tag": "c:ingots/shinerite",
+   "durability": 616,
+   "speed": 6.0,
+   "damage": 1.0,
+   "enchantability": 16,
+   "colours": [
+    "6c6865",
+    "efecd8"
+   ],
+   "traits": [
+    "shinerite"
+   ],
+   "incorrect_for": "minecraft:incorrect_for_iron_tool"
+  },
+  {
+   "name": "dragonbone",
+   "display": "Dragon Bone",
+   "module": "iceandfire",
+   "ingot": "iceandfire:dragonbone",
+   "match": [
+    "iceandfire:dragonbone",
+    "#c:bones/dragon",
+    "#c:bones/dragonbone"
+   ],
+   "durability": 1660,
+   "speed": 10.0,
+   "damage": 4.0,
+   "enchantability": 22,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "5d544e",
+    "c3b386"
+   ],
+   "aspects": {
+    "base": "bestia",
+    "extra": [
+     [
+      "mortuus",
+      3
+     ]
+    ]
+   },
+   "traits": []
+  },
+  {
+   "name": "flamed_dragonbone",
+   "display": "Flamed Dragon Bone",
+   "module": "iceandfire",
+   "ingot": "iceandfire:fire_dragon_blood",
+   "match": [
+    "iceandfire:fire_dragon_blood",
+    "#c:dragon_blood/fire"
+   ],
+   "infuse_from": "dragonbone",
+   "repair": [
+    "iceandfire:dragonbone",
+    "#c:bones/dragon",
+    "#c:bones/dragonbone"
+   ],
+   "durability": 2000,
+   "speed": 10.0,
+   "damage": 5.5,
+   "enchantability": 22,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "9a4f68",
+    "eab16c"
+   ],
+   "rarity": "uncommon",
+   "aspects": {
+    "base": "bestia",
+    "extra": [
+     [
+      "ignis",
+      5
+     ]
+    ]
+   },
+   "traits": [
+    "dragonblood_flame",
+    "extra_knockback",
+    "ice_dragon_bane"
+   ]
+  },
+  {
+   "name": "iced_dragonbone",
+   "display": "Iced Dragon Bone",
+   "module": "iceandfire",
+   "ingot": "iceandfire:ice_dragon_blood",
+   "match": [
+    "iceandfire:ice_dragon_blood",
+    "#c:dragon_blood/ice"
+   ],
+   "infuse_from": "dragonbone",
+   "repair": [
+    "iceandfire:dragonbone",
+    "#c:bones/dragon",
+    "#c:bones/dragonbone"
+   ],
+   "durability": 2000,
+   "speed": 10.0,
+   "damage": 5.5,
+   "enchantability": 22,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "84265f",
+    "6fe2f8"
+   ],
+   "rarity": "uncommon",
+   "aspects": {
+    "base": "bestia",
+    "extra": [
+     [
+      "gelum",
+      5
+     ]
+    ]
+   },
+   "traits": [
+    "dragonblood_frost",
+    "fire_dragon_bane"
+   ]
+  },
+  {
+   "name": "shocked_dragonbone",
+   "display": "Shocked Dragon Bone",
+   "module": "iceandfire",
+   "ingot": "iceandfire:lightning_dragon_blood",
+   "match": [
+    "iceandfire:lightning_dragon_blood",
+    "#c:dragon_blood/lightning"
+   ],
+   "infuse_from": "dragonbone",
+   "repair": [
+    "iceandfire:dragonbone",
+    "#c:bones/dragon",
+    "#c:bones/dragonbone"
+   ],
+   "durability": 2000,
+   "speed": 10.0,
+   "damage": 5.5,
+   "enchantability": 22,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "54408a",
+    "d4bef6"
+   ],
+   "rarity": "uncommon",
+   "aspects": {
+    "base": "bestia",
+    "extra": [
+     [
+      "potentia",
+      5
+     ]
+    ]
+   },
+   "traits": [
+    "thunderstrike",
+    "dragon_bane"
+   ]
+  },
+  {
+   "name": "fire_dragonsteel",
+   "display": "Fire Dragonsteel",
+   "module": "iceandfire",
+   "ingot": "iceandfire:dragonsteel_fire_ingot",
+   "match": [
+    "iceandfire:dragonsteel_fire_ingot",
+    "#c:ingots/dragonsteel_fire",
+    "#c:ingots/fire_dragonsteel"
+   ],
+   "durability": 8000,
+   "speed": 10.0,
+   "damage": 8.0,
+   "enchantability": 21,
+   "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+   "colours": [
+    "8e2a4a",
+    "fcb04e"
+   ],
+   "rarity": "rare",
+   "aspects": {
+    "base": "metallum",
+    "extra": [
+     [
+      "ignis",
+      5
+     ],
+     [
+      "bestia",
+      3
+     ]
+    ]
+   },
+   "traits": [
+    "ignite",
+    "extra_knockback"
+   ]
+  },
+  {
+   "name": "ice_dragonsteel",
+   "display": "Ice Dragonsteel",
+   "module": "iceandfire",
+   "ingot": "iceandfire:dragonsteel_ice_ingot",
+   "match": [
+    "iceandfire:dragonsteel_ice_ingot",
+    "#c:ingots/dragonsteel_ice",
+    "#c:ingots/ice_dragonsteel"
+   ],
+   "durability": 8000,
+   "speed": 10.0,
+   "damage": 8.0,
+   "enchantability": 21,
+   "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+   "colours": [
+    "4f5a70",
+    "6fe8e6"
+   ],
+   "rarity": "rare",
+   "aspects": {
+    "base": "metallum",
+    "extra": [
+     [
+      "gelum",
+      5
+     ],
+     [
+      "bestia",
+      3
+     ]
+    ]
+   },
+   "traits": [
+    "dragonsteel_frost"
+   ]
+  },
+  {
+   "name": "lightning_dragonsteel",
+   "display": "Lightning Dragonsteel",
+   "module": "iceandfire",
+   "ingot": "iceandfire:dragonsteel_lightning_ingot",
+   "match": [
+    "iceandfire:dragonsteel_lightning_ingot",
+    "#c:ingots/dragonsteel_lightning",
+    "#c:ingots/lightning_dragonsteel"
+   ],
+   "durability": 8000,
+   "speed": 10.0,
+   "damage": 8.0,
+   "enchantability": 21,
+   "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+   "colours": [
+    "554e64",
+    "ebb9db"
+   ],
+   "rarity": "rare",
+   "aspects": {
+    "base": "metallum",
+    "extra": [
+     [
+      "potentia",
+      5
+     ],
+     [
+      "bestia",
+      3
+     ]
+    ]
+   },
+   "traits": [
+    "chain_lightning"
+   ]
+  },
+  {
+   "name": "rose_gold",
+   "display": "Rose Gold",
+   "module": "rose_gold",
+   "ingot": "additionaladditions:rose_gold_ingot",
+   "ingot_tag": "c:ingots/rose_gold",
+   "tag_gated": true,
+   "durability": 300,
+   "speed": 10.0,
+   "damage": 1.0,
+   "enchantability": 22,
+   "incorrect_for": "minecraft:incorrect_for_iron_tool",
+   "colours": [
+    "b0605a",
+    "ffc0b0"
+   ],
+   "traits": []
+  },
+  {
+   "name": "endium",
+   "display": "Endium",
+   "module": "ganyscollection",
+   "ingot": "ganyscollection:endium_ingot",
+   "ingot_tag": "c:ingots/endium",
+   "durability": 500,
+   "speed": 12.0,
+   "damage": 1.5,
+   "enchantability": 1,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "2a6b70",
+    "99fced"
+   ],
+   "aspects": {
+    "extra": [
+     [
+      "alienis",
+      3
+     ]
+    ]
+   },
+   "traits": [
+    "lightweight_1",
+    "spartan_compat:ender_warping"
+   ]
+  },
+  {
+   "name": "blaze",
+   "display": "Blaze",
+   "module": "ganyscollection",
+   "ingot": "ganyscollection:blaze_ingot",
+   "ingot_tag": "c:ingots/blaze",
+   "durability": 160,
+   "speed": 10.0,
+   "damage": 2.0,
+   "enchantability": 25,
+   "incorrect_for": "minecraft:incorrect_for_iron_tool",
+   "colours": [
+    "8a4a10",
+    "ffd856"
+   ],
+   "fireproof": true,
+   "aspects": {
+    "extra": [
+     [
+      "ignis",
+      3
+     ]
+    ]
+   },
+   "traits": [
+    "spartan_weaponry_unofficial:fireproof",
+    "spartan_compat:ignite"
+   ]
+  },
+  {
+   "name": "ice",
+   "display": "Ice",
+   "module": "ganyscollection",
+   "ingot": "minecraft:packed_ice",
+   "ingot_tag": "ganyscollection:ice_tool_materials",
+   "match": [
+    "#ganyscollection:ice_tool_materials",
+    "minecraft:packed_ice"
+   ],
+   "durability": 512,
+   "speed": 6.0,
+   "damage": 2.0,
+   "enchantability": 14,
+   "incorrect_for": "minecraft:incorrect_for_iron_tool",
+   "colours": [
+    "4a6fa8",
+    "c8dcff"
+   ],
+   "aspects": {
+    "base": "gelum"
+   },
+   "traits": [
+    "spartan_compat:numbing"
    ]
   }
  ],

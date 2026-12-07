@@ -27,6 +27,7 @@ def libJar = { String name ->
 }
 
 dependencies {
+    compileOnly files(libJar('jaams_shinerite-1.1.0-neoforge-1.21.1.jar'))
     compileOnly files(libJar(spartan_jar))
     // Soft dependencies: only touched when the mod is loaded (ModList guards in SpartanCompat).
     compileOnly files(libJar('botania-neoforge-1.21.1-457-SNAPSHOT.jar'))

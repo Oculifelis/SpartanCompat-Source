@@ -247,3 +247,17 @@ type = "optional"
 versionRange = "*"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.spartan_compat]]
+modId="jaams_shinerite"
+type="optional"
+versionRange="[1.1.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "ganyscollection"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"

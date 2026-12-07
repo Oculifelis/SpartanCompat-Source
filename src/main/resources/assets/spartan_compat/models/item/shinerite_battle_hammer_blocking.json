@@ -1,0 +1,18 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/battle_hammer_blocking",
+  "loader": "spartan_weaponry_unofficial:oil_coated_item",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/battle_hammer",
+    "layer0": "spartan_compat:item/shinerite_battle_hammer",
+    "layer1": "spartan_compat:item/shinerite_empty",
+    "layer2": "spartan_compat:item/shinerite_battle_hammer_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

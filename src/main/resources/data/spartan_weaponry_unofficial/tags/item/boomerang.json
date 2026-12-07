@@ -93,6 +93,14 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyroot_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_boomerang",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_boomerang",
       "required": false
     },
@@ -298,6 +306,98 @@
     },
     {
       "id": "spartan_compat:abyssal_spellweave_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_boomerang",
       "required": false
     }
   ]

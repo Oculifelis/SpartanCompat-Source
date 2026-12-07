@@ -35,6 +35,7 @@ public final class SpartanCompat {
         dev.oculifelis.spartancompat.trait.SourceTraits.init();
         CompatTraits.TRAITS.register(modBus);
         dev.oculifelis.spartancompat.compat.DarkSteelEnergy.COMPONENTS.register(modBus);
+        dev.oculifelis.spartancompat.content.ShineriteRecipe.SERIALIZERS.register(modBus);
         CompatItems.register(modBus);
         modBus.addListener(CompatEvents::modifyComponents);
         modBus.addListener(CompatItems::addToCreativeTab);
@@ -48,6 +49,7 @@ public final class SpartanCompat {
         if (ModList.get().isLoaded("botania")) modBus.addListener(dev.oculifelis.spartancompat.compat.BotaniaCompat::modifyComponents);
         if (ModList.get().isLoaded("botania") && !dev.oculifelis.spartancompat.compat.BotaniaCompat.HAS_REPAIR_COMPONENT)
             NeoForge.EVENT_BUS.addListener(dev.oculifelis.spartancompat.compat.BotaniaCompat::legacyRepairTick);
+        if (ModList.get().isLoaded("jaams_shinerite")) NeoForge.EVENT_BUS.register(dev.oculifelis.spartancompat.compat.ShineriteCompat.class);
         if (ModList.get().isLoaded("psi")) modBus.addListener(dev.oculifelis.spartancompat.compat.PsiCompat::registerCapabilities);
     }
 

@@ -1,0 +1,17 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/heavy_crossbow_firing",
+  "textures": {
+    "layer0": "spartan_compat:item/shinerite_heavy_crossbow_loaded",
+    "layer1": "spartan_compat:item/shinerite_empty",
+    "layer2": "spartan_compat:item/shinerite_heavy_crossbow_loaded_fittings"
+  },
+  "loader": "neoforge:item_layers",
+  "neoforge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

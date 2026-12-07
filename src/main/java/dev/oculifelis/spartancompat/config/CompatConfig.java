@@ -29,11 +29,41 @@ import net.neoforged.fml.loading.FMLPaths;
 public final class CompatConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
 
-    public record Module(String modId, boolean enabled, boolean forceEnable) {
-        /** Register this module's items: switched on, and the target mod is present or forced. */
+    /**
+     * @param standAsideFor a dedicated add-on for the same mod (stand_aside in the defaults), or null. While it is
+     *                      loaded this module registers nothing, even when forced, so its weapons are never doubled.
+     */
+    public record Module(String modId, boolean enabled, boolean forceEnable, String standAsideFor) {
+        /** Register this module's items: switched on, no stand-aside add-on loaded, and the target mod present or forced. */
         public boolean active() {
-            return enabled && (forceEnable || ModList.get().isLoaded(modId));
+            return enabled && !standingAside() && (forceEnable || present(modId));
         }
+
+        /** True while the add-on this module makes way for is loaded. */
+        public boolean standingAside() {
+            return standAsideFor != null && ModList.get().isLoaded(standAsideFor);
+        }
+    }
+
+    /**
+     * Modules named after a shared metal rather than a mod. They switch on when any loaded mod ships the common item
+     * tag for that metal, so any mod that adds the ingot brings the weapons with it.
+     */
+    public static final Map<String, String> TAG_MODULES = Map.of("rose_gold", "ingots/rose_gold");
+
+    /** True when the module's mod is loaded, or for a tag module, when a loaded mod ships its c: tag file. */
+    public static boolean present(String modId) {
+        String tag = TAG_MODULES.get(modId);
+        if (tag == null) return ModList.get().isLoaded(modId);
+        String[] path = ("data/c/tags/item/" + tag + ".json").split("/");
+        for (var info : ModList.get().getModFiles()) {
+            try {
+                if (Files.exists(info.getFile().findResource(path))) return true;
+            } catch (Exception ignored) {
+                // a mod file that cannot be searched does not provide the tag
+            }
+        }
+        return false;
     }
 
     public record Material(String name, String display, String module, String ingot, String ingotTag,
@@ -75,7 +105,12 @@ public final class CompatConfig {
             JsonObject u = obj(userModules, id);
             boolean enabled = bool(u, "enabled", !defaults.getAsJsonArray("review_pending_modules").contains(m));
             boolean force = bool(u, "force_enable", false);
-            MODULES.put(id, new Module(id, enabled, force));
+            JsonObject aside = obj(defaults, "stand_aside");
+            String standAside = aside.has(id) ? aside.get(id).getAsString() : null;
+            Module module = new Module(id, enabled, force, standAside);
+            if (module.standingAside())
+                SpartanCompat.LOG.info("{} is loaded, so the {} weapons stay unregistered; its weapons get tags and aspects instead", standAside, id);
+            MODULES.put(id, module);
             JsonObject o = new JsonObject();
             o.addProperty("enabled", enabled);
             o.addProperty("force_enable", force);
@@ -121,6 +156,7 @@ public final class CompatConfig {
         out.addProperty("_help", "modules: enabled (default true) and force_enable (register the weapons even when the"
                 + " target mod is missing; their recipes still need the ingot to exist). materials: enabled, the tier"
                 + " numbers, unbreakable, and rarity (common, uncommon, rare or epic); damage is the bonus over the weapon type's base damage, like a vanilla tool tier."
+                + " The iceandfire module registers nothing while Spartan Weaponry: Ice and Fire (spartanfire) is loaded."
                 + " Changes apply after a restart. Traits come from the data tag"
                 + " spartan_compat:materials/<name> (weapon_traits), so a datapack can change them.");
         out.add("modules", outModules);

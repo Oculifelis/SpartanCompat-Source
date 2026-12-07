@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "spartan_compat:ingredients/shocked_dragonbone"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:shocked_dragonbone_javelin"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:dragonbone_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_javelin"
+    },
+    {
+      "tag": "spartan_compat:ingredients/shocked_dragonbone"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:shocked_dragonbone_javelin"
+  }
+}
