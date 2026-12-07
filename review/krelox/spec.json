@@ -1,0 +1,299 @@
+{
+ "items": [
+  {
+   "id": "pyrope",
+   "title": "Pyrope",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Blue Skies gem. Art is KreloX's Spartan Skies sprites (MIT), unchanged. Stats follow his addon: 200 durability, lightweight. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "pyrope.png",
+     "caption": "Pyrope: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "aquite",
+   "title": "Aquite",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Blue Skies metal. Art is KreloX's Spartan Skies sprites (MIT), unchanged. 270 durability, high enchantability, no trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "aquite.png",
+     "caption": "Aquite: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "diopside",
+   "title": "Diopside",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Blue Skies gem. Art is KreloX's Spartan Skies sprites (MIT), unchanged. 1661 durability, heavy. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "diopside.png",
+     "caption": "Diopside: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "charoite",
+   "title": "Charoite",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Blue Skies gem. Art is KreloX's Spartan Skies sprites (MIT), unchanged. 1561 durability, no trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "charoite.png",
+     "caption": "Charoite: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "horizonite",
+   "title": "Horizonite",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Blue Skies fire metal. Art is KreloX's Spartan Skies sprites (MIT), unchanged. New Searing trait sets targets on fire for 3 seconds. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "horizonite.png",
+     "caption": "Horizonite: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "gobber",
+   "title": "Gobber",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Gobber mod. Art is KreloX's Spartan Gobber sprites (MIT), unchanged. 3800 durability, lightweight. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "gobber.png",
+     "caption": "Gobber: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "nether_gobber",
+   "title": "Nether Gobber",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Gobber mod. Art is KreloX's Spartan Gobber sprites (MIT), unchanged. Fireproof, lightweight, and the new Decapitate trait kills wither skeletons in one hit and always drops their skull. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "nether_gobber.png",
+     "caption": "Nether Gobber: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "end_gobber",
+   "title": "End Gobber",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Gobber mod. Art is KreloX's Spartan Gobber sprites (MIT), unchanged. Unbreakable and lightweight, like Gobber's own End tools. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "end_gobber.png",
+     "caption": "End Gobber: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "mythril",
+   "title": "Mythril",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Simple Ores. Simple Ores art is GPL, so this is our own recolour of Spartan's iron sprites using colours read off the Simple Ores mythril sword. No trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "mythril.png",
+     "caption": "Mythril: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "adamantium",
+   "title": "Adamantium",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Simple Ores. Our own recolour of Spartan's iron sprites using colours read off the Simple Ores adamantium sword (their art is GPL, not copied). No trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "adamantium.png",
+     "caption": "Adamantium: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "onyx",
+   "title": "Onyx",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Simple Ores. Our own recolour of Spartan's iron sprites using colours read off the Simple Ores onyx sword (their art is GPL, not copied). New Flame trait: bows and crossbows shoot burning arrows. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "onyx.png",
+     "caption": "Onyx: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "skyroot",
+   "title": "Skyroot",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). The Aether wood tier. Art is KreloX's Spartan Aether sprites (MIT), unchanged. Double Drops trait, like the Aether's skyroot sword. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "skyroot.png",
+     "caption": "Skyroot: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "holystone",
+   "title": "Holystone",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). The Aether stone tier. Art is KreloX's Spartan Aether sprites (MIT), unchanged. Prospect trait: full-strength hits sometimes drop an ambrosium shard, like the holystone sword. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "holystone.png",
+     "caption": "Holystone: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "skyjade",
+   "title": "Skyjade",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Deep Aether. Art is KreloX's Spartan Aether sprites (MIT), unchanged. Ethereal trait: 150% damage when new, falling to 50% as it wears. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "skyjade.png",
+     "caption": "Skyjade: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "stratus",
+   "title": "Stratus",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Deep Aether. Art is KreloX's Spartan Aether sprites (MIT), unchanged. Smithed from gravitite weapons with Deep Aether's stratus template. Gravity Strike trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "stratus.png",
+     "caption": "Stratus: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "aetherite",
+   "title": "Aetherite",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Aether Gear Expansion. Art is KreloX's Spartan Aether sprites (MIT), unchanged. Smithed from gravitite weapons. Fireproof, Reactive (adds a tenth of the last hit) and Floating (drifts down slowly in the Aether). Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "aetherite.png",
+     "caption": "Aetherite: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "rose_gold",
+   "title": "Rose Gold",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Shows up when any mod adds rose gold ingots (forge:ingots/rose_gold), for example Golden Glitter. Our own recolour of Spartan's iron sprites using Golden Glitter's rose gold sword colours. No trait. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "rose_gold.png",
+     "caption": "Rose Gold: all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "cloggrum",
+   "title": "Cloggrum (art swap)",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Undergarden metal already in the mod. Art swapped from our recolour to KreloX's Spartan Undergarden sprites (MIT, texture concepts by El Zers). Stats and traits unchanged. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "cloggrum.png",
+     "caption": "Cloggrum (art swap): all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "froststeel",
+   "title": "Froststeel (art swap)",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Undergarden metal already in the mod. Art swapped from our recolour to KreloX's Spartan Undergarden sprites (MIT, texture concepts by El Zers). Stats and traits unchanged. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "froststeel.png",
+     "caption": "Froststeel (art swap): all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "utherium",
+   "title": "Utherium (art swap)",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Undergarden metal already in the mod. Art swapped from our recolour to KreloX's Spartan Undergarden sprites (MIT, texture concepts by El Zers). Stats and traits unchanged. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "utherium.png",
+     "caption": "Utherium (art swap): all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "forgotten",
+   "title": "Forgotten Metal (art swap)",
+   "detail": "Spartan Compat 1.20.1 weapon set (all 24 Spartan weapon types, 6 per row; bow and heavy crossbow shown unloaded). Undergarden metal already in the mod. Art swapped from our recolour to KreloX's Spartan Undergarden sprites (MIT, texture concepts by El Zers). Stats and traits unchanged. Good keeps it for the next build; Needs changes or Bad sends it back for rework.",
+   "ask": "Is this weapon set ready?",
+   "images": [
+    {
+     "src": "forgotten.png",
+     "caption": "Forgotten Metal (art swap): all 24 weapon types",
+     "pixel": true
+    }
+   ]
+  },
+  {
+   "id": "aether_art",
+   "title": "Aether art",
+   "detail": "Zanite and gravitite weapons already ship with our own recolour. KreloX's Spartan Aether (MIT) has its own sprites for both. In each picture the rows alternate: first row is the current Spartan Compat art, the row under it is KreloX's for the same six weapons. Keep current leaves them as they are; Use KreloX swaps both sets to his art, like the Undergarden swap in this round.",
+   "ask": "Which art should zanite and gravitite use?",
+   "choices": [
+    "Keep current",
+    "Use KreloX"
+   ],
+   "images": [
+    {
+     "src": "aether_zanite_compare.png",
+     "caption": "Zanite: odd rows current, even rows KreloX",
+     "pixel": true
+    },
+    {
+     "src": "aether_gravitite_compare.png",
+     "caption": "Gravitite: odd rows current, even rows KreloX",
+     "pixel": true
+    }
+   ]
+  }
+ ]
+}

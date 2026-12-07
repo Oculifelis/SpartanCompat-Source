@@ -7,6 +7,7 @@ modId="spartan_compat"
 version="${mod_version}"
 displayName="Spartan Compat"
 authors="Oculifelis"
+logoFile="spartan_compat_logo.png"
 description='''Spartan Weaponry weapons in 77 materials from 29 mods plus rose gold, like Twilight Forest, Blue Skies, Gobber and the Aether. Every material has its own trait.'''
 [[dependencies.spartan_compat]]
 modId="forge"

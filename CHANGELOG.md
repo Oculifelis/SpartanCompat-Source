@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.11.0
+
+- Added Blue Skies weapons in pyrope, aquite, diopside, charoite and horizonite
+- Added Gobber weapons in gobber, nether gobber and end gobber
+- Added SimpleOres weapons in mythril, adamantium and onyx
+- Added Aether weapons in skyroot, holystone, skyjade, stratus and aetherite
+- Added rose gold weapons for any mod that adds rose gold ingots
+- Added 24 dyeable, glowing weapons for Jaam's Shinerite that accept potions
+- Changed the Undergarden weapons to KreloX's original textures
+
 ## 1.8.0
 
 - Added 24 Shinerite weapons with dyeable luminous metal, protective coating and potion imbuement from Jaam's Shinerite.
