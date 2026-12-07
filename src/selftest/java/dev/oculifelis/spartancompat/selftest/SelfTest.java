@@ -52,6 +52,19 @@ public final class SelfTest {
         checks += expectTrait(fails, "void_metal_dagger", CompatTraits.SELF_REPAIR, true);
         checks += expectTrait(fails, "dark_steel_greatsword", SourceTraits.BEHEADING, true);
         checks += expectTrait(fails, "ironwood_katana", CompatTraits.IGNITE, false);
+        checks += expectTrait(fails, "fire_dragonsteel_longsword", CompatTraits.IGNITE, true);
+        checks += expectTrait(fails, "ice_dragonsteel_spear", CompatTraits.DRAGONSTEEL_FROST, true);
+        checks += expectTrait(fails, "lightning_dragonsteel_katana", CompatTraits.CHAIN_LIGHTNING, true);
+        checks += expectTrait(fails, "flamed_dragonbone_saber", CompatTraits.ICE_DRAGON_BANE, true);
+        checks += expectTrait(fails, "iced_dragonbone_longbow", CompatTraits.DRAGONBLOOD_FROST, true);
+        checks += expectTrait(fails, "shocked_dragonbone_dagger", CompatTraits.THUNDERSTRIKE, true);
+        checks += expectTrait(fails, "dragonbone_greatsword", CompatTraits.IGNITE, false);
+        checks += expectTrait(fails, "endium_longsword", CompatTraits.ENDER_WARPING, true);
+        checks += expectTrait(fails, "blaze_katana", CompatTraits.IGNITE, true);
+        checks += expectTrait(fails, "ice_halberd", CompatTraits.NUMBING, true);
+        checks += expectTrait(fails, "rose_gold_dagger", CompatTraits.ENDER_WARPING, false);
+        checks += checkWarp(fails, server);
+        checks += PartnerTest.run(fails, server);
 
         if (fails.isEmpty()) {
             SpartanCompat.LOG.info("SELFTEST PASS {} checks", checks);
@@ -60,6 +73,48 @@ public final class SelfTest {
             SpartanCompat.LOG.error("SELFTEST FAIL {} of {} checks", fails.size(), checks);
         }
         server.halt(false);
+    }
+
+    /** Ender Warping on a zombie at the middle of chunk 0,0: moves it, honours the cooldown, and leaves a wither alone. */
+    private static int checkWarp(List<String> fails, MinecraftServer server) {
+        var level = server.overworld();
+        level.getChunk(0, 0);
+        int y = level.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, 8, 8);
+        // a dry stone floor with open air above, so the spot does not depend on the seed (ocean or trees at 0,0)
+        for (int dx = -10; dx <= 10; dx++) for (int dz = -10; dz <= 10; dz++) {
+            var p = new net.minecraft.core.BlockPos(8 + dx, y - 1, 8 + dz);
+            level.setBlockAndUpdate(p, net.minecraft.world.level.block.Blocks.STONE.defaultBlockState());
+            for (int dy = 1; dy <= 4; dy++) level.setBlockAndUpdate(p.above(dy), net.minecraft.world.level.block.Blocks.AIR.defaultBlockState());
+        }
+        var reason = net.minecraft.world.entity.EntitySpawnReason.COMMAND;
+        var zombie = net.minecraft.world.entity.EntityTypes.ZOMBIE.create(level, reason);
+        var attacker = net.minecraft.world.entity.EntityTypes.ZOMBIE.create(level, reason);
+        var wither = net.minecraft.world.entity.EntityTypes.WITHER.create(level, reason);
+        if (zombie == null || attacker == null || wither == null) {
+            fails.add("warp: could not create test mobs");
+            return 1;
+        }
+        zombie.snapTo(8.5, y, 8.5, 0, 0);
+        attacker.snapTo(8.5, y, 4.5, 0, 0);
+        wither.snapTo(8.5, y, 12.5, 0, 0);
+        level.addFreshEntity(zombie);
+        level.addFreshEntity(wither);
+        try {
+            double ox = zombie.getX(), oz = zombie.getZ();
+            boolean moved = false;
+            for (int i = 0; i < 8 && !moved; i++) moved = CompatTraits.tryWarp(zombie, attacker, 1.0);
+            if (!moved) fails.add("warp: zombie never moved");
+            else if (Math.max(Math.abs(zombie.getX() - ox), Math.abs(zombie.getZ() - oz)) < 1.5) fails.add("warp: moved under 1.5 blocks");
+            else if (!level.noCollision(zombie)) fails.add("warp: zombie inside a block");
+            if (moved && CompatTraits.tryWarp(zombie, attacker, 1.0)) fails.add("warp: cooldown ignored");
+            CompatTraits.resetWarpCooldown(attacker);
+            for (int i = 0; i < 8; i++) if (CompatTraits.tryWarp(wither, null, 1.0)) fails.add("warp: the wither warped");
+        } finally {
+            zombie.discard();
+            wither.discard();
+            attacker.discard();
+        }
+        return 4;
     }
 
     private static int expectTrait(List<String> fails, String item, net.neoforged.neoforge.registries.DeferredHolder<

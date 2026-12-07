@@ -32,8 +32,29 @@ public final class CompatConfig {
     public record Module(String modId, boolean enabled, boolean forceEnable) {
         /** Register this module's items: switched on, and the target mod is present or forced. */
         public boolean active() {
-            return enabled && (forceEnable || ModList.get().isLoaded(modId));
+            return enabled && (forceEnable || present(modId));
         }
+    }
+
+    /**
+     * Modules named after a shared metal rather than a mod. They switch on when any loaded mod ships the common item
+     * tag for that metal, so any mod that adds the ingot brings the weapons with it.
+     */
+    public static final Map<String, String> TAG_MODULES = Map.of("rose_gold", "ingots/rose_gold");
+
+    /** True when the module's mod is loaded, or for a tag module, when a loaded mod ships its c: tag file. */
+    public static boolean present(String modId) {
+        String tag = TAG_MODULES.get(modId);
+        if (tag == null) return ModList.get().isLoaded(modId);
+        String path = "data/c/tags/item/" + tag + ".json";
+        for (var info : ModList.get().getModFiles()) {
+            try {
+                if (info.getFile().getContents().containsFile(path)) return true;
+            } catch (Exception ignored) {
+                // a mod file that cannot be searched does not provide the tag
+            }
+        }
+        return false;
     }
 
     public record Material(String name, String display, String module, String ingot, String ingotTag,

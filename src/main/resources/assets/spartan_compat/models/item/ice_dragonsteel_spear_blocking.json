@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/spear_blocking",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/spear",
+    "layer0": "spartan_compat:item/ice_dragonsteel_spear"
+  }
+}

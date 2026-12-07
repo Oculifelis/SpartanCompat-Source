@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.11.0
+
+- Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
+- Added burning, freezing and shocking hits and extra damage against dragons for the Ice and Fire weapons
+- Added rose gold weapons for any mod that adds rose gold ingots
+- Fixed weapons not taking enchantments
+
+## 1.7.0
+
+- Added Thaumaturge aspects for every weapon
+- Changed the issue tracker link to the public source page
+
 ## 1.6.0
 
 - Added Minecraft 26.3 support
