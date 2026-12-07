@@ -107,3 +107,10 @@ type = "optional"
 versionRange = "*"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "ganyscollection"
+type = "optional"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

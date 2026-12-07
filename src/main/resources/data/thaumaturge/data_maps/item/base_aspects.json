@@ -14903,6 +14903,8286 @@
           "amount": 1
         }
       ]
+    },
+    "spartan_compat:dragonbone_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:dragonbone_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:dragonbone_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:flamed_dragonbone_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:flamed_dragonbone_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:iced_dragonbone_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:iced_dragonbone_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:shocked_dragonbone_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:shocked_dragonbone_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:fire_dragonsteel_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:fire_dragonsteel_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dragonsteel_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dragonsteel_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lightning_dragonsteel_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lightning_dragonsteel_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:potentia",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:bestia",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:rose_gold_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:rose_gold_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:endium_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:endium_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:alienis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:blaze_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:blaze_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:ice_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:ice_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:gelum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
     }
   }
 }

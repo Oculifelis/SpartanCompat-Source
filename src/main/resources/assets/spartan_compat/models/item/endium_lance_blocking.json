@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/lance_blocking",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/lance",
+    "layer0": "spartan_compat:item/endium_lance"
+  }
+}

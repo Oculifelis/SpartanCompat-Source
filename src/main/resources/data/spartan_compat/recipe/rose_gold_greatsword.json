@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/rose_gold"
+      }
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:rose_gold_greatsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:greatsword",
+  "key": {
+    "#": "#c:ingots/rose_gold",
+    "|": "spartan_weaponry_unofficial:handle"
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:rose_gold_greatsword"
+  }
+}

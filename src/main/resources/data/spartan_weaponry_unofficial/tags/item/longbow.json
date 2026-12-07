@@ -91,6 +91,50 @@
     {
       "id": "spartan_compat:shimmersteel_longbow",
       "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_longbow",
+      "required": false
     }
   ]
 }
