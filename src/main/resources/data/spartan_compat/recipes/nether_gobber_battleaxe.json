@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "gobber2:gobber2_ingot_nether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:nether_gobber_battleaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:battleaxe",
+  "key": {
+    "#": {
+      "item": "gobber2:gobber2_ingot_nether"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "###",
+    "#/#",
+    " | "
+  ],
+  "result": {
+    "item": "spartan_compat:nether_gobber_battleaxe",
+    "count": 1
+  }
+}

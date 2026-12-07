@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "blue_skies:pyrope_gem",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:gems/pyrope",
+      "required": false
+    }
+  ]
+}

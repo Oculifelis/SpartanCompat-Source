@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "gobber2:gobber2_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:gobber_pike"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:pike",
+  "key": {
+    "#": {
+      "item": "gobber2:gobber2_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "#",
+    "/",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:gobber_pike",
+    "count": 1
+  }
+}

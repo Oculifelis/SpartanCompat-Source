@@ -1,0 +1,17 @@
+{
+  "parent": "spartanweaponry:item/base/longsword_throwing",
+  "loader": "spartanweaponry:oil_coated_item",
+  "textures": {
+    "coating": "spartanweaponry:item/coating/longsword",
+    "layer0": "spartan_compat:item/shinerite_longsword",
+    "layer1": "spartan_compat:item/shinerite_longsword_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

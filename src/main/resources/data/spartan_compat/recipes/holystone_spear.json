@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aether:holystone"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:holystone_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "tag": "aether:holystone_repairing"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:holystone_spear",
+    "count": 1
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "spartan_compat:horizonite_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_scythe",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "gobber2:gobber2_ingot_nether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:nether_gobber_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": {
+      "item": "gobber2:gobber2_ingot_nether"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "item": "spartan_compat:nether_gobber_javelin",
+    "count": 1
+  }
+}

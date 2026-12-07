@@ -33,6 +33,85 @@ import net.minecraftforge.registries.ForgeRegistries;
 public final class ParityTests {
     private ParityTests() {}
 
+    private static net.minecraft.nbt.CompoundTag shineriteData(ItemStack stack) {
+        return stack.getOrCreateTag();
+    }
+
+    private static ItemStack craft(GameTestHelper h, int width, int height, ItemStack... stacks) {
+        var input = grid(width, height, java.util.List.of(stacks));
+        var level = h.getLevel();
+        var match = level.getRecipeManager().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING, input, level);
+        return match.map(recipe -> recipe.assemble(input, level.registryAccess())).orElse(ItemStack.EMPTY);
+    }
+
+    @GameTest(template = "arena")
+    public static void shineriteCraftingAndColor(GameTestHelper h) {
+        if (!CompatItems.MATERIALS.containsKey("shinerite") || !net.minecraftforge.fml.ModList.get().isLoaded("jaams_shinerite")) {
+            h.succeed();
+            return;
+        }
+        var ingot = BuiltInRegistries.ITEM.get(new ResourceLocation("jaams_shinerite:shinerite_ingot"));
+        var handle = BuiltInRegistries.ITEM.get(new ResourceLocation("spartanweaponry:handle"));
+        var red = craft(h, 2, 1, new ItemStack(ingot), new ItemStack(Items.RED_DYE));
+        var blue = craft(h, 2, 1, new ItemStack(ingot), new ItemStack(Items.BLUE_DYE));
+        h.assertTrue(red.is(ingot) && blue.is(ingot), "Jaam's ingot dye recipes");
+        int a = shineriteData(red).getInt("color"), b = shineriteData(blue).getInt("color");
+        int mix = 0;
+        for (int shift : new int[]{0, 8, 16}) mix |= (((a >> shift & 255) + (b >> shift & 255)) / 2) << shift;
+        var e = ItemStack.EMPTY;
+        var sword = craft(h, 3, 3, e, e, red, e, blue, e, new ItemStack(handle), e, e);
+        h.assertTrue(sword.is(BuiltInRegistries.ITEM.get(SpartanCompat.id("shinerite_katana"))) && a != b
+                && shineriteData(sword).getInt("color") == mix, "katana inherits the mixed ingot color");
+        sword.setDamageValue(19);
+        var dyed = craft(h, 2, 1, sword, new ItemStack(Items.GREEN_DYE));
+        h.assertTrue(dyed.is(sword.getItem()) && dyed.getDamageValue() == 19 && shineriteData(dyed).getInt("color") != mix, "dyeing preserves wear");
+        var coated = craft(h, 2, 1, dyed, new ItemStack(Items.HONEYCOMB));
+        h.assertTrue(coated.is(sword.getItem()) && craft(h, 2, 1, coated, new ItemStack(Items.YELLOW_DYE)).isEmpty(), "coating protects dye");
+        var pot = net.minecraft.world.item.alchemy.PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), net.minecraft.world.item.alchemy.Potions.POISON);
+        var water = net.minecraft.world.item.alchemy.PotionUtils.setPotion(new ItemStack(Items.POTION), net.minecraft.world.item.alchemy.Potions.WATER);
+        var washed = craft(h, 2, 1, dyed, water);
+        h.assertTrue(washed.is(sword.getItem()) && !shineriteData(washed).contains("color"), "water removes dye");
+        var imbued = craft(h, 2, 1, washed, pot);
+        h.assertTrue(imbued.is(sword.getItem()) && shineriteData(imbued).getInt("ImbuedUses") > 0, "lingering potion imbues cleaned weapon");
+        var bow = new ItemStack(BuiltInRegistries.ITEM.get(SpartanCompat.id("shinerite_longbow")));
+        var charged = craft(h, 2, 1, bow, pot);
+        charged.enchant(BuiltInRegistries.ENCHANTMENT.get(new ResourceLocation("jaams_shinerite:lightbringer")), 1);
+        var owner = net.minecraftforge.common.util.FakePlayerFactory.get(h.getLevel(),
+                new com.mojang.authlib.GameProfile(java.util.UUID.randomUUID(), "ShineriteTest"));
+        owner.gameMode.changeGameModeForPlayer(net.minecraft.world.level.GameType.SURVIVAL);
+        owner.setPos(h.absolutePos(new BlockPos(1, 2, 1)).getCenter());
+        owner.getInventory().add(new ItemStack(Items.ARROW, 3));
+        var target = h.spawnWithNoFreeWill(EntityType.COW, new BlockPos(4, 2, 4));
+        owner.setItemInHand(net.minecraft.world.InteractionHand.OFF_HAND, charged);
+        owner.startUsingItem(net.minecraft.world.InteractionHand.OFF_HAND);
+        int uses = shineriteData(charged).getInt("ImbuedUses");
+        charged.getItem().releaseUsing(charged, h.getLevel(), owner, charged.getUseDuration() - 80);
+        var shots = h.getLevel().getEntitiesOfClass(net.minecraft.world.entity.projectile.AbstractArrow.class,
+                owner.getBoundingBox().inflate(4), shot -> shot.getOwner() == owner);
+        h.assertTrue(shots.size() == 1, "Spartan longbow fired one arrow");
+        var arrow = shots.get(0);
+        h.assertTrue(uses > 0 && shineriteData(charged).getInt("ImbuedUses") < uses, "offhand longbow spends a potion charge");
+        owner.stopUsingItem();
+        owner.setItemInHand(net.minecraft.world.InteractionHand.OFF_HAND, ItemStack.EMPTY);
+        arrow.setPos(target.getX() - 1.5, target.getY() + 0.65, target.getZ());
+        arrow.setDeltaMovement(2.5, 0, 0);
+        arrow.tick();
+        h.assertTrue(target.hasEffect(MobEffects.POISON), "shot retains imbuement after the bow leaves the hand");
+        h.assertTrue(target.hasEffect(MobEffects.GLOWING), "Lightbringer applies on a projectile hit after switching hands");
+        target.removeEffect(MobEffects.POISON);
+        var knife = craft(h, 2, 1, new ItemStack(BuiltInRegistries.ITEM.get(SpartanCompat.id("shinerite_throwing_knife"))), pot);
+        var thrown = new ThrownProbe(owner, knife);
+        int knifeUses = shineriteData(knife).getInt("ImbuedUses");
+        target.invulnerableTime = 0;
+        thrown.setPos(target.getX() - 1.5, target.getY() + 0.65, target.getZ());
+        thrown.setDeltaMovement(2.5, 0, 0);
+        h.getLevel().addFreshEntity(thrown);
+        thrown.tick();
+        h.assertTrue(target.hasEffect(MobEffects.POISON) && shineriteData(thrown.getWeaponItem()).getInt("ImbuedUses") < knifeUses,
+                "recoverable thrown weapon applies poison and spends a charge");
+        h.succeed();
+    }
+
     private static final class ThrownProbe extends com.oblivioussp.spartanweaponry.entity.projectile.ThrowingWeaponEntity {
         ThrownProbe(net.minecraft.world.entity.LivingEntity owner, ItemStack stack) {
             super(com.oblivioussp.spartanweaponry.init.ModEntities.THROWING_WEAPON.get(), owner, owner.level());
@@ -216,7 +295,7 @@ public final class ParityTests {
                     || !(recipe instanceof net.minecraft.world.item.crafting.AbstractCookingRecipe cooking)) continue;
             var input = new SimpleContainer(cooking.getIngredients().get(0).getItems()[0].copy());
             h.assertTrue(cooking.matches(input, level) && !cooking.assemble(input, level.registryAccess()).isEmpty(), recipe.getId() + " does not smelt");
-            cooked++;
+            if (!recipe.getId().getPath().startsWith("horizonite_")) cooked++;
         }
         if (cataclysm && CompatItems.MATERIALS.containsKey("black_steel")) h.assertTrue(cooked == 6, "Expected six smelting recipes, got " + cooked);
 

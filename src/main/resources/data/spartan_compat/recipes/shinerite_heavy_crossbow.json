@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "heavy_crossbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jaams_shinerite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "jaams_shinerite:shinerite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shinerite_heavy_crossbow"
+    }
+  ],
+  "type": "jaams_shinerite:copy_nbt_shaped",
+  "group": "spartanweaponry:heavy_crossbow",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/shinerite"
+    },
+    "D": {
+      "item": "minecraft:bow"
+    },
+    "H": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "#D#",
+    "PHP",
+    " | "
+  ],
+  "result": {
+    "item": "spartan_compat:shinerite_heavy_crossbow",
+    "count": 1
+  }
+}

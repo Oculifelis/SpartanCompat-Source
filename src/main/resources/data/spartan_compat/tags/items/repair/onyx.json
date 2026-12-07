@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "simpleores:onyx_gem",
+      "required": false
+    },
+    {
+      "id": "#forge:gems/onyx",
+      "required": false
+    }
+  ]
+}

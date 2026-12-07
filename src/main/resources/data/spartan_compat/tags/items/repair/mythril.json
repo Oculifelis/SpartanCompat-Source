@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "simpleores:mythril_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/mythril",
+      "required": false
+    }
+  ]
+}

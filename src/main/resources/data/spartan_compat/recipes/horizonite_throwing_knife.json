@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "blue_skies"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "blue_skies:horizonite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:horizonite_throwing_knife"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:throwing_knife",
+  "key": {
+    "#": {
+      "tag": "blue_skies:ingots/horizonite"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "item": "spartan_compat:horizonite_throwing_knife",
+    "count": 1
+  }
+}

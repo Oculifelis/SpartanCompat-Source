@@ -7,7 +7,7 @@ modId="spartan_compat"
 version="${mod_version}"
 displayName="Spartan Compat"
 authors="Oculifelis"
-description='''Spartan Weaponry weapons in 60 materials from 23 mods, like Twilight Forest, Cataclysm, Botania and Mekanism. Every material has its own trait.'''
+description='''Spartan Weaponry weapons in 77 materials from 29 mods plus rose gold, like Twilight Forest, Blue Skies, Gobber and the Aether. Every material has its own trait.'''
 [[dependencies.spartan_compat]]
 modId="forge"
 mandatory=true
@@ -160,6 +160,48 @@ ordering="AFTER"
 side="BOTH"
 [[dependencies.spartan_compat]]
 modId="traveloptics"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="jaams_shinerite"
+mandatory=false
+versionRange="[1.1.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="blue_skies"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="gobber2"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="simpleores"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="deep_aether"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.spartan_compat]]
+modId="aethergearexpansion"
 mandatory=false
 versionRange="[0,)"
 ordering="AFTER"

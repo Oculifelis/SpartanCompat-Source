@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#spartan_compat:shinerite_weapons",
+      "required": false
+    }
+  ]
+}

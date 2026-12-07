@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "blue_skies"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "blue_skies:horizonite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:horizonite_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": {
+      "tag": "blue_skies:ingots/horizonite"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "item": "spartan_compat:horizonite_javelin",
+    "count": 1
+  }
+}

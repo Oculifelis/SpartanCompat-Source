@@ -39,6 +39,7 @@ public final class SpartanCompat {
         if (net.minecraftforge.fml.loading.FMLEnvironment.dist.isClient()) dev.oculifelis.spartancompat.client.ClientSetup.init();
         CompatEffects.EFFECTS.register(modBus);
         SourceTraits.init();
+        dev.oculifelis.spartancompat.trait.AddonTraits.init();
         CompatTraits.TRAITS.register(modBus);
         CompatItems.register(modBus);
         modBus.addListener(CompatItems::addToCreativeTab);
@@ -46,11 +47,13 @@ public final class SpartanCompat {
         MinecraftForge.EVENT_BUS.register(CompatEvents.class);
         MinecraftForge.EVENT_BUS.register(dev.oculifelis.spartancompat.content.MetalSources.class);
         MinecraftForge.EVENT_BUS.register(SourceEvents.class);
+        MinecraftForge.EVENT_BUS.register(dev.oculifelis.spartancompat.trait.AddonTraits.Events.class);
         MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.AddReloadListenerEvent e) -> e.addListener(new TraitConfig.Reloader()));
         MinecraftForge.EVENT_BUS.addGenericListener(net.minecraft.world.item.ItemStack.class, DarkSteelEnergy::attachCapabilities);
         // Botania and Psi classes are only touched when those mods are present.
         if (ModList.get().isLoaded("botania"))
             MinecraftForge.EVENT_BUS.register(dev.oculifelis.spartancompat.compat.BotaniaCompat.class);
+        if (ModList.get().isLoaded("jaams_shinerite")) MinecraftForge.EVENT_BUS.register(dev.oculifelis.spartancompat.compat.ShineriteCompat.class);
         if (ModList.get().isLoaded("psi"))
             MinecraftForge.EVENT_BUS.addGenericListener(net.minecraft.world.item.ItemStack.class,
                     dev.oculifelis.spartancompat.compat.PsiCompat::attachCapabilities);

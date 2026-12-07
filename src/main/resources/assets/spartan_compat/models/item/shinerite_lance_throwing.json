@@ -1,0 +1,17 @@
+{
+  "parent": "spartanweaponry:item/base/lance_throwing",
+  "loader": "spartanweaponry:oil_coated_item",
+  "textures": {
+    "coating": "spartanweaponry:item/coating/lance",
+    "layer0": "spartan_compat:item/shinerite_lance",
+    "layer1": "spartan_compat:item/shinerite_lance_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

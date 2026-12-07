@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jaams_shinerite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "jaams_shinerite:shinerite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shinerite_boomerang"
+    }
+  ],
+  "type": "jaams_shinerite:copy_nbt_shaped",
+  "group": "spartanweaponry:boomerang",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/shinerite"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "item": "spartan_compat:shinerite_boomerang",
+    "count": 1
+  }
+}

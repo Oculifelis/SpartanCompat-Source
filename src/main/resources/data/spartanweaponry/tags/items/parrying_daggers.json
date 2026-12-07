@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_parrying_dagger",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_parrying_dagger",
+      "required": false
     }
   ]
 }

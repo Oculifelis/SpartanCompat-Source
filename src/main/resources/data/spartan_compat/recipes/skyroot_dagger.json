@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aether:skyroot_planks"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:skyroot_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:dagger",
+  "key": {
+    "#": {
+      "tag": "aether:skyroot_repairing"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "#",
+    "|"
+  ],
+  "result": {
+    "item": "spartan_compat:skyroot_dagger",
+    "count": 1
+  }
+}

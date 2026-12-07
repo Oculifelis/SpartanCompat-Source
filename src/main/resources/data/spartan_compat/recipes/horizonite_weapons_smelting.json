@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "blue_skies"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "blue_skies:horizonite_nugget"
+    }
+  ],
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "spartan_compat:horizonite_weapons"
+  },
+  "result": "blue_skies:horizonite_nugget",
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_javelin",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_javelin",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "blue_skies:horizonite_ingot",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:ingots/horizonite",
+      "required": false
+    }
+  ]
+}

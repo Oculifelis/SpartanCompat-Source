@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "aethergearexpansion"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aethergearexpansion:aetherite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:aetherite_halberd"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:gravitite_halberd"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "aethergearexpansion:aetherite_upgrade_smithing_template"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "aethergearexpansion:aetherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "spartan_compat:gravitite_halberd"
+  },
+  "addition": {
+    "item": "aethergearexpansion:aetherite_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:aetherite_halberd"
+  }
+}

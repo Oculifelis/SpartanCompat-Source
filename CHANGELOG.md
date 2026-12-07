@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0
+
+- Added 24 Shinerite weapons with dyeable luminous metal, protective coating and potion imbuement from Jaam's Shinerite.
+
 ## 1.7.0 for 1.20.1 Forge
 
 - Added a Shared Metals config screen to choose which mod's silver behavior the weapons follow

@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jaams_shinerite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "jaams_shinerite:shinerite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shinerite_spear"
+    }
+  ],
+  "type": "jaams_shinerite:copy_nbt_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/shinerite"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:shinerite_spear",
+    "count": 1
+  }
+}

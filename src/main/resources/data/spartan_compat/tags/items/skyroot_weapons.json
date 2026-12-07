@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "spartan_compat:skyroot_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_scythe",
+      "required": false
+    }
+  ]
+}

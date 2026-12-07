@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deep_aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deep_aether:skyjade"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:skyjade_greatsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:greatsword",
+  "key": {
+    "#": {
+      "item": "deep_aether:skyjade"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " # ",
+    "###",
+    "#|#"
+  ],
+  "result": {
+    "item": "spartan_compat:skyjade_greatsword",
+    "count": 1
+  }
+}

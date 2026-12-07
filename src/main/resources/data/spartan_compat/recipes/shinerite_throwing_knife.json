@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jaams_shinerite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "jaams_shinerite:shinerite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shinerite_throwing_knife"
+    }
+  ],
+  "type": "jaams_shinerite:copy_nbt_shaped",
+  "group": "spartanweaponry:throwing_knife",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/shinerite"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "item": "spartan_compat:shinerite_throwing_knife",
+    "count": 1
+  }
+}

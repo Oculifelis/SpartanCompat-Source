@@ -49,6 +49,8 @@ dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
     implementation fg.deobf('local:SpartanWeaponry:1.20.1-forge-3.2.1-all')
     // Soft dependencies: only touched when the mod is loaded (ModList guards in SpartanCompat).
+    compileOnly fg.deobf('local:jaams_shinerite:1.1.0-forge-1.20.1')
+    if (project.hasProperty('shineriteTest') || project.hasProperty('full')) runtimeOnly fg.deobf('local:jaams_shinerite:1.1.0-forge-1.20.1')
     compileOnly fg.deobf('local:Botania:1.20.1-456-FORGE')
     compileOnly fg.deobf('local:Psi:1.20.1-102')
     if (project.hasProperty('full')) {

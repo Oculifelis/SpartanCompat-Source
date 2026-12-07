@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_tomahawk",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_tomahawk",
+      "required": false
     }
   ]
 }

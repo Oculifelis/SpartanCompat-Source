@@ -39,6 +39,17 @@ public final class SourceTraits {
         });
     }
 
+    public static final RegistryObject<WeaponTrait> SHINERITE = R.register("shinerite",
+            () -> new CompatTrait("shinerite", TraitQuality.POSITIVE) {
+                @Override
+                public void onProjectileSpawn(WeaponMaterial material, net.minecraft.world.entity.projectile.AbstractArrow arrow) {
+                    super.onProjectileSpawn(material, arrow);
+                    if (ModList.get().isLoaded("jaams_shinerite")) {
+                        dev.oculifelis.spartancompat.compat.ShineriteCompat.chargeShot(arrow);
+                    }
+                }
+            }.setUniversal());
+
     // ---- Botania ----
     /** Mends from the wielder's mana like Botania's tools. The repair itself runs in BotaniaCompat. */
     public static final RegistryObject<WeaponTrait> MANA_REPAIR = marker("mana_repair", 0, false);

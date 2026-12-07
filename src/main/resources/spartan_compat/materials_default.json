@@ -23,7 +23,14 @@
     "naturesaura",
     "l2complements",
     "elementus",
-    "traveloptics"
+    "traveloptics",
+    "jaams_shinerite",
+    "blue_skies",
+    "gobber2",
+    "simpleores",
+    "deep_aether",
+    "aethergearexpansion",
+    "rose_gold"
   ],
   "materials": [
     {
@@ -1153,6 +1160,327 @@
       "traits": [
         "spartan_compat:numbing"
       ]
+    },
+    {
+      "name": "shinerite",
+      "display": "Shinerite",
+      "module": "jaams_shinerite",
+      "ingot": "jaams_shinerite:shinerite_ingot",
+      "ingot_tag": "forge:ingots/shinerite",
+      "durability": 616,
+      "speed": 6.0,
+      "damage": 1.0,
+      "enchantability": 16,
+      "colours": [
+        "6c6865",
+        "efecd8"
+      ],
+      "traits": [
+        "shinerite"
+      ]
+    },
+    {
+      "name": "pyrope",
+      "display": "Pyrope",
+      "module": "blue_skies",
+      "ingot": "blue_skies:pyrope_gem",
+      "ingot_tag": "blue_skies:gems/pyrope",
+      "durability": 200,
+      "speed": 11.0,
+      "damage": 1.5,
+      "enchantability": 10,
+      "colours": [
+        "a8263a",
+        "ff7a8a"
+      ],
+      "traits": [
+        "spartanweaponry:lightweight_1"
+      ]
+    },
+    {
+      "name": "aquite",
+      "display": "Aquite",
+      "module": "blue_skies",
+      "ingot": "blue_skies:aquite",
+      "ingot_tag": "blue_skies:gems/aquite",
+      "durability": 270,
+      "speed": 6.0,
+      "damage": 2.0,
+      "enchantability": 32,
+      "colours": [
+        "2a5fb0",
+        "8fd8ff"
+      ],
+      "traits": []
+    },
+    {
+      "name": "diopside",
+      "display": "Diopside",
+      "module": "blue_skies",
+      "ingot": "blue_skies:diopside_gem",
+      "ingot_tag": "blue_skies:gems/diopside",
+      "durability": 1661,
+      "speed": 6.0,
+      "damage": 5.0,
+      "enchantability": 14,
+      "colours": [
+        "2f8a3a",
+        "9cf08a"
+      ],
+      "traits": [
+        "spartanweaponry:heavy_1"
+      ]
+    },
+    {
+      "name": "charoite",
+      "display": "Charoite",
+      "module": "blue_skies",
+      "ingot": "blue_skies:charoite",
+      "ingot_tag": "blue_skies:gems/charoite",
+      "durability": 1561,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 10,
+      "colours": [
+        "5a2a8a",
+        "d09cff"
+      ],
+      "traits": []
+    },
+    {
+      "name": "horizonite",
+      "display": "Horizonite",
+      "module": "blue_skies",
+      "ingot": "blue_skies:horizonite_ingot",
+      "ingot_tag": "blue_skies:ingots/horizonite",
+      "durability": 250,
+      "speed": 8.0,
+      "damage": 2.0,
+      "enchantability": 10,
+      "colours": [
+        "c0501a",
+        "ffc060"
+      ],
+      "smelts_into": "blue_skies:horizonite_nugget",
+      "traits": [
+        "spartan_compat:searing"
+      ]
+    },
+    {
+      "name": "gobber",
+      "display": "Gobber",
+      "module": "gobber2",
+      "ingot": "gobber2:gobber2_ingot",
+      "durability": 3800,
+      "speed": 9.0,
+      "damage": 7.0,
+      "enchantability": 20,
+      "colours": [
+        "2a6fd0",
+        "8ad8ff"
+      ],
+      "traits": [
+        "spartanweaponry:lightweight_1"
+      ]
+    },
+    {
+      "name": "nether_gobber",
+      "display": "Nether Gobber",
+      "module": "gobber2",
+      "ingot": "gobber2:gobber2_ingot_nether",
+      "durability": 5200,
+      "speed": 12.0,
+      "damage": 9.0,
+      "enchantability": 25,
+      "colours": [
+        "9a1a1a",
+        "ff7060"
+      ],
+      "fireproof": true,
+      "traits": [
+        "spartanweaponry:fireproof",
+        "spartan_compat:decapitate",
+        "spartanweaponry:lightweight_2"
+      ]
+    },
+    {
+      "name": "end_gobber",
+      "display": "End Gobber",
+      "module": "gobber2",
+      "ingot": "gobber2:gobber2_ingot_end",
+      "durability": 8000,
+      "speed": 14.0,
+      "damage": 12.0,
+      "enchantability": 30,
+      "colours": [
+        "5a1a8a",
+        "e0a0ff"
+      ],
+      "unbreakable": true,
+      "traits": [
+        "spartanweaponry:lightweight_3"
+      ]
+    },
+    {
+      "name": "mythril",
+      "display": "Mythril",
+      "module": "simpleores",
+      "ingot": "simpleores:mythril_ingot",
+      "ingot_tag": "forge:ingots/mythril",
+      "durability": 800,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 12,
+      "colours": [
+        "3a6a9a",
+        "9ad0f0"
+      ],
+      "traits": []
+    },
+    {
+      "name": "adamantium",
+      "display": "Adamantium",
+      "module": "simpleores",
+      "ingot": "simpleores:adamantium_ingot",
+      "ingot_tag": "forge:ingots/adamantium",
+      "durability": 1150,
+      "speed": 14.0,
+      "damage": 3.0,
+      "enchantability": 3,
+      "colours": [
+        "2a6a2a",
+        "8ae08a"
+      ],
+      "traits": []
+    },
+    {
+      "name": "onyx",
+      "display": "Onyx",
+      "module": "simpleores",
+      "ingot": "simpleores:onyx_gem",
+      "ingot_tag": "forge:gems/onyx",
+      "durability": 3280,
+      "speed": 10.0,
+      "damage": 5.0,
+      "enchantability": 15,
+      "colours": [
+        "1a1a1e",
+        "6a5a70"
+      ],
+      "traits": [
+        "spartan_compat:flame"
+      ]
+    },
+    {
+      "name": "skyroot",
+      "display": "Skyroot",
+      "module": "aether",
+      "ingot": "aether:skyroot_planks",
+      "ingot_tag": "aether:skyroot_repairing",
+      "durability": 59,
+      "speed": 2.0,
+      "damage": 0.0,
+      "enchantability": 15,
+      "colours": [
+        "6a6a4a",
+        "c8c89a"
+      ],
+      "traits": [
+        "spartan_compat:double_drops"
+      ]
+    },
+    {
+      "name": "holystone",
+      "display": "Holystone",
+      "module": "aether",
+      "ingot": "aether:holystone",
+      "ingot_tag": "aether:holystone_repairing",
+      "durability": 131,
+      "speed": 4.0,
+      "damage": 1.0,
+      "enchantability": 5,
+      "colours": [
+        "8a8a8a",
+        "e0e0e0"
+      ],
+      "traits": [
+        "spartan_compat:prospect"
+      ]
+    },
+    {
+      "name": "skyjade",
+      "display": "Skyjade",
+      "module": "deep_aether",
+      "ingot": "deep_aether:skyjade",
+      "durability": 150,
+      "speed": 10.0,
+      "damage": 2.0,
+      "enchantability": 10,
+      "colours": [
+        "3a9a5a",
+        "b0f0c0"
+      ],
+      "traits": [
+        "spartan_compat:ethereal"
+      ]
+    },
+    {
+      "name": "stratus",
+      "display": "Stratus",
+      "module": "deep_aether",
+      "ingot": "deep_aether:stratus_ingot",
+      "upgrade_from_material": "gravitite",
+      "upgrade_template": "deep_aether:stratus_smithing_template",
+      "durability": 2031,
+      "speed": 9.0,
+      "damage": 4.0,
+      "enchantability": 15,
+      "colours": [
+        "5a4a9a",
+        "c0b0ff"
+      ],
+      "traits": [
+        "spartan_compat:gravity_strike"
+      ]
+    },
+    {
+      "name": "aetherite",
+      "display": "Aetherite",
+      "module": "aethergearexpansion",
+      "ingot": "aethergearexpansion:aetherite_ingot",
+      "upgrade_from_material": "gravitite",
+      "upgrade_template": "aethergearexpansion:aetherite_upgrade_smithing_template",
+      "durability": 2031,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 15,
+      "colours": [
+        "3a5aa0",
+        "a0e0ff"
+      ],
+      "fireproof": true,
+      "traits": [
+        "spartanweaponry:fireproof",
+        "spartan_compat:reactive",
+        "spartan_compat:floating"
+      ]
+    },
+    {
+      "name": "rose_gold",
+      "display": "Rose Gold",
+      "module": "rose_gold",
+      "ingot": "goldenglitter:rose_gold_ingot",
+      "ingot_tag": "forge:ingots/rose_gold",
+      "tag_gated": true,
+      "durability": 300,
+      "speed": 10.0,
+      "damage": 1.0,
+      "enchantability": 22,
+      "colours": [
+        "b0605a",
+        "ffc0b0"
+      ],
+      "traits": []
     }
   ],
   "review_pending_modules": []

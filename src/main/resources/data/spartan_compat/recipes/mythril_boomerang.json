@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "simpleores"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "simpleores:mythril_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:mythril_boomerang"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:boomerang",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/mythril"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "item": "spartan_compat:mythril_boomerang",
+    "count": 1
+  }
+}

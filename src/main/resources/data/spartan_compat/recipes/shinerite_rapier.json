@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "jaams_shinerite"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "jaams_shinerite:shinerite_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shinerite_rapier"
+    }
+  ],
+  "type": "jaams_shinerite:copy_nbt_shaped",
+  "group": "spartanweaponry:rapier",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/shinerite"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "item": "spartan_compat:shinerite_rapier",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "parent": "spartanweaponry:item/base/parrying_dagger_blocking",
+  "loader": "spartanweaponry:oil_coated_item",
+  "textures": {
+    "coating": "spartanweaponry:item/coating/parrying_dagger",
+    "layer0": "spartan_compat:item/shinerite_parrying_dagger",
+    "layer1": "spartan_compat:item/shinerite_parrying_dagger_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

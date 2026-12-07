@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "simpleores"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "simpleores:onyx_gem"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:onyx_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:halberd",
+  "key": {
+    "#": {
+      "tag": "forge:gems/onyx"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "item": "spartan_compat:onyx_halberd",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "blue_skies:diopside_gem",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:gems/diopside",
+      "required": false
+    }
+  ]
+}

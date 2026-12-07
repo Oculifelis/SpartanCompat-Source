@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "saber"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deep_aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deep_aether:skyjade"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:skyjade_saber"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:saber",
+  "key": {
+    "#": {
+      "item": "deep_aether:skyjade"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    " #",
+    "#|"
+  ],
+  "result": {
+    "item": "spartan_compat:skyjade_saber",
+    "count": 1
+  }
+}

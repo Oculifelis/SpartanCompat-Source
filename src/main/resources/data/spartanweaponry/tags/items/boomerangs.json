@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_boomerang",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_boomerang",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "parent": "spartanweaponry:item/base/battle_hammer",
+  "loader": "spartanweaponry:oil_coated_item",
+  "overrides": [
+    {
+      "model": "spartan_compat:item/shinerite_battle_hammer_blocking",
+      "predicate": {
+        "spartanweaponry:blocking": 1.0
+      }
+    },
+    {
+      "model": "spartan_compat:item/shinerite_battle_hammer_throwing",
+      "predicate": {
+        "spartanweaponry:throwing": 1.0
+      }
+    }
+  ],
+  "textures": {
+    "coating": "spartanweaponry:item/coating/battle_hammer",
+    "layer0": "spartan_compat:item/shinerite_battle_hammer",
+    "layer1": "spartan_compat:item/shinerite_battle_hammer_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

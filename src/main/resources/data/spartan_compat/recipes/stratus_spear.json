@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "deep_aether"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deep_aether:stratus_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:stratus_spear"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:gravitite_spear"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "deep_aether:stratus_smithing_template"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "deep_aether:stratus_smithing_template"
+  },
+  "base": {
+    "item": "spartan_compat:gravitite_spear"
+  },
+  "addition": {
+    "item": "deep_aether:stratus_ingot"
+  },
+  "result": {
+    "item": "spartan_compat:stratus_spear"
+  }
+}

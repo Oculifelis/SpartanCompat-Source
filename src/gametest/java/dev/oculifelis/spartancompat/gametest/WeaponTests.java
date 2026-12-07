@@ -126,7 +126,7 @@ public final class WeaponTests {
             CompatConfig.Material m = CompatItems.SETTINGS.get(CompatItems.MATERIAL_OF.get(path));
             // recipes also need the module's mod: a vanilla ingot (lapis) with the mod absent gives none
             boolean ingotExists = BuiltInRegistries.ITEM.containsKey(new ResourceLocation(m.ingot()))
-                    && ModList.get().isLoaded(m.module());
+                    && CompatConfig.present(m.module());
             int n = counts.getOrDefault(item.get(), 0);
             if (ingotExists && n != (m.name().equals("fiery") ? 2 : 1)) problems.add(path + " has " + n + " recipes");
             if (!ingotExists && n != 0) problems.add(path + " has a recipe but " + m.ingot() + " is missing");
@@ -138,7 +138,8 @@ public final class WeaponTests {
     }
 
     /** Materials whose source tool has no weapon ability of its own, so they carry no trait. */
-    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium");
+    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium",
+            "aquite", "charoite", "mythril", "adamantium", "rose_gold");
 
     /** Every material's trait tag loaded and holds at least one trait; force-enabled ones too. */
     @GameTest(template = "arena")
@@ -264,7 +265,19 @@ public final class WeaponTests {
                 Map.entry("abyssal_spellweave", "spartan_compat:neptunes_might"),
                 Map.entry("tectonic", "spartan_compat:gravity_strike"),
                 Map.entry("hullbreaker_steel", "spartan_compat:neptunes_strike"),
-                Map.entry("lightning_spellweave", "spartan_compat:numbing"));
+                Map.entry("lightning_spellweave", "spartan_compat:numbing"),
+                Map.entry("pyrope", "spartanweaponry:lightweight_1"),
+                Map.entry("diopside", "spartanweaponry:heavy_1"),
+                Map.entry("horizonite", "spartan_compat:searing"),
+                Map.entry("gobber", "spartanweaponry:lightweight_1"),
+                Map.entry("nether_gobber", "spartan_compat:decapitate"),
+                Map.entry("end_gobber", "spartanweaponry:lightweight_3"),
+                Map.entry("onyx", "spartan_compat:flame"),
+                Map.entry("skyroot", "spartan_compat:double_drops"),
+                Map.entry("holystone", "spartan_compat:prospect"),
+                Map.entry("skyjade", "spartan_compat:ethereal"),
+                Map.entry("stratus", "spartan_compat:gravity_strike"),
+                Map.entry("aetherite", "spartan_compat:reactive"));
         var registry = RegistryManager.ACTIVE.getRegistry(com.oblivioussp.spartanweaponry.api.WeaponTraits.REGISTRY_KEY);
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {

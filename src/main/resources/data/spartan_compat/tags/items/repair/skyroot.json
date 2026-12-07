@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "aether:skyroot_planks",
+      "required": false
+    },
+    {
+      "id": "#aether:skyroot_repairing",
+      "required": false
+    }
+  ]
+}

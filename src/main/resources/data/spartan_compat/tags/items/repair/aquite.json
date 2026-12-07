@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "blue_skies:aquite",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:gems/aquite",
+      "required": false
+    }
+  ]
+}

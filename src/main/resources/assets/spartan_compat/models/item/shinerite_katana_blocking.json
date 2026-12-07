@@ -1,0 +1,17 @@
+{
+  "parent": "spartanweaponry:item/base/katana_blocking",
+  "loader": "spartanweaponry:oil_coated_item",
+  "textures": {
+    "coating": "spartanweaponry:item/coating/katana",
+    "layer0": "spartan_compat:item/shinerite_katana",
+    "layer1": "spartan_compat:item/shinerite_katana_fittings"
+  },
+  "forge_data": {
+    "layers": {
+      "0": {
+        "block_light": 15,
+        "sky_light": 15
+      }
+    }
+  }
+}

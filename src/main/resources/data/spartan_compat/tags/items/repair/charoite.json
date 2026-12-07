@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "blue_skies:charoite",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:gems/charoite",
+      "required": false
+    }
+  ]
+}

@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_heavy_crossbow",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_heavy_crossbow",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "simpleores"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "simpleores:onyx_gem"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:onyx_boomerang"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:boomerang",
+  "key": {
+    "#": {
+      "tag": "forge:gems/onyx"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "item": "spartan_compat:onyx_boomerang",
+    "count": 1
+  }
+}

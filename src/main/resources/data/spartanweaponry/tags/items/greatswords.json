@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_greatsword",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_greatsword",
+      "required": false
     }
   ]
 }

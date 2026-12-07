@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "spartan_compat:aetherite_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_battle_hammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_halberd",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_battleaxe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_scythe",
+      "required": false
+    }
+  ]
+}

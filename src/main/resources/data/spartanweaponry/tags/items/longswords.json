@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_longsword",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_longsword",
+      "required": false
     }
   ]
 }

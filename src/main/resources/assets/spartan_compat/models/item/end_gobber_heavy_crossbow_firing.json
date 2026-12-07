@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/heavy_crossbow_firing",
+  "textures": {
+    "layer0": "spartan_compat:item/end_gobber_heavy_crossbow_loaded"
+  }
+}

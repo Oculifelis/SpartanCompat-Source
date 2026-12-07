@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "jaams_shinerite:shinerite_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/shinerite",
+      "required": false
+    }
+  ]
+}

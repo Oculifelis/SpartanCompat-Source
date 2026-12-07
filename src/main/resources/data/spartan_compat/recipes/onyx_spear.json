@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "simpleores"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "simpleores:onyx_gem"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:onyx_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "tag": "forge:gems/onyx"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:onyx_spear",
+    "count": 1
+  }
+}

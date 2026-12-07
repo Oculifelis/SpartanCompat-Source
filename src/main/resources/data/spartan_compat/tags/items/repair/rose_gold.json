@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "goldenglitter:rose_gold_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/rose_gold",
+      "required": false
+    }
+  ]
+}

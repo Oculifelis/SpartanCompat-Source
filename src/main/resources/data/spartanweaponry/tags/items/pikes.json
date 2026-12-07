@@ -239,6 +239,78 @@
     {
       "id": "spartan_compat:lightning_spellweave_pike",
       "required": false
+    },
+    {
+      "id": "spartan_compat:shinerite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrope_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aquite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:diopside_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:charoite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:horizonite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyroot_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:holystone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:skyjade_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:aetherite_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:rose_gold_pike",
+      "required": false
     }
   ]
 }
