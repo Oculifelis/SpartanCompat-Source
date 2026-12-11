@@ -82,6 +82,11 @@ public final class SourceTraitTests {
     @GameTest(template = "arena")
     public static void manaRepair(GameTestHelper helper) {
         for (String m : new String[]{"manasteel", "elementium", "terrasteel"}) assertCarries(helper, m, SourceTraits.MANA_REPAIR);
+        // Botania Revived mends everything in this tag.
+        var repairable = net.minecraft.tags.TagKey.create(net.minecraft.core.registries.Registries.ITEM,
+                ResourceLocation.parse("botania:mana_repairable"));
+        for (String m : new String[]{"manasteel", "elementium", "terrasteel"})
+            helper.assertTrue(weapon(helper, m).is(repairable), m + " is not in botania:mana_repairable");
         if (ModList.get().isLoaded("botania")) {
             var type = BuiltInRegistries.DATA_COMPONENT_TYPE.get(ResourceLocation.parse("botania:mana_repair"));
             // Botania 455 and older have no such component; legacyManaRepair covers those.
@@ -97,7 +102,7 @@ public final class SourceTraitTests {
     /** Botania without the MANA_REPAIR component: damaged weapons mend from a mana tablet each player tick. */
     @GameTest(template = "arena")
     public static void legacyManaRepair(GameTestHelper helper) {
-        if (!ModList.get().isLoaded("botania") || dev.oculifelis.spartancompat.compat.BotaniaCompat.HAS_REPAIR_COMPONENT) {
+        if (!ModList.get().isLoaded("botania") || !dev.oculifelis.spartancompat.compat.BotaniaCompat.LEGACY_REPAIR) {
             helper.succeed();
             return;
         }

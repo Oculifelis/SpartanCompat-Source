@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.11.0.1
+
+- Fixed a crash with Botania Revived
+- Added mana repair and the Terra beam for Botania Revived
+- Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel
+- Added burning, freezing and shocking hits and extra damage against dragons for the Ice and Fire weapons
+- Added weapon tags and Thaumaturge aspects for the Spartan Weaponry Ice and Fire addon's weapons
+- Added Aether weapons in skyroot and holystone
+- Added rose gold weapons for any mod that adds rose gold ingots
+- Added 24 dyeable, glowing weapons for Jaam's Shinerite that accept potions
+- Added Gany's Collection weapons in endium, blaze and ice
+- Added Ender Warping, which lets endium weapons teleport a struck foe a few blocks away
+- Changed the Undergarden weapons to KreloX's original textures
+
 ## 1.11.0
 
 - Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel

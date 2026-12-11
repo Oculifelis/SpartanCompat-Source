@@ -47,7 +47,7 @@ public final class SpartanCompat {
         modBus.addListener(dev.oculifelis.spartancompat.compat.DarkSteelEnergy::registerCapabilities);
         // Botania and Psi classes are only touched when those mods are present.
         if (ModList.get().isLoaded("botania")) modBus.addListener(dev.oculifelis.spartancompat.compat.BotaniaCompat::modifyComponents);
-        if (ModList.get().isLoaded("botania") && !dev.oculifelis.spartancompat.compat.BotaniaCompat.HAS_REPAIR_COMPONENT)
+        if (ModList.get().isLoaded("botania") && dev.oculifelis.spartancompat.compat.BotaniaCompat.LEGACY_REPAIR)
             NeoForge.EVENT_BUS.addListener(dev.oculifelis.spartancompat.compat.BotaniaCompat::legacyRepairTick);
         if (ModList.get().isLoaded("jaams_shinerite")) NeoForge.EVENT_BUS.register(dev.oculifelis.spartancompat.compat.ShineriteCompat.class);
         if (ModList.get().isLoaded("psi")) modBus.addListener(dev.oculifelis.spartancompat.compat.PsiCompat::registerCapabilities);
