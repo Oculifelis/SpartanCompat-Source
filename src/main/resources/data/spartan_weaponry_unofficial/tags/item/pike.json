@@ -101,6 +101,38 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyjade_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_pike",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_pike",
       "required": false
     },

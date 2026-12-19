@@ -10,6 +10,9 @@
   "undergarden",
   "deeperdarker",
   "aether",
+  "deep_aether",
+  "gobber2",
+  "simpleores",
   "allthemodium",
   "mekanismtools",
   "malum",
@@ -40,6 +43,10 @@
  "stand_aside": {
   "_comment": "module -> mod id. While that mod is loaded the module registers no weapons, so a dedicated add-on for the same mod is not duplicated. Spartan Compat then only adds tags and aspects for the add-on's weapons.",
   "iceandfire": "spartanfire"
+ },
+ "module_markers": {
+  "_comment": "module -> a file only the supported mod ships. Another mod with the same id (ExoticMoss's Simple Ores also uses simpleores) leaves the module off.",
+  "simpleores": "assets/simpleores/models/item/mythril_ingot.json"
  },
  "materials": [
   {
@@ -544,6 +551,155 @@
    },
    "traits": [
     "spartan_compat:prospect"
+   ]
+  },
+  {
+   "name": "skyjade",
+   "display": "Skyjade",
+   "module": "deep_aether",
+   "ingot": "deep_aether:skyjade",
+   "durability": 150,
+   "speed": 10.0,
+   "damage": 2.0,
+   "enchantability": 10,
+   "incorrect_for": "minecraft:incorrect_for_gold_tool",
+   "colours": [
+    "3a9a5a",
+    "b0f0c0"
+   ],
+   "traits": [
+    "spartan_compat:ethereal"
+   ]
+  },
+  {
+   "name": "stratus",
+   "display": "Stratus",
+   "module": "deep_aether",
+   "ingot": "deep_aether:stratus_ingot",
+   "upgrade_from_material": "gravitite",
+   "upgrade_template": "deep_aether:stratus_smithing_template",
+   "durability": 2031,
+   "speed": 9.0,
+   "damage": 4.0,
+   "enchantability": 15,
+   "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+   "colours": [
+    "5a4a9a",
+    "c0b0ff"
+   ],
+   "traits": [
+    "spartan_compat:gravity_strike"
+   ]
+  },
+  {
+   "name": "gobber",
+   "display": "Gobber",
+   "module": "gobber2",
+   "ingot": "gobber2:gobber2_ingot",
+   "durability": 3800,
+   "speed": 9.0,
+   "damage": 7.0,
+   "enchantability": 20,
+   "incorrect_for": "c:incorrect_for_overworld_gobber_tool",
+   "colours": [
+    "2a6fd0",
+    "8ad8ff"
+   ],
+   "traits": [
+    "spartan_weaponry_unofficial:lightweight_1"
+   ]
+  },
+  {
+   "name": "nether_gobber",
+   "display": "Nether Gobber",
+   "module": "gobber2",
+   "ingot": "gobber2:gobber2_ingot_nether",
+   "durability": 5200,
+   "speed": 12.0,
+   "damage": 9.0,
+   "enchantability": 25,
+   "incorrect_for": "c:incorrect_for_nether_gobber_tool",
+   "colours": [
+    "9a1a1a",
+    "ff7060"
+   ],
+   "fireproof": true,
+   "traits": [
+    "spartan_weaponry_unofficial:fireproof",
+    "spartan_compat:decapitate",
+    "spartan_weaponry_unofficial:lightweight_2"
+   ]
+  },
+  {
+   "name": "end_gobber",
+   "display": "End Gobber",
+   "module": "gobber2",
+   "ingot": "gobber2:gobber2_ingot_end",
+   "durability": 8000,
+   "speed": 14.0,
+   "damage": 12.0,
+   "enchantability": 30,
+   "incorrect_for": "c:incorrect_for_end_gobber_tool",
+   "colours": [
+    "5a1a8a",
+    "e0a0ff"
+   ],
+   "unbreakable": true,
+   "traits": [
+    "spartan_weaponry_unofficial:lightweight_3"
+   ]
+  },
+  {
+   "name": "mythril",
+   "display": "Mythril",
+   "module": "simpleores",
+   "ingot": "simpleores:mythril_ingot",
+   "ingot_tag": "c:ingots/mythril",
+   "durability": 800,
+   "speed": 8.0,
+   "damage": 3.0,
+   "enchantability": 12,
+   "incorrect_for": "minecraft:incorrect_for_iron_tool",
+   "colours": [
+    "3a6a9a",
+    "9ad0f0"
+   ],
+   "traits": []
+  },
+  {
+   "name": "adamantium",
+   "display": "Adamantium",
+   "module": "simpleores",
+   "ingot": "simpleores:adamantium_ingot",
+   "ingot_tag": "c:ingots/adamantium",
+   "durability": 1150,
+   "speed": 14.0,
+   "damage": 3.0,
+   "enchantability": 3,
+   "incorrect_for": "minecraft:incorrect_for_iron_tool",
+   "colours": [
+    "2a6a2a",
+    "8ae08a"
+   ],
+   "traits": []
+  },
+  {
+   "name": "onyx",
+   "display": "Onyx",
+   "module": "simpleores",
+   "ingot": "simpleores:onyx_gem",
+   "ingot_tag": "c:gems/onyx",
+   "durability": 3280,
+   "speed": 10.0,
+   "damage": 5.0,
+   "enchantability": 15,
+   "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+   "colours": [
+    "1a1a1e",
+    "6a5a70"
+   ],
+   "traits": [
+    "spartan_compat:flame"
    ]
   },
   {

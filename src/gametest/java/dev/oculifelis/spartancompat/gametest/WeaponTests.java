@@ -135,8 +135,10 @@ public final class WeaponTests {
                 .equals(dev.oculifelis.spartancompat.config.MetalSourceConfig.resolve("silver"));
     }
 
-    // Plain dragonbone has no trait, like Ice and Fire's own dragonbone tools; its blooded forms carry them.
-    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium", "dragonbone", "rose_gold");
+    // Plain dragonbone has no trait, like Ice and Fire's own dragonbone tools; its blooded forms carry them. Simple Ores'
+    // mythril and adamantium swords have no ability of their own either.
+    private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium", "dragonbone", "rose_gold",
+            "mythril", "adamantium");
 
     /** Every material's trait tag loaded and holds at least one trait; force-enabled ones too. */
     @GameTest(template = "arena")
@@ -225,6 +227,12 @@ public final class WeaponTests {
                 Map.entry("warden", "spartan_compat:darkening"),
                 Map.entry("zanite", "spartan_compat:zanite_strength"),
                 Map.entry("gravitite", "spartan_compat:gravity_strike"),
+                Map.entry("skyjade", "spartan_compat:ethereal"),
+                Map.entry("stratus", "spartan_compat:gravity_strike"),
+                Map.entry("gobber", "spartan_weaponry_unofficial:lightweight_1"),
+                Map.entry("nether_gobber", "spartan_compat:decapitate"),
+                Map.entry("end_gobber", "spartan_weaponry_unofficial:lightweight_3"),
+                Map.entry("onyx", "spartan_compat:flame"),
                 Map.entry("allthemodium", "spartan_weaponry_unofficial:shield_breach"),
                 Map.entry("vibranium", "spartan_weaponry_unofficial:armor_piercing"),
                 Map.entry("unobtainium", "spartan_compat:self_repair"),

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gobber2"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "gobber2:gobber2_ingot_end"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "spartan_compat:end_gobber_throwing_knife"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:throwing_knife",
+  "key": {
+    "#": {
+      "item": "gobber2:gobber2_ingot_end"
+    },
+    "|": {
+      "tag": "spartan_weaponry_unofficial:handles"
+    }
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:end_gobber_throwing_knife"
+  }
+}

@@ -32,11 +32,25 @@ public final class CompatConfig {
     /**
      * @param standAsideFor a dedicated add-on for the same mod (stand_aside in the defaults), or null. While it is
      *                      loaded this module registers nothing, even when forced, so its weapons are never doubled.
+     * @param marker        a file the right mod ships (module_markers in the defaults), or null. Some mod ids are
+     *                      shared by unrelated mods; the module only counts its mod as present when that file is in it.
      */
-    public record Module(String modId, boolean enabled, boolean forceEnable, String standAsideFor) {
+    public record Module(String modId, boolean enabled, boolean forceEnable, String standAsideFor, String marker) {
         /** Register this module's items: switched on, no stand-aside add-on loaded, and the target mod present or forced. */
         public boolean active() {
-            return enabled && !standingAside() && (forceEnable || present(modId));
+            return enabled && !standingAside() && (forceEnable || (present(modId) && hasMarker()));
+        }
+
+        /** True when there is no marker, or the loaded mod with this id ships the marker file. */
+        public boolean hasMarker() {
+            if (marker == null) return true;
+            var file = ModList.get().getModFileById(modId);
+            if (file == null) return false;
+            try {
+                return Files.exists(file.getFile().findResource(marker.split("/")));
+            } catch (Exception e) {
+                return false;
+            }
         }
 
         /** True while the add-on this module makes way for is loaded. */
@@ -107,7 +121,10 @@ public final class CompatConfig {
             boolean force = bool(u, "force_enable", false);
             JsonObject aside = obj(defaults, "stand_aside");
             String standAside = aside.has(id) ? aside.get(id).getAsString() : null;
-            Module module = new Module(id, enabled, force, standAside);
+            JsonObject markers = obj(defaults, "module_markers");
+            Module module = new Module(id, enabled, force, standAside, markers.has(id) ? markers.get(id).getAsString() : null);
+            if (enabled && !force && ModList.get().isLoaded(id) && !module.hasMarker())
+                SpartanCompat.LOG.info("The loaded {} mod is not the one the {} module supports ({} is missing), so its weapons stay unregistered", id, id, module.marker());
             if (module.standingAside())
                 SpartanCompat.LOG.info("{} is loaded, so the {} weapons stay unregistered; its weapons get tags and aspects instead", standAside, id);
             MODULES.put(id, module);

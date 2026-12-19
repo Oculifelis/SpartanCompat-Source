@@ -11,7 +11,7 @@ import net.minecraft.world.phys.Vec3;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
-/** Aether skyroot and holystone traits, Gany's Collection endium, blaze and ice, and the Ender Warping trait. */
+/** Aether skyroot and holystone traits, Deep Aether, Gobber and SimpleOres materials, Gany's Collection endium, blaze and ice, and the Ender Warping trait. */
 @GameTestHolder(SpartanCompatGameTestMod.ID)
 @PrefixGameTestTemplate(false)
 public final class KreloxGanysTests {
@@ -28,6 +28,75 @@ public final class KreloxGanysTests {
         SourceTraitTests.assertCarries(helper, "ice", CompatTraits.NUMBING);
         SourceTraitTests.weapon(helper, "rose_gold");
         helper.assertTrue(SourceTraitTests.weapon(helper, "endium").getMaxDamage() == 500, "endium durability not 500");
+        helper.succeed();
+    }
+
+    /** Deep Aether: skyjade hits at 150% when new, 100% half worn and near 50% at the end; stratus flings like gravitite. */
+    @GameTest(template = "arena")
+    public static void deepAetherTraits(GameTestHelper helper) {
+        SourceTraitTests.assertCarries(helper, "skyjade", CompatTraits.ETHEREAL);
+        SourceTraitTests.assertCarries(helper, "stratus", CompatTraits.GRAVITY_STRIKE);
+        var s = SourceTraitTests.weapon(helper, "skyjade");
+        helper.assertTrue(s.getMaxDamage() == 150, "skyjade durability not 150");
+        helper.assertTrue(SourceTraitTests.weapon(helper, "stratus").getMaxDamage() == 2031, "stratus durability not 2031");
+        helper.assertTrue(Math.abs(CompatTraits.etherealFactor(s, 0.5f) - 1.5f) < 0.01f, "new skyjade not 150%");
+        s.setDamageValue(s.getMaxDamage() / 2);
+        helper.assertTrue(Math.abs(CompatTraits.etherealFactor(s, 0.5f) - 1.0f) < 0.02f, "half-worn skyjade not 100%");
+        s.setDamageValue(s.getMaxDamage() - 1);
+        helper.assertTrue(CompatTraits.etherealFactor(s, 0.5f) < 0.52f, "worn skyjade not near 50%");
+        if (net.neoforged.fml.ModList.get().isLoaded("deep_aether")) {
+            // A gravitite weapon, the stratus template and a stratus ingot make the stratus weapon, keeping its wear.
+            var items = net.minecraft.core.registries.BuiltInRegistries.ITEM;
+            var gravitite = SourceTraitTests.weapon(helper, "gravitite");
+            gravitite.setDamageValue(7);
+            var input = new net.minecraft.world.item.crafting.SmithingRecipeInput(
+                    new net.minecraft.world.item.ItemStack(items.get(net.minecraft.resources.ResourceLocation.parse("deep_aether:stratus_smithing_template"))),
+                    gravitite,
+                    new net.minecraft.world.item.ItemStack(items.get(net.minecraft.resources.ResourceLocation.parse("deep_aether:stratus_ingot"))));
+            var level = helper.getLevel();
+            var out = level.getRecipeManager().getRecipeFor(net.minecraft.world.item.crafting.RecipeType.SMITHING, input, level)
+                    .map(r -> r.value().assemble(input, level.registryAccess())).orElse(net.minecraft.world.item.ItemStack.EMPTY);
+            helper.assertTrue(out.getItem() == SourceTraitTests.weapon(helper, "stratus").getItem(), "smithing gave " + out);
+            helper.assertTrue(out.getDamageValue() == 7, "stratus upgrade lost the wear");
+        }
+        helper.succeed();
+    }
+
+    /** Gobber and Simple Ores: tier numbers, unbreakable and fireproof settings, Decapitate and Flame. */
+    @GameTest(template = "arena")
+    public static void gobberAndSimpleOres(GameTestHelper helper) {
+        var items = dev.oculifelis.spartancompat.content.CompatItems.SETTINGS;
+        SourceTraitTests.assertCarries(helper, "nether_gobber", CompatTraits.DECAPITATE);
+        helper.assertTrue(SourceTraitTests.weapon(helper, "end_gobber").getMaxDamage() == 8000, "end gobber durability");
+        helper.assertTrue(items.get("end_gobber").unbreakable(), "end gobber not unbreakable");
+        helper.assertTrue(items.get("nether_gobber").fireproof(), "nether gobber not fireproof");
+        SourceTraitTests.weapon(helper, "gobber");
+        // Decapitate: one hit kills a wither skeleton, whatever the damage.
+        var skel = helper.spawnWithNoFreeWill(EntityType.WITHER_SKELETON, B);
+        float dealt = CompatTraits.DECAPITATE.get().getMeleeCallback().orElseThrow().modifyDamageDealt(
+                SourceTraitTests.mat(helper, "nether_gobber"), 1.0f, helper.getLevel().damageSources().generic(), null, skel);
+        helper.assertTrue(dealt > skel.getHealth(), "decapitate dealt only " + dealt);
+        skel.discard();
+        // The simpleores module only counts SimpleOres itself, never another mod with the same id.
+        var module = dev.oculifelis.spartancompat.config.CompatConfig.module("simpleores");
+        helper.assertTrue(module.marker() != null, "simpleores module has no marker");
+        boolean loaded = net.neoforged.fml.ModList.get().isLoaded("simpleores");
+        if (loaded && !module.hasMarker() && !module.forceEnable()) {
+            helper.assertTrue(!items.containsKey("mythril") && !items.containsKey("onyx"), "weapons registered for a different simpleores mod");
+            helper.succeed();
+            return;
+        }
+        if (loaded) helper.assertTrue(module.hasMarker(), "SimpleOres is loaded but its marker file was not found");
+        SourceTraitTests.weapon(helper, "mythril");
+        SourceTraitTests.weapon(helper, "adamantium");
+        // Flame is a ranged trait, so the onyx longbow carries it.
+        var bow = net.minecraft.core.registries.BuiltInRegistries.ITEM.get(dev.oculifelis.spartancompat.SpartanCompat.id(
+                dev.oculifelis.spartancompat.content.CompatItems.itemId("onyx", org.xiyu.spartanweaponryunofficial.api.SpartanWeaponryAPI.WeaponItemType.LONGBOW)));
+        helper.assertTrue(CompatTraits.has(new net.minecraft.world.item.ItemStack(bow), CompatTraits.FLAME), "onyx longbow lacks flame");
+        // Flame: an arrow from an onyx bow leaves burning.
+        var arrow = new net.minecraft.world.entity.projectile.Arrow(EntityType.ARROW, helper.getLevel());
+        CompatTraits.FLAME.get().getRangedCallback().orElseThrow().onProjectileSpawn(SourceTraitTests.mat(helper, "onyx"), arrow);
+        helper.assertTrue(arrow.isOnFire(), "onyx arrow not burning");
         helper.succeed();
     }
 

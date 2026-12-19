@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.12.0
+
+- Added Deep Aether weapons in skyjade and stratus
+- Added Ethereal, which makes skyjade weapons hit hardest when new
+- Added stratus weapons as a smithing upgrade of gravitite weapons
+- Added Gobber weapons in gobber, nether gobber and end gobber
+- Added SimpleOres Recontinued weapons in mythril, adamantium and onyx
+- Added Decapitate, which lets nether gobber weapons kill wither skeletons in one hit for their skull
+- Added Flame, which makes onyx bows fire burning arrows
+
 ## 1.11.0.1
 
 - Fixed a crash with Botania Revived

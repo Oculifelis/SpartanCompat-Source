@@ -439,6 +439,44 @@ public final class CompatTraits {
                 }
             }.setMagnitude(0.04f).setUniversal());
 
+    /** Skyjade: hits hardest when new and weakens as it wears, from 150% down to 50% damage. Magnitude is the spread. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> ETHEREAL = TRAITS.register("ethereal",
+            () -> new CompatTrait("ethereal", TraitQuality.NEUTRAL) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    if (attacker == null) return damage;
+                    return damage * etherealFactor(attacker.getMainHandItem(), magnitude);
+                }
+            }.setMagnitude(0.5f).setMelee());
+
+    /** Damage factor for Ethereal: 1 + spread when new, 1 - spread at the last point of durability. */
+    public static float etherealFactor(ItemStack stack, float spread) {
+        if (stack.isEmpty() || !stack.isDamageableItem() || stack.getMaxDamage() <= 0) return 1.0f + spread;
+        float used = stack.getDamageValue() / (float) stack.getMaxDamage();
+        return 1.0f + spread - 2.0f * spread * used;
+    }
+
+    /** Nether Gobber: kills wither skeletons in one hit and always drops their skull. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> DECAPITATE = TRAITS.register("decapitate",
+            () -> new CompatTrait("decapitate", TraitQuality.POSITIVE) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    if (!(victim instanceof net.minecraft.world.entity.monster.WitherSkeleton) || victim.level().isClientSide()) return damage;
+                    victim.spawnAtLocation(net.minecraft.world.item.Items.WITHER_SKELETON_SKULL, 1);
+                    return Math.max(damage, victim.getHealth() + victim.getAbsorptionAmount() + 1000f);
+                }
+            }.setMelee().setThrowing());
+
+    /** Onyx: arrows leave the bow burning. Magnitude is seconds. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> FLAME = TRAITS.register("flame",
+            () -> new CompatTrait("flame", TraitQuality.POSITIVE) {
+                @Override
+                public void onProjectileSpawn(WeaponMaterial material, AbstractArrow projectile) {
+                    super.onProjectileSpawn(material, projectile);
+                    projectile.igniteForSeconds(magnitude);
+                }
+            }.setMagnitude(100.0f).setRanged());
+
     /** Last game tick each attacker warped a foe, for Ender Warping's cooldown. */
     private static final java.util.Map<LivingEntity, Long> LAST_WARP = java.util.Collections.synchronizedMap(new java.util.WeakHashMap<>());
 

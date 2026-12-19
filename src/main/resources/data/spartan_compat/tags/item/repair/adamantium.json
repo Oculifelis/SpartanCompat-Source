@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "simpleores:adamantium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/adamantium",
+      "required": false
+    }
+  ]
+}

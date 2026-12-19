@@ -101,6 +101,38 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyjade_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_longsword",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_longsword",
       "required": false
     },

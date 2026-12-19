@@ -101,6 +101,38 @@
       "required": false
     },
     {
+      "id": "spartan_compat:skyjade_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:stratus_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:gobber_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:nether_gobber_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:end_gobber_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_spear",
+      "required": false
+    },
+    {
       "id": "spartan_compat:allthemodium_spear",
       "required": false
     },
