@@ -26,7 +26,7 @@ glowstone, lapis, soul stained steel, hallowed gold, deorum, draco arcanus) had 
 Spartan Weaponry's own iron weapon sprites, recoloured by this mod: each metal pixel's brightness is mapped onto that
 material's colours, and for most materials the wooden grip and copper bindings are moved onto colours that suit the
 material's mod (its wood, its trim metal). Only colours were read from those mods; no file of theirs is copied.
-Outlines and shading are Spartan's. Rose gold, endium, blaze and ice are recoloured the same way.
+Outlines and shading are Spartan's. Rose gold, endium, blaze, ice, manasteel, elementium, terrasteel, mythril, adamantium and onyx are recoloured the same way.
 
 The licence texts are in `licenses/`. CREDITS.md lists which add-on each material's sprites come from and how each licence was checked.
 
@@ -36,7 +36,7 @@ To the authors above, whose material lists and trait ideas this mod follows, to 
 Weaponry, and to the authors of its unofficial NeoForge port, which this mod builds on.
 
 Twilight Forest, Aquaculture 2, L_Ender's Cataclysm, Caverns and Chasms, Thaumaturge, The Undergarden, Deeper and
-Darker, The Aether, Allthemodium, Mekanism Tools, Malum, Forbidden Arcanus, Ice and Fire and Gany's Collection belong to their authors. This mod refers
+Darker, The Aether, Allthemodium, Mekanism Tools, Malum, Forbidden Arcanus, Ice and Fire, Gany's Collection, Botania, SimpleOres and Auroral belong to their authors. This mod refers
 to their items by id only and copies none of their files.
 
 ## Parity code in 0.2.0

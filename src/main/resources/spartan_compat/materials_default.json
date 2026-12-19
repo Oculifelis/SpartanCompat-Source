@@ -14,7 +14,11 @@
     "auroral",
     "iceandfire",
     "rose_gold",
-    "ganyscollection"
+    "ganyscollection",
+    "mekanismtools",
+    "create",
+    "botania",
+    "simpleores"
   ],
   "materials": [
     {
@@ -728,6 +732,234 @@
       },
       "traits": [
         "chain_lightning"
+      ]
+    },
+    {
+      "name": "osmium",
+      "display": "Osmium",
+      "module": "mekanismtools",
+      "ingot": "mekanism:ingot_osmium",
+      "ingot_tag": "c:ingots/osmium",
+      "durability": 1024,
+      "speed": 7.0,
+      "damage": 3.0,
+      "enchantability": 14,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "a0abca",
+        "f9fcff"
+      ],
+      "traits": [
+        "spartan_weaponry_unofficial:heavy_2"
+      ]
+    },
+    {
+      "name": "refined_obsidian",
+      "display": "Refined Obsidian",
+      "module": "mekanismtools",
+      "ingot": "mekanism:ingot_refined_obsidian",
+      "ingot_tag": "c:ingots/refined_obsidian",
+      "durability": 4096,
+      "speed": 12.0,
+      "damage": 6.0,
+      "enchantability": 18,
+      "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+      "colours": [
+        "64518b",
+        "c09fbf"
+      ],
+      "fireproof": true,
+      "traits": [
+        "spartan_weaponry_unofficial:fireproof",
+        "spartan_weaponry_unofficial:heavy_2"
+      ]
+    },
+    {
+      "name": "refined_glowstone",
+      "display": "Refined Glowstone",
+      "module": "mekanismtools",
+      "ingot": "mekanism:ingot_refined_glowstone",
+      "ingot_tag": "c:ingots/refined_glowstone",
+      "durability": 384,
+      "speed": 15.0,
+      "damage": 3.5,
+      "enchantability": 20,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "ffdf7f",
+        "fffef9"
+      ],
+      "traits": [
+        "spartan_compat:glow_mark"
+      ]
+    },
+    {
+      "name": "lapis",
+      "display": "Lapis Lazuli",
+      "module": "mekanismtools",
+      "ingot": "minecraft:lapis_lazuli",
+      "ingot_tag": "c:gems/lapis",
+      "durability": 128,
+      "speed": 9.0,
+      "damage": 1.5,
+      "enchantability": 32,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "2a4cb0",
+        "7aa0ff"
+      ],
+      "traits": [
+        "spartan_compat:bountiful"
+      ]
+    },
+    {
+      "name": "brass",
+      "display": "Brass",
+      "module": "create",
+      "ingot": "create:brass_ingot",
+      "ingot_tag": "c:ingots/brass",
+      "durability": 250,
+      "speed": 6,
+      "damage": 2,
+      "enchantability": 18,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "67421a",
+        "ffde8b"
+      ],
+      "traits": [
+        "lightweight_1"
+      ]
+    },
+    {
+      "name": "zinc",
+      "display": "Zinc",
+      "module": "create",
+      "ingot": "create:zinc_ingot",
+      "ingot_tag": "c:ingots/zinc",
+      "durability": 200,
+      "speed": 5,
+      "damage": 1.5,
+      "enchantability": 14,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "3a4c43",
+        "d5e7d2"
+      ],
+      "traits": [
+        "extra_knockback"
+      ]
+    },
+    {
+      "name": "manasteel",
+      "display": "Manasteel",
+      "module": "botania",
+      "ingot": "botania:manasteel_ingot",
+      "ingot_tag": "c:ingots/manasteel",
+      "durability": 300,
+      "speed": 6.2,
+      "damage": 2.0,
+      "enchantability": 20,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "211aa6",
+        "a5f1f9"
+      ],
+      "traits": [
+        "mana_repair"
+      ]
+    },
+    {
+      "name": "elementium",
+      "display": "Elementium",
+      "module": "botania",
+      "ingot": "botania:elementium_ingot",
+      "ingot_tag": "c:ingots/elementium",
+      "durability": 720,
+      "speed": 6.2,
+      "damage": 2.0,
+      "enchantability": 20,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "621180",
+        "f1babe"
+      ],
+      "traits": [
+        "mana_repair",
+        "pixie_affinity"
+      ]
+    },
+    {
+      "name": "terrasteel",
+      "display": "Terrasteel",
+      "module": "botania",
+      "ingot": "botania:terrasteel_ingot",
+      "ingot_tag": "c:ingots/terrasteel",
+      "durability": 2300,
+      "speed": 9.0,
+      "damage": 4.0,
+      "enchantability": 26,
+      "incorrect_for": "minecraft:incorrect_for_netherite_tool",
+      "colours": [
+        "095c23",
+        "b8faa4"
+      ],
+      "traits": [
+        "mana_repair"
+      ],
+      "fireproof": true
+    },
+    {
+      "name": "mythril",
+      "display": "Mythril",
+      "module": "simpleores",
+      "ingot": "simpleores:mythril_ingot",
+      "ingot_tag": "c:ingots/mythril",
+      "durability": 800,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 12,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "3a6a9a",
+        "9ad0f0"
+      ],
+      "traits": []
+    },
+    {
+      "name": "adamantium",
+      "display": "Adamantium",
+      "module": "simpleores",
+      "ingot": "simpleores:adamantium_ingot",
+      "ingot_tag": "c:ingots/adamantium",
+      "durability": 1150,
+      "speed": 14.0,
+      "damage": 3.0,
+      "enchantability": 3,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "2a6a2a",
+        "8ae08a"
+      ],
+      "traits": []
+    },
+    {
+      "name": "onyx",
+      "display": "Onyx",
+      "module": "simpleores",
+      "ingot": "simpleores:onyx_gem",
+      "ingot_tag": "c:gems/onyx",
+      "durability": 3280,
+      "speed": 10.0,
+      "damage": 5.0,
+      "enchantability": 15,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "1a1a1e",
+        "6a5a70"
+      ],
+      "traits": [
+        "spartan_compat:flame"
       ]
     },
     {

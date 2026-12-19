@@ -20400,6 +20400,7782 @@
         }
       ]
     },
+    "spartan_compat:osmium_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:osmium_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:osmium_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_obsidian_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_obsidian_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:refined_glowstone_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:refined_glowstone_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:lapis_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:lapis_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:brass_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:brass_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:zinc_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:zinc_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:manasteel_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:manasteel_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:elementium_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:elementium_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:terrasteel_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:terrasteel_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:mythril_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:mythril_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:adamantium_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:adamantium_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_parrying_dagger": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_parrying_dagger"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_longsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_longsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_katana": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_katana"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_saber": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_saber"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_rapier": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_rapier"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_greatsword": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_greatsword"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_battle_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_battle_hammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_warhammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_warhammer"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_spear": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_spear"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_halberd": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_halberd"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_pike": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_pike"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_lance": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_lance"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_longbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_longbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_heavy_crossbow": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_heavy_crossbow"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:machina",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_throwing_knife": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_throwing_knife"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_tomahawk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_tomahawk"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_javelin": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_javelin"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_boomerang": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_boomerang"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 10
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:volatus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_battleaxe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_battleaxe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 40
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_flanged_mace": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_flanged_mace"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_glaive": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_glaive"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_quarterstaff": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_quarterstaff"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 20
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "spartan_compat:onyx_scythe": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "neoforge:registered",
+          "value": "spartan_compat:onyx_scythe"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 30
+        },
+        {
+          "aspect": "thaumaturge:aversio",
+          "amount": 5
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
     "spartan_compat:rose_gold_dagger": {
       "neoforge:conditions": [
         {

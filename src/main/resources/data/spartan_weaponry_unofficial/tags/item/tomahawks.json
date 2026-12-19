@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_tomahawk",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_tomahawk",
       "required": false
     },

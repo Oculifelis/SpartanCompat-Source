@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_flanged_mace",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_flanged_mace",
       "required": false
     },

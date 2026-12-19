@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_glaive",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_glaive",
       "required": false
     },

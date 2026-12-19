@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_saber",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_saber",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_saber",
       "required": false
     },

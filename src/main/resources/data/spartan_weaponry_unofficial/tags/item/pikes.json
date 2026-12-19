@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_pike",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_pike",
       "required": false
     },

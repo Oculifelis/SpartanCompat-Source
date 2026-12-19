@@ -10,7 +10,7 @@ import org.xiyu.spartanweaponryunofficial.api.WeaponMaterial;
 import org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait;
 import org.xiyu.spartanweaponryunofficial.api.trait.WeaponTrait.TraitQuality;
 
-/** Traits that copy what the source mods' own weapons do (Ender IO dark steel). */
+/** Traits that copy what the source mods' own weapons do (Ender IO dark steel, Botania). */
 public final class SourceTraits {
     private static final net.neoforged.neoforge.registries.DeferredRegister<WeaponTrait> R = CompatTraits.TRAITS;
 
@@ -22,6 +22,15 @@ public final class SourceTraits {
     /** Dark steel's Beheading: kills have a chance to drop the victim's head. Handled in SourceEvents.onDrops. */
     public static final DeferredHolder<WeaponTrait, WeaponTrait> BEHEADING = R.register("beheading",
             () -> new CompatTrait("beheading", TraitQuality.POSITIVE).setMagnitude(0.07f).setMelee());
+
+    /** Mends from the wielder's mana like Botania's tools. Botania Revived does the mending through its
+     *  botania:mana_repairable item tag, which our data fills. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> MANA_REPAIR = R.register("mana_repair",
+            () -> new CompatTrait("mana_repair", TraitQuality.POSITIVE).setMagnitude(0).setUniversal());
+
+    /** Like the Elementium Sword: +5% chance to summon a pixie when hurt. Attribute added in SourceEvents. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> PIXIE_AFFINITY = R.register("pixie_affinity",
+            () -> new CompatTrait("pixie_affinity", TraitQuality.POSITIVE).setMagnitude(0.05f).setMelee());
 
     /** Stores Forge Energy; stored energy takes durability loss and charged hits strike harder. */
     public static final DeferredHolder<WeaponTrait, WeaponTrait> EMPOWERED = R.register("empowered",

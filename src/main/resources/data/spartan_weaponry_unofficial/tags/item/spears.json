@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_spear",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_spear",
       "required": false
     },

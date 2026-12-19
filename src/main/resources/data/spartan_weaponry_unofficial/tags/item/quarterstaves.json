@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_quarterstaff",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_quarterstaff",
       "required": false
     },

@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_katana",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_katana",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_katana",
       "required": false
     },

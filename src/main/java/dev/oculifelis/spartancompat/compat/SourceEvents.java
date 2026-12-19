@@ -9,6 +9,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlotGroup;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
@@ -16,12 +18,25 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.ResolvableProfile;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.neoforge.event.ItemAttributeModifierEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 
 /** Game-bus handlers for the source-mod traits that are not plain hit callbacks. */
 public final class SourceEvents {
     private SourceEvents() {}
+
+    private static final Identifier PIXIE_ID = Identifier.fromNamespaceAndPath("spartan_compat", "pixie_affinity");
+
+    /** Pixie Affinity: adds to Botania's pixie spawn chance while held, like the Elementium Sword. */
+    @SubscribeEvent
+    public static void onAttributes(ItemAttributeModifierEvent event) {
+        ItemStack stack = event.getItemStack();
+        if (!CompatTraits.has(stack, SourceTraits.PIXIE_AFFINITY)) return;
+        BuiltInRegistries.ATTRIBUTE.get(Identifier.parse("botania:pixie_spawn_chance")).ifPresent(h ->
+                event.addModifier(h, new AttributeModifier(PIXIE_ID, SourceTraits.PIXIE_AFFINITY.get().getMagnitude(),
+                        AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND));
+    }
 
     /** Beheading: the victim's head, if it has one. */
     @SubscribeEvent

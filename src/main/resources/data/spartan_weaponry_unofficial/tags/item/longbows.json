@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_longbow",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_longbow",
       "required": false
     },

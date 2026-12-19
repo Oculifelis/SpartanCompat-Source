@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_javelin",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_javelin",
       "required": false
     },

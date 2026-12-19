@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_greatsword",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_greatsword",
       "required": false
     },

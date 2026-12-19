@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_heavy_crossbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_heavy_crossbow",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_heavy_crossbow",
       "required": false
     },

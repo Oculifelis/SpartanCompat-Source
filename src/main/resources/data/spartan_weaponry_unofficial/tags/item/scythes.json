@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_scythe",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_scythe",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_scythe",
       "required": false
     },

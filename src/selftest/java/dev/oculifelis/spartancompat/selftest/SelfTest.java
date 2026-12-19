@@ -63,7 +63,16 @@ public final class SelfTest {
         checks += expectTrait(fails, "blaze_katana", CompatTraits.IGNITE, true);
         checks += expectTrait(fails, "ice_halberd", CompatTraits.NUMBING, true);
         checks += expectTrait(fails, "rose_gold_dagger", CompatTraits.ENDER_WARPING, false);
+        checks += expectTrait(fails, "onyx_longbow", CompatTraits.FLAME, true);
+        checks += expectTrait(fails, "mythril_longbow", CompatTraits.FLAME, false);
+        checks += expectTrait(fails, "refined_glowstone_longsword", CompatTraits.GLOW_MARK, true);
+        checks += expectTrait(fails, "lapis_dagger", CompatTraits.BOUNTIFUL, true);
+        checks += expectTrait(fails, "manasteel_longsword", SourceTraits.MANA_REPAIR, true);
+        checks += expectTrait(fails, "elementium_longsword", SourceTraits.PIXIE_AFFINITY, true);
+        checks += expectTrait(fails, "terrasteel_longsword", SourceTraits.PIXIE_AFFINITY, false);
+        checks += checkBotania(fails);
         checks += checkWarp(fails, server);
+        checks += PartnerTest.run(fails, server);
 
         if (fails.isEmpty()) {
             SpartanCompat.LOG.info("SELFTEST PASS {} checks", checks);
@@ -107,6 +116,28 @@ public final class SelfTest {
             wither.discard();
             attacker.discard();
         }
+        return 4;
+    }
+
+    /** Botania Revived mends what is in botania:mana_repairable; Pixie Affinity adds to its pixie spawn chance. */
+    private static int checkBotania(List<String> fails) {
+        if (!CompatItems.MATERIALS.containsKey("manasteel")) return 0;
+        var tag = net.minecraft.tags.ItemTags.create(Identifier.parse("botania:mana_repairable"));
+        for (String m : List.of("manasteel", "elementium", "terrasteel")) {
+            var item = BuiltInRegistries.ITEM.getOptional(SpartanCompat.id(m + "_longsword"));
+            if (item.isEmpty() || !new ItemStack(item.get()).is(tag)) fails.add(m + "_longsword not in botania:mana_repairable");
+        }
+        var pixie = BuiltInRegistries.ATTRIBUTE.get(Identifier.parse("botania:pixie_spawn_chance"));
+        if (pixie.isEmpty()) {
+            fails.add("no attribute botania:pixie_spawn_chance");
+            return 4;
+        }
+        var sword = new ItemStack(BuiltInRegistries.ITEM.getValue(SpartanCompat.id("elementium_longsword")));
+        double[] sum = {0};
+        sword.forEachModifier(net.minecraft.world.entity.EquipmentSlot.MAINHAND, (attr, mod) -> {
+            if (attr.equals(pixie.get())) sum[0] += mod.amount();
+        });
+        if (Math.abs(sum[0] - 0.05) > 1e-6) fails.add("elementium pixie chance " + sum[0] + ", want 0.05");
         return 4;
     }
 

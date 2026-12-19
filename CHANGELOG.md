@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.12.0
+
+- Added Mekanism Tools weapons in osmium, refined obsidian, refined glowstone and lapis lazuli
+- Added Create weapons in brass and zinc
+- Added Botania weapons in manasteel, elementium and terrasteel that mend from mana
+- Added Pixie Affinity, which helps elementium weapons summon pixies
+- Added SimpleOres weapons in mythril, adamantium and onyx
+- Added Flame, which makes onyx bows and crossbows shoot burning arrows
+
 ## 1.11.0
 
 - Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel

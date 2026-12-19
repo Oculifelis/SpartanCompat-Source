@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_rapier",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_rapier",
       "required": false
     },

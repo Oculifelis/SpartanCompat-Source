@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_parrying_dagger",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_parrying_dagger",
       "required": false
     },

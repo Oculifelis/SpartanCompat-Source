@@ -121,6 +121,54 @@
       "required": false
     },
     {
+      "id": "spartan_compat:osmium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:manasteel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:elementium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:terrasteel_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_throwing_knife",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_throwing_knife",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_throwing_knife",
       "required": false
     },
