@@ -36,9 +36,9 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 
-/** Dev-only: with Twilight Forest, Forbidden Arcanus or Ice and Fire loaded, crafts every recipe and hits with traits. */
+/** Dev-only: with Twilight Forest, Forbidden Arcanus, Ice and Fire, Create or SimpleOres loaded, crafts every recipe and hits with traits. */
 final class PartnerTest {
-    private static final Set<String> MODULES = Set.of("twilightforest", "forbidden_arcanus", "iceandfire");
+    private static final Set<String> MODULES = Set.of("twilightforest", "forbidden_arcanus", "iceandfire", "create", "simpleores");
     private static float lastDamage;
     private static int checks;
     private static List<String> fails;

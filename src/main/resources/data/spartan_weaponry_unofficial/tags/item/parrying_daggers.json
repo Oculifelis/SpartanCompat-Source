@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_parrying_dagger",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_parrying_dagger",
       "required": false
     },

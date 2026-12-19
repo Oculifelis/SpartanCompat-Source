@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_quarterstaff",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_quarterstaff",
       "required": false
     },

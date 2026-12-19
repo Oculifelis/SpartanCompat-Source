@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_javelin",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_javelin",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_javelin",
       "required": false
     },

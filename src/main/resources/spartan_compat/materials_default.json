@@ -10,7 +10,9 @@
     "ae2",
     "iceandfire",
     "rose_gold",
-    "ganyscollection"
+    "ganyscollection",
+    "create",
+    "simpleores"
   ],
   "materials": [
     {
@@ -571,6 +573,97 @@
       },
       "traits": [
         "chain_lightning"
+      ]
+    },
+    {
+      "name": "brass",
+      "display": "Brass",
+      "module": "create",
+      "ingot": "create:brass_ingot",
+      "ingot_tag": "c:ingots/brass",
+      "durability": 250,
+      "speed": 6,
+      "damage": 2,
+      "enchantability": 18,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "67421a",
+        "ffde8b"
+      ],
+      "traits": [
+        "lightweight_1"
+      ]
+    },
+    {
+      "name": "zinc",
+      "display": "Zinc",
+      "module": "create",
+      "ingot": "create:zinc_ingot",
+      "ingot_tag": "c:ingots/zinc",
+      "durability": 200,
+      "speed": 5,
+      "damage": 1.5,
+      "enchantability": 14,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "3a4c43",
+        "d5e7d2"
+      ],
+      "traits": [
+        "extra_knockback"
+      ]
+    },
+    {
+      "name": "mythril",
+      "display": "Mythril",
+      "module": "simpleores",
+      "ingot": "simpleores:mythril_ingot",
+      "ingot_tag": "c:ingots/mythril",
+      "durability": 800,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 12,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "3a6a9a",
+        "9ad0f0"
+      ],
+      "traits": []
+    },
+    {
+      "name": "adamantium",
+      "display": "Adamantium",
+      "module": "simpleores",
+      "ingot": "simpleores:adamantium_ingot",
+      "ingot_tag": "c:ingots/adamantium",
+      "durability": 1150,
+      "speed": 14.0,
+      "damage": 3.0,
+      "enchantability": 3,
+      "incorrect_for": "minecraft:incorrect_for_iron_tool",
+      "colours": [
+        "2a6a2a",
+        "8ae08a"
+      ],
+      "traits": []
+    },
+    {
+      "name": "onyx",
+      "display": "Onyx",
+      "module": "simpleores",
+      "ingot": "simpleores:onyx_gem",
+      "ingot_tag": "c:gems/onyx",
+      "durability": 3280,
+      "speed": 10.0,
+      "damage": 5.0,
+      "enchantability": 15,
+      "incorrect_for": "minecraft:incorrect_for_diamond_tool",
+      "colours": [
+        "1a1a1e",
+        "6a5a70"
+      ],
+      "traits": [
+        "spartan_compat:flame"
       ]
     },
     {

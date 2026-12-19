@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.12.0
+
+- Added Create weapons in brass and zinc
+- Added SimpleOres weapons in mythril, adamantium and onyx
+- Added Flame, which makes onyx bows and crossbows shoot burning arrows
+
 ## 1.11.0
 
 - Added Twilight Forest weapons in Ironwood, Steeleaf, Knightmetal and Fiery

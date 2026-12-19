@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simpleores"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "simpleores:mythril_ingot"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:mythril_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "spartan_weaponry_unofficial:javelin",
+  "key": {
+    "#": "#c:ingots/mythril",
+    "/": "spartan_weaponry_unofficial:pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spartan_compat:mythril_javelin"
+  }
+}

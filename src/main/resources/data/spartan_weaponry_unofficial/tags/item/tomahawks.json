@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_tomahawk",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_tomahawk",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_tomahawk",
       "required": false
     },

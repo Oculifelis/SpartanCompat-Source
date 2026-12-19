@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_lance",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_lance",
       "required": false
     },

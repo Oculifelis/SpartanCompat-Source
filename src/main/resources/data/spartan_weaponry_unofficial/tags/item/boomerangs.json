@@ -89,6 +89,26 @@
       "required": false
     },
     {
+      "id": "spartan_compat:brass_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_boomerang",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_boomerang",
       "required": false
     },
