@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "scythe"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_scythe"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "spartan_weaponry_unofficial:iron_scythe",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "spartan_compat:fiery_scythe",
+    "count": 1
+  }
+}

@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_greatsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_greatsword",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_greatsword",
       "required": false
     }

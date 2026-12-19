@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_longbow",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_longbow",
       "required": false
     }

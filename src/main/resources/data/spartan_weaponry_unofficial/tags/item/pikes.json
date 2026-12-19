@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_pike",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_pike",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_pike",
       "required": false
     }

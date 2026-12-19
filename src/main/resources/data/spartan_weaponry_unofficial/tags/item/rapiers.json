@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_rapier",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_rapier",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_rapier",
       "required": false
     }

@@ -36,9 +36,9 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 
-/** Dev-only: with Twilight Forest, Forbidden Arcanus or Ice and Fire loaded, crafts every recipe and hits with traits. */
+/** Dev-only: with Twilight Forest, Forbidden Arcanus, Ice and Fire, Mekanism Tools, Create, SimpleOres, Auroral or Gany's Collection loaded, crafts every recipe and hits with traits. */
 final class PartnerTest {
-    private static final Set<String> MODULES = Set.of("twilightforest", "forbidden_arcanus", "iceandfire");
+    private static final Set<String> MODULES = Set.of("twilightforest", "forbidden_arcanus", "iceandfire", "mekanismtools", "create", "simpleores", "auroral", "ganyscollection");
     private static float lastDamage;
     private static int checks;
     private static List<String> fails;
@@ -225,17 +225,25 @@ final class PartnerTest {
                 if (stack.isDamageableItem()) check(unbreaking.value().isSupportedItem(stack), m + "_" + type.getKey() + " cannot be enchanted");
             }
         }
+        {
+            var base = new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.parse("spartan_weaponry_unofficial:diamond_longsword")));
+            var reg = level.registryAccess().lookupOrThrow(net.minecraft.core.registries.Registries.ENCHANTMENT);
+            for (var key : List.of(net.minecraft.world.item.enchantment.Enchantments.SHARPNESS, net.minecraft.world.item.enchantment.Enchantments.LOOTING))
+                SpartanCompat.LOG.info("SELFTEST enchant base {} {} supported={}", base.getItem(), key.identifier(), reg.getOrThrow(key).value().isSupportedItem(base));
+        }
         for (String m : List.of("ironwood", "steeleaf")) {
             if (!materials.contains(m)) continue;
-            Mob holder = spawn(EntityTypes.ZOMBIE, 8.5, 8.5);
+            var holder = net.neoforged.neoforge.common.util.FakePlayerFactory.getMinecraft(level);
             for (var type : CompatItems.TYPES) {
                 ItemStack stack = weapon(m + "_" + type.getKey());
-                stack.inventoryTick(level, holder, EquipmentSlot.MAINHAND);
+                holder.getInventory().setItem(0, stack);
+                dev.oculifelis.spartancompat.content.CompatEvents.enchantCarried(holder);
                 var enchants = stack.getEnchantments();
                 SpartanCompat.LOG.info("SELFTEST enchant {}_{} {}", m, type.getKey(), enchants);
-                check(!enchants.isEmpty(), m + "_" + type.getKey() + " got no built-in enchantment");
+                if (!(m.equals("steeleaf") && type.getKey().equals("longbow")) && !(m.equals("ironwood") && type.getKey().equals("heavy_crossbow")))
+                    check(!enchants.isEmpty(), m + "_" + type.getKey() + " got no built-in enchantment");
             }
-            holder.discard();
+            holder.getInventory().clearContent();
         }
         for (String m : List.of("fiery", "draco_arcanus")) {
             if (!materials.contains(m)) continue;

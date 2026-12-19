@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_longsword",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_longsword",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_longsword",
       "required": false
     }

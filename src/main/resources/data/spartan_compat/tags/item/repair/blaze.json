@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "ganyscollection:blaze_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/blaze",
+      "required": false
+    }
+  ]
+}

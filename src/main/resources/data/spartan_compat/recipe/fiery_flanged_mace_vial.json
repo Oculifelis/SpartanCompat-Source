@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "spartan_weaponry_unofficial:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "twilightforest:fiery_ingot"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "spartan_compat:fiery_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "spartan_weaponry_unofficial:iron_flanged_mace",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "#twilightforest:fiery_vial",
+    "minecraft:blaze_rod"
+  ],
+  "result": {
+    "id": "spartan_compat:fiery_flanged_mace",
+    "count": 1
+  }
+}

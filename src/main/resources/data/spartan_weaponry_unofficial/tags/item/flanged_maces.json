@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_flanged_mace",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_flanged_mace",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_flanged_mace",
       "required": false
     }

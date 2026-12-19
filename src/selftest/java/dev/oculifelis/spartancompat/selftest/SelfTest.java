@@ -63,6 +63,11 @@ public final class SelfTest {
         checks += expectTrait(fails, "blaze_katana", CompatTraits.IGNITE, true);
         checks += expectTrait(fails, "ice_halberd", CompatTraits.NUMBING, true);
         checks += expectTrait(fails, "rose_gold_dagger", CompatTraits.ENDER_WARPING, false);
+        checks += expectTrait(fails, "onyx_longbow", CompatTraits.FLAME, true);
+        checks += expectTrait(fails, "mythril_longbow", CompatTraits.FLAME, false);
+        checks += expectTrait(fails, "refined_glowstone_longsword", CompatTraits.GLOW_MARK, true);
+        checks += expectTrait(fails, "lapis_dagger", CompatTraits.BOUNTIFUL, true);
+        checks += expectTrait(fails, "shimmersteel_dagger", CompatTraits.SELF_REPAIR, true);
         checks += checkWarp(fails, server);
         checks += PartnerTest.run(fails, server);
 

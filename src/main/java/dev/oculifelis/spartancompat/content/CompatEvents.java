@@ -94,6 +94,20 @@ public final class CompatEvents {
         arrow.setDeltaMovement(v.scale(0.99 / 0.6));
     }
 
+    /** Built-in enchantments for weapons that were not crafted: given, looted or traded ones get them once carried. */
+    @SubscribeEvent
+    public static void onCarriedTick(PlayerTickEvent.Post event) {
+        Player player = event.getEntity();
+        if (player.level().isClientSide() || player.tickCount % 20 != 0) return;
+        enchantCarried(player);
+    }
+
+    public static void enchantCarried(Player player) {
+        var access = player.level().registryAccess();
+        for (ItemStack stack : player.getInventory().getNonEquipmentItems()) TwilightEnchantments.initialize(stack, access);
+        TwilightEnchantments.initialize(player.getOffhandItem(), access);
+    }
+
     /** Self-Repair: every few seconds, each carried weapon with the trait mends one point. */
     @SubscribeEvent
     public static void onPlayerTick(PlayerTickEvent.Post event) {

@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_lance",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_lance",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_lance",
       "required": false
     }

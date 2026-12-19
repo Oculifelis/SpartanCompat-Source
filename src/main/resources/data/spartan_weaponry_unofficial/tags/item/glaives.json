@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_glaive",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_glaive",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_glaive",
       "required": false
     }

@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_quarterstaff",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_quarterstaff",
       "required": false
     }

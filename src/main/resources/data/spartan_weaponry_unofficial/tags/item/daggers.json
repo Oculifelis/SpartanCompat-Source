@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dagger",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_dagger",
       "required": false
     }

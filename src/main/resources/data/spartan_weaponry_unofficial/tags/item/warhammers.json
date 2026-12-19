@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_warhammer",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_warhammer",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_warhammer",
       "required": false
     }

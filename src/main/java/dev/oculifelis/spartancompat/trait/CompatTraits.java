@@ -163,6 +163,16 @@ public final class CompatTraits {
                 }
             }.setMagnitude(200.0f).setMelee());
 
+    /** Onyx: arrows leave the bow burning, like the Flame enchantment. Magnitude is seconds. */
+    public static final DeferredHolder<WeaponTrait, WeaponTrait> FLAME = TRAITS.register("flame",
+            () -> new CompatTrait("flame", TraitQuality.POSITIVE) {
+                @Override
+                public void onProjectileSpawn(WeaponMaterial material, AbstractArrow projectile) {
+                    super.onProjectileSpawn(material, projectile);
+                    projectile.igniteForSeconds(magnitude);
+                }
+            }.setMagnitude(100.0f).setRanged());
+
     /** More damage against the Undergarden's rotspawn (its mobs whose ids start with "rot"). */
     public static final DeferredHolder<WeaponTrait, WeaponTrait> ROTBANE = TRAITS.register("rotbane",
             () -> new CompatTrait("rotbane", TraitQuality.POSITIVE) {

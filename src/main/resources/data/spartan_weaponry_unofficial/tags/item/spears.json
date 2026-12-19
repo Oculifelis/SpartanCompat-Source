@@ -45,6 +45,82 @@
       "required": false
     },
     {
+      "id": "spartan_compat:ironwood_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:steeleaf_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:knightmetal_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fiery_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:osmium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_obsidian_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:refined_glowstone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lapis_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deorum_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:draco_arcanus_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:brass_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:zinc_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mythril_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:adamantium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:onyx_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shimmersteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_spear",
+      "required": false
+    },
+    {
       "id": "spartan_compat:rose_gold_spear",
       "required": false
     }

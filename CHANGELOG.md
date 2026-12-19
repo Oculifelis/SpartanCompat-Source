@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.12.0
+
+- Added Twilight Forest weapons in ironwood, steeleaf, knightmetal and fiery
+- Added Mekanism Tools weapons in osmium, refined obsidian, refined glowstone and lapis lazuli
+- Added Forbidden Arcanus weapons in deorum and draco arcanus
+- Added Create weapons in brass and zinc
+- Added SimpleOres weapons in mythril, adamantium and onyx
+- Added Auroral weapons in shimmersteel
+- Added Gany's Collection weapons in endium, blaze and ice
+- Added Ender Warping, which lets endium weapons teleport a struck foe a few blocks away
+- Added Flame, which makes onyx bows and crossbows shoot burning arrows
+
 ## 1.11.0
 
 - Added all 24 Spartan weapon types in seven Ice and Fire materials, from dragonbone to lightning dragonsteel

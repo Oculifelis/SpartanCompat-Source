@@ -1,0 +1,7 @@
+{
+  "parent": "spartan_weaponry_unofficial:item/base/longsword_blocking",
+  "textures": {
+    "coating": "spartan_weaponry_unofficial:item/coating/longsword",
+    "layer0": "spartan_compat:item/steeleaf_longsword"
+  }
+}
