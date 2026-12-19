@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eidolon"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eidolon:silver_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:silver_spear"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "spartanweaponry:type_disabled",
+        "disabled": [
+          "silver"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "item": "eidolon:silver_ingot"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:silver_spear",
+    "count": 1
+  }
+}

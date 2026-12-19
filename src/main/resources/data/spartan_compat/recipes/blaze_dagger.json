@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ganyscollection"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ganyscollection:blaze_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:blaze_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:dagger",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/blaze"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "#",
+    "|"
+  ],
+  "result": {
+    "item": "spartan_compat:blaze_dagger",
+    "count": 1
+  }
+}

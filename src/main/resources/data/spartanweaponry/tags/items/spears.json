@@ -311,6 +311,154 @@
     {
       "id": "spartan_compat:rose_gold_spear",
       "required": false
+    },
+    {
+      "id": "spartan_compat:amaramber_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deepsilver_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flowglaze_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:glacite_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:malarite_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starfire_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starlit_diamond_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:thermal_springstone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:unrealium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:silver_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dawnstone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:echo_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:enderitium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:arcane_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mithril_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_spear",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_spear",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_spear",
+      "required": false
     }
   ]
 }

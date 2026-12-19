@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ganyscollection"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ganyscollection:blaze_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:blaze_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/blaze"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "item": "spartan_compat:blaze_javelin",
+    "count": 1
+  }
+}

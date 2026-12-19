@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:dragonsteel_ice_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/dragonsteel_ice",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/ice_dragonsteel",
+      "required": false
+    }
+  ]
+}

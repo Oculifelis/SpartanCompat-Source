@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:arcane_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:halberd",
+  "key": {
+    "#": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    "#/"
+  ],
+  "result": {
+    "item": "spartan_compat:arcane_halberd",
+    "count": 1
+  }
+}

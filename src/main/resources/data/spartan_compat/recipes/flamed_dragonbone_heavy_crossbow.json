@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "heavy_crossbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/flamed_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:flamed_dragonbone_heavy_crossbow"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_heavy_crossbow"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:heavy_crossbow",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_heavy_crossbow"
+    },
+    {
+      "tag": "spartan_compat:ingredients/flamed_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:flamed_dragonbone_heavy_crossbow",
+    "count": 1
+  }
+}

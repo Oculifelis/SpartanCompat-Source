@@ -311,6 +311,154 @@
     {
       "id": "spartan_compat:rose_gold_boomerang",
       "required": false
+    },
+    {
+      "id": "spartan_compat:amaramber_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deepsilver_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flowglaze_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:glacite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:malarite_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starfire_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starlit_diamond_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:thermal_springstone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:unrealium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:silver_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dawnstone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:echo_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:enderitium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:arcane_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mithril_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_boomerang",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_boomerang",
+      "required": false
     }
   ]
 }

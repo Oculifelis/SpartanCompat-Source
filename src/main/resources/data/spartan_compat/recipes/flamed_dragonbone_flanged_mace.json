@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/flamed_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:flamed_dragonbone_flanged_mace"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:flanged_mace",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_flanged_mace"
+    },
+    {
+      "tag": "spartan_compat:ingredients/flamed_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:flamed_dragonbone_flanged_mace",
+    "count": 1
+  }
+}

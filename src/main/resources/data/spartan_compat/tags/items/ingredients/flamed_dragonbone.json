@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:fire_dragon_blood",
+      "required": false
+    },
+    {
+      "id": "#forge:dragon_blood/fire",
+      "required": false
+    }
+  ]
+}

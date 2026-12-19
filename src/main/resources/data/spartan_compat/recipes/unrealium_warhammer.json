@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eternal_starlight:unrealium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:unrealium_warhammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:warhammer",
+  "key": {
+    "#": {
+      "item": "eternal_starlight:unrealium_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    " |"
+  ],
+  "result": {
+    "item": "spartan_compat:unrealium_warhammer",
+    "count": 1
+  }
+}

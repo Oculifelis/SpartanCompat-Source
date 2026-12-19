@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deep_dark"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "create_deep_dark:echo_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:echo_spear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:spear",
+  "key": {
+    "#": {
+      "item": "create_deep_dark:echo_ingot"
+    },
+    "/": {
+      "tag": "spartanweaponry:poles"
+    }
+  },
+  "pattern": [
+    "#",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:echo_spear",
+    "count": 1
+  }
+}

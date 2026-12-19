@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12.0
+
+- Added Eternal Starlight weapons in amaramber, deepsilver, flowglaze, glacite, malarite, starfire, starlit diamond, thermal springstone and unrealium
+- Added silver weapons from Eidolon Repraised for packs that turn off Spartan Weaponry's silver
+- Added Embers Rekindled dawnstone weapons
+- Added echo weapons from Create Deep Dark
+- Added Legendary Monsters enderitium weapons
+- Added Iron's Spells 'n Spellbooks weapons in arcane, mithril and pyrium
+- Added Ice and Fire weapons in dragon bone, dragonsteel and the three blooded dragon bones
+- Added Gany's Collection weapons in endium, blaze and ice
+
 ## 1.11.0
 
 - Added Blue Skies weapons in pyrope, aquite, diopside, charoite and horizonite

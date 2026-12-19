@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/ice_dragonsteel"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:ice_dragonsteel_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:dagger",
+  "key": {
+    "#": {
+      "tag": "spartan_compat:ingredients/ice_dragonsteel"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "#",
+    "|"
+  ],
+  "result": {
+    "item": "spartan_compat:ice_dragonsteel_dagger",
+    "count": 1
+  }
+}

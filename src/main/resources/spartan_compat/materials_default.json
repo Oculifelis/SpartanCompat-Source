@@ -30,8 +30,24 @@
     "simpleores",
     "deep_aether",
     "aethergearexpansion",
-    "rose_gold"
+    "rose_gold",
+    "eternal_starlight",
+    "eidolon_repraised",
+    "embers",
+    "create_deep_dark",
+    "legendary_monsters",
+    "irons_spellbooks",
+    "iceandfire",
+    "ganyscollection"
   ],
+  "mod_ids": {
+    "_comment": "module -> mod id on 1.20.1, where it differs from the module name.",
+    "eidolon_repraised": "eidolon"
+  },
+  "stand_aside": {
+    "_comment": "module -> mod id. While that mod is loaded the module registers no weapons, so a dedicated add-on for the same mod is not duplicated. Spartan Compat then only adds its weapon-type tags for the add-on's weapons.",
+    "iceandfire": "spartanfire"
+  },
   "materials": [
     {
       "name": "ironwood",
@@ -1481,6 +1497,518 @@
         "ffc0b0"
       ],
       "traits": []
+    },
+    {
+      "name": "amaramber",
+      "display": "Amaramber",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:amaramber_ingot",
+      "durability": 250,
+      "speed": 6.0,
+      "damage": 2.0,
+      "enchantability": 14,
+      "colours": [
+        "2b2837",
+        "a05475"
+      ],
+      "traits": []
+    },
+    {
+      "name": "deepsilver",
+      "display": "Deepsilver",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:deepsilver_ingot",
+      "durability": 800,
+      "speed": 12.0,
+      "damage": 2.0,
+      "enchantability": 10,
+      "colours": [
+        "4b437c",
+        "b6c9db"
+      ],
+      "traits": []
+    },
+    {
+      "name": "flowglaze",
+      "display": "Flowglaze",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:flowglaze",
+      "durability": 1000,
+      "speed": 8.5,
+      "damage": 2.5,
+      "enchantability": 15,
+      "colours": [
+        "4f98d0",
+        "b7e4c4"
+      ],
+      "traits": [
+        "concentration"
+      ]
+    },
+    {
+      "name": "glacite",
+      "display": "Glacite",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:glacite_shard",
+      "ingot_tag": "c:gems/glacite",
+      "durability": 500,
+      "speed": 7.0,
+      "damage": 2.5,
+      "enchantability": 10,
+      "colours": [
+        "5d7bac",
+        "afd7ef"
+      ],
+      "traits": [
+        "frostbite"
+      ]
+    },
+    {
+      "name": "malarite",
+      "display": "Malarite",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:malarite",
+      "ingot_tag": "c:gems/malarite",
+      "durability": 400,
+      "speed": 6.0,
+      "damage": 2.0,
+      "enchantability": 10,
+      "colours": [
+        "203031",
+        "7a518a"
+      ],
+      "traits": [
+        "malarite_poison"
+      ]
+    },
+    {
+      "name": "starfire",
+      "display": "Starfire",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:starfire",
+      "durability": 1000,
+      "speed": 8.5,
+      "damage": 2.5,
+      "enchantability": 15,
+      "colours": [
+        "ce2150",
+        "ffc354"
+      ],
+      "traits": [
+        "starfire"
+      ]
+    },
+    {
+      "name": "starlit_diamond",
+      "display": "Starlit Diamond",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:starlit_diamond",
+      "ingot_tag": "c:gems/starlit_diamond",
+      "durability": 2500,
+      "speed": 9.0,
+      "damage": 4.0,
+      "enchantability": 20,
+      "colours": [
+        "4e56af",
+        "e6dbfe"
+      ],
+      "traits": []
+    },
+    {
+      "name": "thermal_springstone",
+      "display": "Thermal Springstone",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:thermal_springstone_ingot",
+      "durability": 400,
+      "speed": 7.0,
+      "damage": 2.0,
+      "enchantability": 10,
+      "colours": [
+        "452347",
+        "a38a6f"
+      ],
+      "traits": [
+        "scorching"
+      ]
+    },
+    {
+      "name": "unrealium",
+      "display": "Unrealium",
+      "module": "eternal_starlight",
+      "ingot": "eternal_starlight:unrealium_ingot",
+      "durability": 1200,
+      "speed": 15.0,
+      "damage": 4.0,
+      "enchantability": 22,
+      "colours": [
+        "352d5a",
+        "e280c7"
+      ],
+      "traits": [
+        "unrealium_heft"
+      ]
+    },
+    {
+      "name": "silver",
+      "display": "Silver",
+      "module": "eidolon_repraised",
+      "ingot": "eidolon:silver_ingot",
+      "base_twin": "silver",
+      "durability": 193,
+      "speed": 7.0,
+      "damage": 2.0,
+      "enchantability": 20,
+      "colours": [
+        "3d6f70",
+        "b2c9eb"
+      ],
+      "traits": [
+        "spartan_weaponry_unofficial:undead_damage_bonus"
+      ]
+    },
+    {
+      "name": "dawnstone",
+      "display": "Dawnstone",
+      "module": "embers",
+      "ingot": "embers:dawnstone_ingot",
+      "ingot_tag": "forge:ingots/dawnstone",
+      "durability": 644,
+      "speed": 7.5,
+      "damage": 2.5,
+      "enchantability": 18,
+      "colours": [
+        "372710",
+        "ffd890"
+      ],
+      "traits": [
+        "heat_sink"
+      ]
+    },
+    {
+      "name": "echo",
+      "display": "Echo",
+      "module": "create_deep_dark",
+      "ingot": "create_deep_dark:echo_ingot",
+      "durability": 2124,
+      "speed": 9.0,
+      "damage": 4.0,
+      "enchantability": 16,
+      "colours": [
+        "0d1117",
+        "29d4eb"
+      ],
+      "traits": [
+        "echo_strike"
+      ]
+    },
+    {
+      "name": "enderitium",
+      "display": "Enderitium",
+      "module": "legendary_monsters",
+      "ingot": "legendary_monsters:enderitium_ingot",
+      "durability": 2450,
+      "speed": 9.0,
+      "damage": 3.5,
+      "enchantability": 15,
+      "colours": [
+        "132e37",
+        "85c682"
+      ],
+      "traits": [
+        "void_edge"
+      ]
+    },
+    {
+      "name": "arcane",
+      "display": "Arcane",
+      "module": "irons_spellbooks",
+      "ingot": "irons_spellbooks:arcane_ingot",
+      "durability": 600,
+      "speed": 7.0,
+      "damage": 2.5,
+      "enchantability": 22,
+      "colours": [
+        "3a589c",
+        "f5c5fd"
+      ],
+      "traits": [
+        "lightweight_1"
+      ]
+    },
+    {
+      "name": "mithril",
+      "display": "Mithril",
+      "module": "irons_spellbooks",
+      "ingot": "irons_spellbooks:mithril_ingot",
+      "durability": 1800,
+      "speed": 8.5,
+      "damage": 3.5,
+      "enchantability": 22,
+      "colours": [
+        "3d5e71",
+        "defffe"
+      ],
+      "traits": [
+        "armor_piercing"
+      ]
+    },
+    {
+      "name": "pyrium",
+      "display": "Pyrium",
+      "module": "irons_spellbooks",
+      "ingot": "irons_spellbooks:pyrium_ingot",
+      "ingot_tag": "forge:ingots/pyrium",
+      "durability": 1300,
+      "speed": 8.0,
+      "damage": 3.0,
+      "enchantability": 15,
+      "colours": [
+        "391611",
+        "eaea9c"
+      ],
+      "traits": [
+        "spartan_weaponry_unofficial:fireproof",
+        "spartan_compat:ignite"
+      ]
+    },
+    {
+      "name": "dragonbone",
+      "display": "Dragon Bone",
+      "module": "iceandfire",
+      "ingot": "iceandfire:dragonbone",
+      "match": [
+        "iceandfire:dragonbone",
+        "#forge:bones/dragon",
+        "#forge:bones/dragonbone"
+      ],
+      "durability": 1660,
+      "speed": 10.0,
+      "damage": 4.0,
+      "enchantability": 22,
+      "colours": [
+        "5d544e",
+        "c3b386"
+      ],
+      "traits": []
+    },
+    {
+      "name": "flamed_dragonbone",
+      "display": "Flamed Dragon Bone",
+      "module": "iceandfire",
+      "ingot": "iceandfire:fire_dragon_blood",
+      "match": [
+        "iceandfire:fire_dragon_blood",
+        "#forge:dragon_blood/fire"
+      ],
+      "infuse_from": "dragonbone",
+      "repair": [
+        "iceandfire:dragonbone",
+        "#forge:bones/dragon",
+        "#forge:bones/dragonbone"
+      ],
+      "durability": 2000,
+      "speed": 10.0,
+      "damage": 5.5,
+      "enchantability": 22,
+      "colours": [
+        "9a4f68",
+        "eab16c"
+      ],
+      "rarity": "uncommon",
+      "traits": [
+        "dragonblood_flame",
+        "extra_knockback",
+        "ice_dragon_bane"
+      ]
+    },
+    {
+      "name": "iced_dragonbone",
+      "display": "Iced Dragon Bone",
+      "module": "iceandfire",
+      "ingot": "iceandfire:ice_dragon_blood",
+      "match": [
+        "iceandfire:ice_dragon_blood",
+        "#forge:dragon_blood/ice"
+      ],
+      "infuse_from": "dragonbone",
+      "repair": [
+        "iceandfire:dragonbone",
+        "#forge:bones/dragon",
+        "#forge:bones/dragonbone"
+      ],
+      "durability": 2000,
+      "speed": 10.0,
+      "damage": 5.5,
+      "enchantability": 22,
+      "colours": [
+        "84265f",
+        "6fe2f8"
+      ],
+      "rarity": "uncommon",
+      "traits": [
+        "dragonblood_frost",
+        "fire_dragon_bane"
+      ]
+    },
+    {
+      "name": "shocked_dragonbone",
+      "display": "Shocked Dragon Bone",
+      "module": "iceandfire",
+      "ingot": "iceandfire:lightning_dragon_blood",
+      "match": [
+        "iceandfire:lightning_dragon_blood",
+        "#forge:dragon_blood/lightning"
+      ],
+      "infuse_from": "dragonbone",
+      "repair": [
+        "iceandfire:dragonbone",
+        "#forge:bones/dragon",
+        "#forge:bones/dragonbone"
+      ],
+      "durability": 2000,
+      "speed": 10.0,
+      "damage": 5.5,
+      "enchantability": 22,
+      "colours": [
+        "54408a",
+        "d4bef6"
+      ],
+      "rarity": "uncommon",
+      "traits": [
+        "thunderstrike",
+        "dragon_bane"
+      ]
+    },
+    {
+      "name": "fire_dragonsteel",
+      "display": "Fire Dragonsteel",
+      "module": "iceandfire",
+      "ingot": "iceandfire:dragonsteel_fire_ingot",
+      "match": [
+        "iceandfire:dragonsteel_fire_ingot",
+        "#forge:ingots/dragonsteel_fire",
+        "#forge:ingots/fire_dragonsteel"
+      ],
+      "durability": 8000,
+      "speed": 10.0,
+      "damage": 8.0,
+      "enchantability": 21,
+      "colours": [
+        "8e2a4a",
+        "fcb04e"
+      ],
+      "rarity": "rare",
+      "traits": [
+        "ignite",
+        "extra_knockback"
+      ]
+    },
+    {
+      "name": "ice_dragonsteel",
+      "display": "Ice Dragonsteel",
+      "module": "iceandfire",
+      "ingot": "iceandfire:dragonsteel_ice_ingot",
+      "match": [
+        "iceandfire:dragonsteel_ice_ingot",
+        "#forge:ingots/dragonsteel_ice",
+        "#forge:ingots/ice_dragonsteel"
+      ],
+      "durability": 8000,
+      "speed": 10.0,
+      "damage": 8.0,
+      "enchantability": 21,
+      "colours": [
+        "4f5a70",
+        "6fe8e6"
+      ],
+      "rarity": "rare",
+      "traits": [
+        "dragonsteel_frost"
+      ]
+    },
+    {
+      "name": "lightning_dragonsteel",
+      "display": "Lightning Dragonsteel",
+      "module": "iceandfire",
+      "ingot": "iceandfire:dragonsteel_lightning_ingot",
+      "match": [
+        "iceandfire:dragonsteel_lightning_ingot",
+        "#forge:ingots/dragonsteel_lightning",
+        "#forge:ingots/lightning_dragonsteel"
+      ],
+      "durability": 8000,
+      "speed": 10.0,
+      "damage": 8.0,
+      "enchantability": 21,
+      "colours": [
+        "554e64",
+        "ebb9db"
+      ],
+      "rarity": "rare",
+      "traits": [
+        "chain_lightning"
+      ]
+    },
+    {
+      "name": "endium",
+      "display": "Endium",
+      "module": "ganyscollection",
+      "ingot": "ganyscollection:endium_ingot",
+      "ingot_tag": "forge:ingots/endium",
+      "durability": 500,
+      "speed": 12.0,
+      "damage": 1.5,
+      "enchantability": 1,
+      "colours": [
+        "2a6b70",
+        "99fced"
+      ],
+      "traits": [
+        "lightweight_1",
+        "spartan_compat:ender_warping"
+      ]
+    },
+    {
+      "name": "blaze",
+      "display": "Blaze",
+      "module": "ganyscollection",
+      "ingot": "ganyscollection:blaze_ingot",
+      "ingot_tag": "forge:ingots/blaze",
+      "durability": 160,
+      "speed": 10.0,
+      "damage": 2.0,
+      "enchantability": 25,
+      "colours": [
+        "8a4a10",
+        "ffd856"
+      ],
+      "fireproof": true,
+      "traits": [
+        "spartan_weaponry_unofficial:fireproof",
+        "spartan_compat:ignite"
+      ]
+    },
+    {
+      "name": "ice",
+      "display": "Ice",
+      "module": "ganyscollection",
+      "ingot": "minecraft:packed_ice",
+      "ingot_tag": "ganyscollection:ice_tool_materials",
+      "match": [
+        "#ganyscollection:ice_tool_materials",
+        "minecraft:packed_ice"
+      ],
+      "durability": 512,
+      "speed": 6.0,
+      "damage": 2.0,
+      "enchantability": 14,
+      "colours": [
+        "4a6fa8",
+        "c8dcff"
+      ],
+      "traits": [
+        "spartan_compat:numbing"
+      ]
     }
   ],
   "review_pending_modules": []

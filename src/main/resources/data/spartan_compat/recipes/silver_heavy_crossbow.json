@@ -1,0 +1,59 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "heavy_crossbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eidolon"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eidolon:silver_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:silver_heavy_crossbow"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "spartanweaponry:type_disabled",
+        "disabled": [
+          "silver"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:heavy_crossbow",
+  "key": {
+    "#": {
+      "item": "eidolon:silver_ingot"
+    },
+    "D": {
+      "item": "minecraft:bow"
+    },
+    "H": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "#D#",
+    "PHP",
+    " | "
+  ],
+  "result": {
+    "item": "spartan_compat:silver_heavy_crossbow",
+    "count": 1
+  }
+}

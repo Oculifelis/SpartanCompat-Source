@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ganyscollection"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ganyscollection:endium_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:endium_pike"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:pike",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/endium"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "#",
+    "/",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:endium_pike",
+    "count": 1
+  }
+}

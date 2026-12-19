@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ganyscollection"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ganyscollection:blaze_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:blaze_flanged_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:flanged_mace",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/blaze"
+    },
+    "/": {
+      "tag": "forge:rods/wooden"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " ##",
+    " /#",
+    "|  "
+  ],
+  "result": {
+    "item": "spartan_compat:blaze_flanged_mace",
+    "count": 1
+  }
+}

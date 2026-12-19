@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/shocked_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shocked_dragonbone_glaive"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_glaive"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:glaive",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_glaive"
+    },
+    {
+      "tag": "spartan_compat:ingredients/shocked_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:shocked_dragonbone_glaive",
+    "count": 1
+  }
+}

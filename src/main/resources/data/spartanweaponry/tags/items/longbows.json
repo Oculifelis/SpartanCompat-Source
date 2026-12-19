@@ -311,6 +311,154 @@
     {
       "id": "spartan_compat:rose_gold_longbow",
       "required": false
+    },
+    {
+      "id": "spartan_compat:amaramber_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deepsilver_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flowglaze_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:glacite_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:malarite_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starfire_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starlit_diamond_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:thermal_springstone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:unrealium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:silver_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dawnstone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:echo_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:enderitium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:arcane_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mithril_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_longbow",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_longbow",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_longbow",
+      "required": false
     }
   ]
 }

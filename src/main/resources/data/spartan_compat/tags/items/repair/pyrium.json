@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "irons_spellbooks:pyrium_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/pyrium",
+      "required": false
+    }
+  ]
+}

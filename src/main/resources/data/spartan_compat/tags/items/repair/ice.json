@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:packed_ice",
+      "required": false
+    },
+    {
+      "id": "#ganyscollection:ice_tool_materials",
+      "required": false
+    }
+  ]
+}

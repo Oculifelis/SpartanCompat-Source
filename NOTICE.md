@@ -14,6 +14,10 @@ The weapon textures come from the earlier 1.20.1 Spartan add-ons, used under the
 - Spartan Gobber by KreloX (gobber, nether gobber, end gobber)
 - Spartan Aether by KreloX (skyroot, holystone, skyjade, stratus, aetherite)
 - Spartan Undergarden by KreloX, from texture concepts by El Zers (cloggrum, froststeel, utherium, forgotten metal)
+- Spartan Weaponry: Ice and Fire by KreloX, textures by ChoglixVT (dragonbone, flamed dragonbone, iced dragonbone,
+  shocked dragonbone, fire dragonsteel, ice dragonsteel, lightning dragonsteel), Copyright (c) 2022 KreloX,
+  source github.com/KreloX/SpartanFire. Its sprites are copied unchanged. Only the file names are changed to this
+  mod's material names.
 
 Those textures are modified versions of artwork from Spartan Weaponry by ObliviousSpartan, used under the Apache
 License 2.0. This mod changes them: the fiery animation files drop their connected-textures block, and nothing else
@@ -25,7 +29,8 @@ Spartan Weaponry's own iron weapon sprites, recoloured by this mod: each metal p
 material's colours, and for most materials the wooden grip and copper bindings are moved onto colours that suit the
 material's mod (its wood, its trim metal). Only colours were read from those mods; no file of theirs is copied.
 Outlines and shading are Spartan's. Mythril, adamantium and onyx follow the colours of Simple Ores' swords, and rose
-gold follows the rose gold sword of Golden Glitter, the same way.
+gold follows the rose gold sword of Golden Glitter, the same way. Endium, blaze and ice are recoloured the same way, as are the Eternal Starlight, Eidolon,
+Embers, Create: Deep Dark, Legendary Monsters and Iron's Spells 'n Spellbooks materials.
 
 The licence texts are in `licenses/`. CREDITS.md lists which add-on each material's sprites come from and how each licence was checked.
 
@@ -36,7 +41,8 @@ Weaponry, which this 1.20.1 build runs on, and to the authors of its unofficial 
 runs on.
 
 Blue Skies, Gobber, Simple Ores, Golden Glitter, Deep Aether, Aether Gear Expansion, Twilight Forest, Aquaculture 2, L_Ender's Cataclysm, Caverns and Chasms, Thaumaturge, The Undergarden, Deeper and
-Darker, The Aether, Allthemodium, Mekanism Tools, Malum and Forbidden Arcanus belong to their authors. This mod refers
+Darker, The Aether, Allthemodium, Mekanism Tools, Malum, Forbidden Arcanus, Eternal Starlight, Eidolon: Repraised,
+Embers Rekindled, Create: Deep Dark, Legendary Monsters, Iron's Spells 'n Spellbooks, Ice and Fire and Gany's Collection belong to their authors. This mod refers
 to their items by id only and copies none of their files.
 
 ## Parity code in 0.2.0

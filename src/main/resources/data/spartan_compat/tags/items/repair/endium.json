@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "ganyscollection:endium_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/endium",
+      "required": false
+    }
+  ]
+}

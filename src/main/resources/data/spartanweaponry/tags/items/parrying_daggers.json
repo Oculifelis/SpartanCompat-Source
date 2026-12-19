@@ -311,6 +311,154 @@
     {
       "id": "spartan_compat:rose_gold_parrying_dagger",
       "required": false
+    },
+    {
+      "id": "spartan_compat:amaramber_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:deepsilver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flowglaze_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:glacite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:malarite_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starfire_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:starlit_diamond_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:thermal_springstone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:unrealium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:silver_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dawnstone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:echo_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:enderitium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:arcane_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:mithril_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:pyrium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:dragonbone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:flamed_dragonbone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:iced_dragonbone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:shocked_dragonbone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:fire_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:lightning_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:endium_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:blaze_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartan_compat:ice_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:dragon_bone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:flamed_dragon_bone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:iced_dragon_bone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragon_bone_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:fire_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:ice_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:lightning_dragonsteel_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_chitin_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_chitin_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:desert_myrmex_stinger_parrying_dagger",
+      "required": false
+    },
+    {
+      "id": "spartanfire:jungle_myrmex_stinger_parrying_dagger",
+      "required": false
     }
   ]
 }

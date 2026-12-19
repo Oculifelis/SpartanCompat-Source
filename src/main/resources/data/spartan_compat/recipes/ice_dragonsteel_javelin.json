@@ -1,0 +1,42 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/ice_dragonsteel"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:ice_dragonsteel_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": {
+      "tag": "spartan_compat:ingredients/ice_dragonsteel"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "item": "spartan_compat:ice_dragonsteel_javelin",
+    "count": 1
+  }
+}

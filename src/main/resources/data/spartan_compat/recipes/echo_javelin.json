@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deep_dark"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "create_deep_dark:echo_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:echo_javelin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": {
+      "item": "create_deep_dark:echo_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "item": "spartan_compat:echo_javelin",
+    "count": 1
+  }
+}

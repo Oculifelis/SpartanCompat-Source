@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "saber"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ganyscollection"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "ganyscollection:blaze_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:blaze_saber"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:saber",
+  "key": {
+    "#": {
+      "tag": "forge:ingots/blaze"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    " #",
+    "#|"
+  ],
+  "result": {
+    "item": "spartan_compat:blaze_saber",
+    "count": 1
+  }
+}

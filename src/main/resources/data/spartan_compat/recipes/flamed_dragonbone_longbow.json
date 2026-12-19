@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/flamed_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:flamed_dragonbone_longbow"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_longbow"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:longbow",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_longbow"
+    },
+    {
+      "tag": "spartan_compat:ingredients/flamed_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:flamed_dragonbone_longbow",
+    "count": 1
+  }
+}

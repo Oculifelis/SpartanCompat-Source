@@ -14,6 +14,7 @@ Spartan Compat by Oculifelis.
 | gobber, nether gobber, end gobber | Spartan Gobber | KreloX | MIT / MIT / MIT | github.com/KreloX/SpartanGobber |
 | skyroot, holystone, skyjade, stratus, aetherite | Spartan Aether | KreloX | MIT / MIT / MIT | github.com/KreloX/SpartanAether |
 | cloggrum, froststeel, utherium, forgotten metal | Spartan Undergarden | KreloX, texture concepts by El Zers | MIT / MIT / MIT | github.com/KreloX/SpartanUndergarden |
+| dragonbone, flamed, iced and shocked dragonbone, fire, ice and lightning dragonsteel | Spartan Weaponry: Ice and Fire | KreloX, textures by ChoglixVT | MIT / MIT / MIT | github.com/KreloX/SpartanFire |
 | all other materials | none (Spartan Weaponry's iron sprites, recoloured by this mod) | ObliviousSpartan | Apache-2.0 | github.com/ObliviousSpartan/SpartanWeaponry |
 
 None of these pages carries a separate licence for the artwork. The add-ons' sprites are modified versions of

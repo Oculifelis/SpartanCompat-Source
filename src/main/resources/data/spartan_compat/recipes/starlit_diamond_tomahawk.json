@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eternal_starlight:starlit_diamond"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:starlit_diamond_tomahawk"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:tomahawk",
+  "key": {
+    "#": {
+      "tag": "c:gems/starlit_diamond"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    "|#",
+    " #"
+  ],
+  "result": {
+    "item": "spartan_compat:starlit_diamond_tomahawk",
+    "count": 1
+  }
+}

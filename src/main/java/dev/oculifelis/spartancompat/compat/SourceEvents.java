@@ -48,6 +48,7 @@ public final class SourceEvents {
     private static final UUID REACH_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d02");
     private static final UUID BLOCK_REACH_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d03");
     public static final UUID TIDAL_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d04");
+    private static final UUID HEFT_ID = UUID.fromString("8e3c1f52-2b7d-4a49-9d6e-1f0b7c5a3d05");
 
     private static final String PROTOCOL = "1";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(SpartanCompat.id("main"),
@@ -71,6 +72,10 @@ public final class SourceEvents {
             double add = SourceTraits.SHULKER_REACH.get().getMagnitude();
             event.addModifier(ForgeMod.ENTITY_REACH.get(), new AttributeModifier(REACH_ID, "Shulker reach", add, AttributeModifier.Operation.ADDITION));
             event.addModifier(ForgeMod.BLOCK_REACH.get(), new AttributeModifier(BLOCK_REACH_ID, "Shulker reach", add, AttributeModifier.Operation.ADDITION));
+        }
+        if (CompatTraits.has(stack, SourceTraits.UNREALIUM_HEFT)) {
+            event.addModifier(Attributes.ATTACK_KNOCKBACK, new AttributeModifier(HEFT_ID, "Unreal heft",
+                    -SourceTraits.UNREALIUM_HEFT.get().getMagnitude(), AttributeModifier.Operation.MULTIPLY_TOTAL));
         }
     }
 

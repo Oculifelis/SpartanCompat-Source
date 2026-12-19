@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battleaxe"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/iced_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iced_dragonbone_battleaxe"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_battleaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:battleaxe",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_battleaxe"
+    },
+    {
+      "tag": "spartan_compat:ingredients/iced_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:iced_dragonbone_battleaxe",
+    "count": 1
+  }
+}

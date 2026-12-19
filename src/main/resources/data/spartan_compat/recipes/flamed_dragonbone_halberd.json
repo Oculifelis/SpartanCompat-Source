@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "halberd"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/flamed_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:flamed_dragonbone_halberd"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:halberd",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_halberd"
+    },
+    {
+      "tag": "spartan_compat:ingredients/flamed_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:flamed_dragonbone_halberd",
+    "count": 1
+  }
+}

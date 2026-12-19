@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eternal_starlight:thermal_springstone_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:thermal_springstone_pike"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:pike",
+  "key": {
+    "#": {
+      "item": "eternal_starlight:thermal_springstone_ingot"
+    },
+    "/": {
+      "item": "spartanweaponry:pole"
+    }
+  },
+  "pattern": [
+    "#",
+    "/",
+    "/"
+  ],
+  "result": {
+    "item": "spartan_compat:thermal_springstone_pike",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "iceandfire:dragonbone",
+      "required": false
+    },
+    {
+      "id": "#forge:bones/dragon",
+      "required": false
+    },
+    {
+      "id": "#forge:bones/dragonbone",
+      "required": false
+    }
+  ]
+}

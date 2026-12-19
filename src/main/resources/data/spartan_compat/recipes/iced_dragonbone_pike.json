@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/iced_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iced_dragonbone_pike"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_pike"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:pike",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_pike"
+    },
+    {
+      "tag": "spartan_compat:ingredients/iced_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:iced_dragonbone_pike",
+    "count": 1
+  }
+}

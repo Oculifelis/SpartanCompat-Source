@@ -106,6 +106,153 @@ public final class SourceTraits {
                 }
             }.setUniversal());
 
+    // ---- Eternal Starlight ----
+    private static final String CONC_TARGET = "spartan_compat:conc_target", CONC_LEVEL = "spartan_compat:conc_level",
+            CONC_TIME = "spartan_compat:conc_time";
+
+    /** Flowglaze: repeated hits on the same target build focus; at full focus hits deal +25%. */
+    public static final RegistryObject<WeaponTrait> CONCENTRATION = R.register("concentration",
+            () -> new CompatTrait("concentration", TraitQuality.POSITIVE) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    if (attacker == null) return damage;
+                    var data = attacker.getPersistentData();
+                    long now = attacker.level().getGameTime();
+                    boolean same = data.getInt(CONC_TARGET) == victim.getId()
+                            && now - data.getLong(CONC_TIME) <= TraitConfig.integer("concentration_reset_ticks");
+                    int level = same ? Math.min(data.getInt(CONC_LEVEL) + 1, 4) : 0;
+                    data.putInt(CONC_TARGET, victim.getId());
+                    data.putInt(CONC_LEVEL, level);
+                    data.putLong(CONC_TIME, now);
+                    return level >= 4 ? damage * (1 + magnitude) : damage;
+                }
+            }.setMagnitude(0.25f).setMelee());
+
+    /** Glacite: freezes the target a little more with each hit. */
+    public static final RegistryObject<WeaponTrait> FROSTBITE = R.register("frostbite",
+            () -> new CompatTrait("frostbite", TraitQuality.POSITIVE) {
+                @Override
+                public void onHitEntity(WeaponMaterial material, ItemStack stack, LivingEntity target, LivingEntity attacker, Entity projectile) {
+                    if (target.canFreeze()) target.setTicksFrozen(Math.min(target.getTicksFrozen() + (int) magnitude, 300));
+                }
+            }.setMagnitude(80).setMelee());
+
+    /** Malarite: poisons the target for 3 seconds. */
+    public static final RegistryObject<WeaponTrait> MALARITE_POISON = R.register("malarite_poison",
+            () -> new CompatTrait("malarite_poison", TraitQuality.POSITIVE) {
+                @Override
+                public void onHitEntity(WeaponMaterial material, ItemStack stack, LivingEntity target, LivingEntity attacker, Entity projectile) {
+                    target.addEffect(new MobEffectInstance(MobEffects.POISON, (int) magnitude, 0), attacker);
+                }
+            }.setMagnitude(60).setMelee());
+
+    /** Starfire: applies Eternal Starlight's Starfire effect for 3 seconds. */
+    public static final RegistryObject<WeaponTrait> STARFIRE = R.register("starfire",
+            () -> new CompatTrait("starfire", TraitQuality.POSITIVE) {
+                @Override
+                public void onHitEntity(WeaponMaterial material, ItemStack stack, LivingEntity target, LivingEntity attacker, Entity projectile) {
+                    net.minecraft.world.effect.MobEffect fire = net.minecraftforge.registries.ForgeRegistries.MOB_EFFECTS
+                            .getValue(new net.minecraft.resources.ResourceLocation("eternal_starlight", "starfire"));
+                    if (fire != null) target.addEffect(new MobEffectInstance(fire, (int) magnitude, 0), attacker);
+                    else target.setSecondsOnFire(Math.max(1, (int) magnitude / 20));
+                    var sounds = net.minecraftforge.registries.ForgeRegistries.SOUND_EVENTS;
+                    var whoosh = sounds.getValue(new net.minecraft.resources.ResourceLocation("eternal_starlight", "starfire_whoosh"));
+                    if (whoosh == null) whoosh = sounds.getValue(new net.minecraft.resources.ResourceLocation("eternal_starlight", "entity.starfire.whoosh"));
+                    if (whoosh != null) target.level().playSound(null, target.getX(), target.getY(), target.getZ(), whoosh,
+                            net.minecraft.sounds.SoundSource.PLAYERS, 1, 1);
+                }
+            }.setMagnitude(60).setMelee());
+
+    /** Thermal Springstone: adds 10 seconds of burning. */
+    public static final RegistryObject<WeaponTrait> SCORCHING = R.register("scorching",
+            () -> new CompatTrait("scorching", TraitQuality.POSITIVE) {
+                @Override
+                public void onHitEntity(WeaponMaterial material, ItemStack stack, LivingEntity target, LivingEntity attacker, Entity projectile) {
+                    target.setRemainingFireTicks(Math.max(0, target.getRemainingFireTicks()) + (int) magnitude);
+                }
+            }.setMagnitude(200).setMelee());
+
+    /** Unrealium: a little less knockback (attribute added in SourceEvents). */
+    public static final RegistryObject<WeaponTrait> UNREALIUM_HEFT = marker("unrealium_heft", 0.05f, true);
+
+    // ---- Embers Rekindled, Create: Deep Dark, Legendary Monsters ----
+    private static final String HEAT = "spartan_compat:heat", HEAT_TIME = "spartan_compat:heat_time";
+
+    /** Dawnstone: hits build heat; the hit that fills it deals bonus fire damage and sets the target alight. */
+    public static final RegistryObject<WeaponTrait> HEAT_SINK = R.register("heat_sink",
+            () -> new CompatTrait("heat_sink", TraitQuality.POSITIVE) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    if (attacker == null || attacker.level().isClientSide()) return damage;
+                    var data = attacker.getPersistentData();
+                    long now = attacker.level().getGameTime();
+                    int heat = now - data.getLong(HEAT_TIME) > TraitConfig.integer("heat_sink_reset_ticks") ? 0 : data.getInt(HEAT);
+                    heat++;
+                    data.putLong(HEAT_TIME, now);
+                    if (heat < TraitConfig.integer("heat_sink_max_heat")) {
+                        data.putInt(HEAT, heat);
+                        return damage;
+                    }
+                    data.putInt(HEAT, 0);
+                    if (victim.fireImmune()) return damage;
+                    victim.setSecondsOnFire((int) TraitConfig.number("heat_sink_fire_seconds"));
+                    if (attacker.level() instanceof net.minecraft.server.level.ServerLevel sl)
+                        sl.sendParticles(net.minecraft.core.particles.ParticleTypes.FLAME, victim.getX(), victim.getY(0.5), victim.getZ(),
+                                12, 0.3, 0.4, 0.3, 0.02);
+                    return damage + TraitConfig.number("heat_sink_fire_damage");
+                }
+            }.setMelee());
+
+    private static boolean echoing;
+
+    /** Echo: a hit from behind the target is followed by an echo hit that ignores armour. */
+    public static final RegistryObject<WeaponTrait> ECHO_STRIKE = R.register("echo_strike",
+            () -> new CompatTrait("echo_strike", TraitQuality.POSITIVE) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    if (echoing || attacker == null || !(attacker.level() instanceof net.minecraft.server.level.ServerLevel sl)) return damage;
+                    if (!fromBehind(attacker, victim)) return damage;
+                    float echo = damage * TraitConfig.number("echo_strike_fraction");
+                    if (echo <= 0) return damage;
+                    sl.getServer().execute(() -> {
+                        if (!victim.isAlive()) return;
+                        echoing = true;
+                        try {
+                            victim.invulnerableTime = 0;
+                            victim.hurt(attacker.damageSources().sonicBoom(attacker), echo);
+                        } finally {
+                            echoing = false;
+                        }
+                        sl.sendParticles(net.minecraft.core.particles.ParticleTypes.SCULK_SOUL, victim.getX(), victim.getY(0.6), victim.getZ(),
+                                6, 0.3, 0.3, 0.3, 0.02);
+                    });
+                    return damage;
+                }
+            }.setMelee());
+
+    /** True when the attacker stands in the half-space behind where the victim faces. */
+    public static boolean fromBehind(Entity attacker, LivingEntity victim) {
+        double dx = attacker.getX() - victim.getX(), dz = attacker.getZ() - victim.getZ();
+        double len = Math.sqrt(dx * dx + dz * dz);
+        if (len < 1.0E-4) return false;
+        float yaw = victim.getYHeadRot() * ((float) Math.PI / 180f);
+        double fx = -Math.sin(yaw), fz = Math.cos(yaw);
+        return (dx * fx + dz * fz) / len < 0;
+    }
+
+    /** Mobs counted as End mobs by Void Edge. Packs add their own to this entity type tag. */
+    public static final net.minecraft.tags.TagKey<net.minecraft.world.entity.EntityType<?>> END_MOBS = net.minecraft.tags.TagKey.create(
+            net.minecraft.core.registries.Registries.ENTITY_TYPE, new net.minecraft.resources.ResourceLocation("spartan_compat", "end_mobs"));
+
+    /** Enderitium: bonus damage against End mobs. */
+    public static final RegistryObject<WeaponTrait> VOID_EDGE = R.register("void_edge",
+            () -> new CompatTrait("void_edge", TraitQuality.POSITIVE) {
+                @Override
+                public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
+                    return victim.getType().is(END_MOBS) ? damage * (1 + TraitConfig.number("void_edge_bonus")) : damage;
+                }
+            }.setMelee());
+
     // ---- Nature's Aura ----
     /** Botanist's Blade: Slowness III for 3 seconds. */
     public static final RegistryObject<WeaponTrait> NA_SLOWING = R.register("na_slowing",

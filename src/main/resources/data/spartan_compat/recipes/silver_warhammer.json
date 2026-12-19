@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eidolon"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eidolon:silver_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:silver_warhammer"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "spartanweaponry:type_disabled",
+        "disabled": [
+          "silver"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:warhammer",
+  "key": {
+    "#": {
+      "item": "eidolon:silver_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    " |"
+  ],
+  "result": {
+    "item": "spartan_compat:silver_warhammer",
+    "count": 1
+  }
+}

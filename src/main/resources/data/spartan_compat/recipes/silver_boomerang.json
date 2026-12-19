@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eidolon"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eidolon:silver_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:silver_boomerang"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "spartanweaponry:type_disabled",
+        "disabled": [
+          "silver"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:boomerang",
+  "key": {
+    "#": {
+      "item": "eidolon:silver_ingot"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "item": "spartan_compat:silver_boomerang",
+    "count": 1
+  }
+}

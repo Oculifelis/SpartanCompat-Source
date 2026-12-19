@@ -1,0 +1,48 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eidolon"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "eidolon:silver_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:silver_throwing_knife"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "spartanweaponry:type_disabled",
+        "disabled": [
+          "silver"
+        ]
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:throwing_knife",
+  "key": {
+    "#": {
+      "item": "eidolon:silver_ingot"
+    },
+    "|": {
+      "tag": "spartanweaponry:handles"
+    }
+  },
+  "pattern": [
+    "|#"
+  ],
+  "result": {
+    "item": "spartan_compat:silver_throwing_knife",
+    "count": 1
+  }
+}

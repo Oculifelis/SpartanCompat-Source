@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "embers:dawnstone_ingot",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/dawnstone",
+      "required": false
+    }
+  ]
+}

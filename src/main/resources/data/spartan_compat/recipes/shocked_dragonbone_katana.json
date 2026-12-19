@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/shocked_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:shocked_dragonbone_katana"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_katana"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:katana",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_katana"
+    },
+    {
+      "tag": "spartan_compat:ingredients/shocked_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:shocked_dragonbone_katana",
+    "count": 1
+  }
+}

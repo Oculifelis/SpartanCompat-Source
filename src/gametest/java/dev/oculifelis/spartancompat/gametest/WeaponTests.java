@@ -128,7 +128,10 @@ public final class WeaponTests {
             boolean ingotExists = BuiltInRegistries.ITEM.containsKey(new ResourceLocation(m.ingot()))
                     && CompatConfig.present(m.module());
             int n = counts.getOrDefault(item.get(), 0);
-            if (ingotExists && n != (m.name().equals("fiery") ? 2 : 1)) problems.add(path + " has " + n + " recipes");
+            // base_twin materials step aside while base Spartan Weaponry crafts the same weapon from the same ingot
+            if (ingotExists && BASE_TWINS.contains(m.name())) {
+                if (n != 0) problems.add(path + " has " + n + " recipes but base Spartan Weaponry already makes it");
+            } else if (ingotExists && n != (m.name().equals("fiery") ? 2 : 1)) problems.add(path + " has " + n + " recipes");
             if (!ingotExists && n != 0) problems.add(path + " has a recipe but " + m.ingot() + " is missing");
             if (n > 0) resolved++;
         }
@@ -137,16 +140,26 @@ public final class WeaponTests {
         helper.succeed();
     }
 
-    /** Materials whose source tool has no weapon ability of its own, so they carry no trait. */
+    /** materials_default.json entries with base_twin (base material left on in the test config). */
+    private static final Set<String> BASE_TWINS = Set.of("silver");
+
+    /** Materials whose source tool has no weapon ability of its own, so they carry no trait. Plain dragonbone has
+     *  none, like Ice and Fire's own dragonbone tools; its blooded forms carry them. */
     private static final Set<String> NO_TRAIT = Set.of("amaramber", "deepsilver", "starlit_diamond", "sculkium",
-            "aquite", "charoite", "mythril", "adamantium", "rose_gold");
+            "aquite", "charoite", "mythril", "adamantium", "rose_gold", "dragonbone");
+
+    /** Silver following Caverns and Chasms trades its undead bonus for magic damage (checked in MetalSourceTests). */
+    private static boolean silverIsMagic(String material) {
+        return "silver".equals(material) && dev.oculifelis.spartancompat.config.MetalSourceConfig.CAVERNS_AND_CHASMS
+                .equals(dev.oculifelis.spartancompat.config.MetalSourceConfig.resolve("silver"));
+    }
 
     /** Every material's trait tag loaded and holds at least one trait; force-enabled ones too. */
     @GameTest(template = "arena")
     public static void everyMaterialHasTraits(GameTestHelper helper) {
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
-            if (!e.getValue().hasAnyBonusTraits() && !NO_TRAIT.contains(e.getKey())) problems.add(e.getKey());
+            if (!e.getValue().hasAnyBonusTraits() && !NO_TRAIT.contains(e.getKey()) && !silverIsMagic(e.getKey())) problems.add(e.getKey());
         }
         helper.assertTrue(problems.isEmpty(), "materials without traits: " + problems);
         helper.succeed();
@@ -277,12 +290,27 @@ public final class WeaponTests {
                 Map.entry("holystone", "spartan_compat:prospect"),
                 Map.entry("skyjade", "spartan_compat:ethereal"),
                 Map.entry("stratus", "spartan_compat:gravity_strike"),
-                Map.entry("aetherite", "spartan_compat:reactive"));
+                Map.entry("aetherite", "spartan_compat:reactive"),
+                Map.entry("dawnstone", "spartan_compat:heat_sink"),
+                Map.entry("echo", "spartan_compat:echo_strike"),
+                Map.entry("enderitium", "spartan_compat:void_edge"),
+                Map.entry("arcane", "spartanweaponry:lightweight_1"),
+                Map.entry("mithril", "spartanweaponry:armour_piercing"),
+                Map.entry("pyrium", "spartan_compat:ignite"),
+                Map.entry("flamed_dragonbone", "spartan_compat:dragonblood_flame"),
+                Map.entry("iced_dragonbone", "spartan_compat:dragonblood_frost"),
+                Map.entry("shocked_dragonbone", "spartan_compat:thunderstrike"),
+                Map.entry("fire_dragonsteel", "spartan_compat:ignite"),
+                Map.entry("ice_dragonsteel", "spartan_compat:dragonsteel_frost"),
+                Map.entry("lightning_dragonsteel", "spartan_compat:chain_lightning"),
+                Map.entry("endium", "spartan_compat:ender_warping"),
+                Map.entry("blaze", "spartan_compat:ignite"),
+                Map.entry("ice", "spartan_compat:numbing"));
         var registry = RegistryManager.ACTIVE.getRegistry(com.oblivioussp.spartanweaponry.api.WeaponTraits.REGISTRY_KEY);
         List<String> problems = new ArrayList<>();
         for (Map.Entry<String, WeaponMaterial> e : CompatItems.MATERIALS.entrySet()) {
             String want = expected.get(e.getKey());
-            if (want == null) continue;
+            if (want == null || silverIsMagic(e.getKey())) continue;
             Set<String> have = new HashSet<>();
             for (WeaponTrait t : e.getValue().getBonusTraits()) have.add(String.valueOf(registry.getKey(t)));
             if (!have.contains(want)) problems.add(e.getKey() + " lacks " + want + " (has " + have + ")");

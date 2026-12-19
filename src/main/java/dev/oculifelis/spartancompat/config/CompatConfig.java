@@ -29,11 +29,28 @@ import net.minecraftforge.fml.loading.FMLPaths;
 public final class CompatConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
 
-    public record Module(String modId, boolean enabled, boolean forceEnable) {
-        /** Register this module's items: switched on, and the target mod is present or forced. */
+    /**
+     * @param standAsideFor a dedicated add-on for the same mod (stand_aside in the defaults), or null. While it is
+     *                      loaded this module registers nothing, even when forced, so its weapons are never doubled.
+     */
+    public record Module(String modId, boolean enabled, boolean forceEnable, String standAsideFor) {
+        /** Register this module's items: switched on, no stand-aside add-on loaded, and the target mod present or forced. */
         public boolean active() {
-            return enabled && (forceEnable || present(modId));
+            return enabled && !standingAside() && (forceEnable || present(modId));
         }
+
+        /** True while the add-on this module makes way for is loaded. */
+        public boolean standingAside() {
+            return standAsideFor != null && ModList.get().isLoaded(standAsideFor);
+        }
+    }
+
+    /** Modules whose mod uses another mod id on this Minecraft version (mod_ids in the defaults). */
+    private static final Map<String, String> MOD_IDS = new java.util.HashMap<>();
+
+    /** The mod id a module follows: its own name unless the defaults map it to another. */
+    public static String modIdOf(String module) {
+        return MOD_IDS.getOrDefault(module, module);
     }
 
     /**
@@ -45,7 +62,7 @@ public final class CompatConfig {
     /** True when the module's mod is loaded, or for a tag module, when a loaded mod ships its forge tag file. */
     public static boolean present(String modId) {
         String tag = TAG_MODULES.get(modId);
-        if (tag == null) return ModList.get().isLoaded(modId);
+        if (tag == null) return ModList.get().isLoaded(modIdOf(modId));
         String[] path = ("data/forge/tags/items/" + tag + ".json").split("/");
         for (var info : ModList.get().getModFiles()) {
             try {
@@ -90,13 +107,20 @@ public final class CompatConfig {
         JsonObject userModules = obj(user, "modules");
         JsonObject userMaterials = obj(user, "materials");
 
+        MOD_IDS.clear();
+        for (var e : obj(defaults, "mod_ids").entrySet()) MOD_IDS.put(e.getKey(), e.getValue().getAsString());
+        JsonObject aside = obj(defaults, "stand_aside");
         JsonObject outModules = new JsonObject();
         for (JsonElement m : defaults.getAsJsonArray("modules")) {
             String id = m.getAsString();
             JsonObject u = obj(userModules, id);
             boolean enabled = bool(u, "enabled", !defaults.getAsJsonArray("review_pending_modules").contains(m));
             boolean force = bool(u, "force_enable", false);
-            MODULES.put(id, new Module(id, enabled, force));
+            String standAside = aside.has(id) ? aside.get(id).getAsString() : null;
+            Module module = new Module(id, enabled, force, standAside);
+            if (module.standingAside())
+                SpartanCompat.LOG.info("{} is loaded, so the {} weapons stay unregistered; its weapons get tags instead", standAside, id);
+            MODULES.put(id, module);
             JsonObject o = new JsonObject();
             o.addProperty("enabled", enabled);
             o.addProperty("force_enable", force);

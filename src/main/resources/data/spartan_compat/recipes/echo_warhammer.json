@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create_deep_dark"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "create_deep_dark:echo_ingot"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:echo_warhammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:warhammer",
+  "key": {
+    "#": {
+      "item": "create_deep_dark:echo_ingot"
+    },
+    "|": {
+      "item": "spartanweaponry:handle"
+    }
+  },
+  "pattern": [
+    " #",
+    "##",
+    " |"
+  ],
+  "result": {
+    "item": "spartan_compat:echo_warhammer",
+    "count": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/iced_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iced_dragonbone_dagger"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:dagger",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_dagger"
+    },
+    {
+      "tag": "spartan_compat:ingredients/iced_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:iced_dragonbone_dagger",
+    "count": 1
+  }
+}

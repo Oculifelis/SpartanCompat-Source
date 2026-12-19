@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "spartan_compat:ingredients/iced_dragonbone"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:iced_dragonbone_battle_hammer"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "spartan_compat:dragonbone_battle_hammer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "spartanweaponry:battle_hammer",
+  "ingredients": [
+    {
+      "item": "spartan_compat:dragonbone_battle_hammer"
+    },
+    {
+      "tag": "spartan_compat:ingredients/iced_dragonbone"
+    }
+  ],
+  "result": {
+    "item": "spartan_compat:iced_dragonbone_battle_hammer",
+    "count": 1
+  }
+}
