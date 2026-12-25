@@ -275,7 +275,7 @@ public final class CompatTraits {
             () -> new CompatTrait("zanite_strength", TraitQuality.POSITIVE) {
                 @Override
                 public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
-                    return damage + wornBonus(attacker.getMainHandItem(), magnitude);
+                    return attacker == null ? damage : damage + wornBonus(attacker.getMainHandItem(), magnitude);
                 }
             }.setMagnitude(4.0f).setMelee());
 
@@ -445,7 +445,7 @@ public final class CompatTraits {
                 @Override
                 public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
                     if (attacker == null) return damage;
-                    return damage * etherealFactor(attacker.getMainHandItem(), magnitude);
+                    return attacker == null ? damage : damage * etherealFactor(attacker.getMainHandItem(), magnitude);
                 }
             }.setMagnitude(0.5f).setMelee());
 

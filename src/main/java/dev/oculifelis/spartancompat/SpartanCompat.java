@@ -32,6 +32,7 @@ public final class SpartanCompat {
         });
         if (net.neoforged.fml.loading.FMLEnvironment.dist.isClient()) dev.oculifelis.spartancompat.client.ClientSetup.init(container);
         CompatEffects.EFFECTS.register(modBus);
+        dev.oculifelis.spartancompat.content.ExtraDropsModifier.SERIALIZERS.register(modBus);
         dev.oculifelis.spartancompat.trait.SourceTraits.init();
         CompatTraits.TRAITS.register(modBus);
         dev.oculifelis.spartancompat.compat.DarkSteelEnergy.COMPONENTS.register(modBus);

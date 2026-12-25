@@ -111,7 +111,7 @@ public final class WeaponTests {
             CompatConfig.Material m = CompatItems.SETTINGS.get(CompatItems.MATERIAL_OF.get(path));
             // recipes also need the module's mod: a vanilla ingot (lapis) with the mod absent gives none
             boolean ingotExists = BuiltInRegistries.ITEM.containsKey(ResourceLocation.parse(m.ingot()))
-                    && ModList.get().isLoaded(m.module());
+                    && CompatConfig.present(m.module());
             int n = counts.getOrDefault(item.get(), 0);
             // base_twin materials step aside while base Spartan Weaponry crafts the same weapon from the same ingot
             if (ingotExists && BASE_TWINS.contains(m.name())) {

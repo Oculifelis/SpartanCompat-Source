@@ -26,7 +26,8 @@ public final class KreloxGanysTests {
         SourceTraitTests.assertCarries(helper, "endium", CompatTraits.ENDER_WARPING);
         SourceTraitTests.assertCarries(helper, "blaze", CompatTraits.IGNITE);
         SourceTraitTests.assertCarries(helper, "ice", CompatTraits.NUMBING);
-        SourceTraitTests.weapon(helper, "rose_gold");
+        // Rose gold is registered only when a loaded mod has a rose gold ingot.
+        if (net.neoforged.fml.ModList.get().isLoaded("additionaladditions")) SourceTraitTests.weapon(helper, "rose_gold");
         helper.assertTrue(SourceTraitTests.weapon(helper, "endium").getMaxDamage() == 500, "endium durability not 500");
         helper.succeed();
     }
