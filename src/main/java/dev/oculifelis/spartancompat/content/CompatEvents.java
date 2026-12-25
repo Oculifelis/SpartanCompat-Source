@@ -5,11 +5,8 @@ import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import org.xiyu.spartanweaponryunofficial.util.WeaponType;
 import dev.oculifelis.spartancompat.trait.CompatTraits;
-import java.util.ArrayList;
-import java.util.List;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
 import net.minecraft.world.item.Item;
@@ -17,7 +14,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.ModifyDefaultComponentsEvent;
-import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -67,21 +63,6 @@ public final class CompatEvents {
     public static void onLightning(net.neoforged.neoforge.event.entity.EntityStruckByLightningEvent event) {
         var tags = event.getLightning().entityTags();
         if (tags.contains(CompatTraits.BOLT_TAG) && tags.contains(event.getEntity().getStringUUID())) event.setCanceled(true);
-    }
-
-    /** Bountiful: each drop has a chance to come twice. */
-    @SubscribeEvent
-    public static void onDrops(LivingDropsEvent event) {
-        if (!(event.getSource().getEntity() instanceof LivingEntity killer)) return;
-        if (!CompatTraits.has(killer.getMainHandItem(), CompatTraits.BOUNTIFUL)) return;
-        float chance = CompatTraits.BOUNTIFUL.get().getMagnitude();
-        List<ItemEntity> extra = new ArrayList<>();
-        for (ItemEntity drop : event.getDrops()) {
-            if (killer.getRandom().nextFloat() < chance) {
-                extra.add(new ItemEntity(drop.level(), drop.getX(), drop.getY(), drop.getZ(), drop.getItem().copy()));
-            }
-        }
-        event.getDrops().addAll(extra);
     }
 
     /** Neptune's Strike: undo water drag on marked projectiles (vanilla slows arrows to 0.6 per tick in water). */
