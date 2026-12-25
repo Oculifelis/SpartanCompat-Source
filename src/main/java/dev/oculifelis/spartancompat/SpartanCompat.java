@@ -28,6 +28,7 @@ public final class SpartanCompat {
         TraitConfig.load();
         SourceTraits.init();
         CompatTraits.TRAITS.register(modBus);
+        dev.oculifelis.spartancompat.content.ExtraDropsModifier.SERIALIZERS.register(modBus);
         DarkSteelEnergy.COMPONENTS.register(modBus);
         CompatItems.register(modBus);
         modBus.addListener(CompatEvents::modifyComponents);

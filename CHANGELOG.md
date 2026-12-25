@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.12.0.1
+
+- Fixed chest cargo, saddles, worn gear and player inventories being duplicated by the Bountiful trait
+
 ## 1.12.0
 
 - Added Mekanism Tools weapons in osmium, refined obsidian, refined glowstone and lapis lazuli
