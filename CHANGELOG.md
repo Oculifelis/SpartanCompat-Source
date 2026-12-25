@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.12.0.1
+
+- Fixed chest cargo, saddles, worn gear and player inventories being duplicated by the Bountiful trait
+
 ## 1.12.0
 
 - Added Create weapons in brass and zinc

@@ -37,6 +37,7 @@ dependencies {
 // -Pselftest: the in-game check (src/selftest), loaded only in that dev run; never in a release jar
 if (project.hasProperty('selftest')) {
     sourceSets.main.java.srcDir 'src/selftest/java'
+    sourceSets.main.resources.srcDir 'src/selftest/resources'
 }
 
 neoForge {

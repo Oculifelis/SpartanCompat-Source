@@ -67,6 +67,7 @@ public final class SelfTest {
         checks += expectTrait(fails, "mythril_longbow", CompatTraits.FLAME, false);
         checks += checkWarp(fails, server);
         checks += PartnerTest.run(fails, server);
+        checks += checkDrops(fails, server);
 
         if (fails.isEmpty()) {
             SpartanCompat.LOG.info("SELFTEST PASS {} checks", checks);
@@ -75,6 +76,21 @@ public final class SelfTest {
             SpartanCompat.LOG.error("SELFTEST FAIL {} of {} checks", fails.size(), checks);
         }
         server.halt(false);
+    }
+
+    /** Bountiful copies what a mob drops, never what it carried. */
+    private static int checkDrops(List<String> fails, MinecraftServer server) {
+        // No weapon on this version has Bountiful, so src/selftest/resources gives it to Spartan Weaponry's iron.
+        ItemStack weapon = new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.parse("spartan_weaponry_unofficial:iron_longsword")));
+        if (!CompatTraits.has(weapon, CompatTraits.BOUNTIFUL)) {
+            fails.add("drops: no weapon with Bountiful, got " + weapon);
+            return 1;
+        }
+        var level = server.overworld();
+        level.getChunk(0, 0);
+        var killer = net.neoforged.neoforge.common.util.FakePlayerFactory.getMinecraft(level);
+        fails.addAll(DropCases.run(level, new net.minecraft.world.phys.Vec3(8.5, 100, 8.5), killer, weapon, null));
+        return 1;
     }
 
     /** Ender Warping on a zombie at the middle of chunk 0,0: moves it, honours the cooldown, and leaves a wither alone. */
