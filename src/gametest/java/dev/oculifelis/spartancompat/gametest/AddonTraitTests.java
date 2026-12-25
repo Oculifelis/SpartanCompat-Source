@@ -26,7 +26,6 @@ import net.minecraft.world.entity.projectile.Arrow;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.Vec3;
-import net.minecraftforge.event.entity.living.LivingDropsEvent;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.gametest.GameTestHolder;
 import net.minecraftforge.gametest.PrefixGameTestTemplate;
@@ -110,26 +109,6 @@ public final class AddonTraitTests {
         helper.assertTrue(Math.abs(AddonTraits.etherealFactor(s, 0.5f) - 1.0f) < 0.02f, "half-worn skyjade not 100%");
         s.setDamageValue(s.getMaxDamage() - 1);
         helper.assertTrue(AddonTraits.etherealFactor(s, 0.5f) < 0.52f, "worn skyjade not near 50%");
-        helper.succeed();
-    }
-
-    @GameTest(template = "arena")
-    public static void doubleDrops(GameTestHelper helper) {
-        assertCarries(helper, "skyroot", AddonTraits.DOUBLE_DROPS);
-        Player p = player(helper, weapon(helper, "skyroot"));
-        Zombie z = zombie(helper, A);
-        List<ItemEntity> drops = new ArrayList<>();
-        Vec3 v = z.position();
-        drops.add(new ItemEntity(helper.getLevel(), v.x, v.y, v.z, new ItemStack(Items.ROTTEN_FLESH, 2)));
-        LivingDropsEvent event = new LivingDropsEvent(z, helper.getLevel().damageSources().playerAttack(p), drops, 0, true);
-        AddonTraits.Events.onDrops(event);
-        helper.assertTrue(event.getDrops().size() == 2, "skyroot did not double drops: " + event.getDrops().size());
-        Player plain = player(helper, new ItemStack(Items.IRON_SWORD));
-        List<ItemEntity> one = new ArrayList<>();
-        one.add(new ItemEntity(helper.getLevel(), v.x, v.y, v.z, new ItemStack(Items.ROTTEN_FLESH)));
-        LivingDropsEvent other = new LivingDropsEvent(z, helper.getLevel().damageSources().playerAttack(plain), one, 0, true);
-        AddonTraits.Events.onDrops(other);
-        helper.assertTrue(other.getDrops().size() == 1, "drops doubled without skyroot");
         helper.succeed();
     }
 

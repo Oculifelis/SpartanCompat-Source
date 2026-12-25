@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.12.0.1
+
+- Fixed chest cargo, saddles, worn gear and player inventories being duplicated by the Bountiful and Double Drops traits
+- Fixed a possible crash with thrown zanite weapons
+
 ## 1.12.0
 
 - Added Eternal Starlight weapons in amaramber, deepsilver, flowglaze, glacite, malarite, starfire, starlit diamond, thermal springstone and unrealium

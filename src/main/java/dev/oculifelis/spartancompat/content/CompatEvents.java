@@ -5,11 +5,8 @@ import dev.oculifelis.spartancompat.SpartanCompat;
 import dev.oculifelis.spartancompat.config.CompatConfig;
 import dev.oculifelis.spartancompat.effect.CompatEffects;
 import dev.oculifelis.spartancompat.trait.CompatTraits;
-import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.List;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.item.ItemStack;
@@ -17,7 +14,6 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
-import net.minecraftforge.event.entity.living.LivingDropsEvent;
 import net.minecraftforge.event.entity.living.LivingEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
@@ -74,21 +70,6 @@ public final class CompatEvents {
     public static void onLightning(net.minecraftforge.event.entity.EntityStruckByLightningEvent event) {
         var tags = event.getLightning().getTags();
         if (tags.contains(CompatTraits.BOLT_TAG) && tags.contains(event.getEntity().getStringUUID())) event.setCanceled(true);
-    }
-
-    /** Bountiful: each drop has a chance to come twice. */
-    @SubscribeEvent
-    public static void onDrops(LivingDropsEvent event) {
-        if (!(event.getSource().getEntity() instanceof LivingEntity killer)) return;
-        if (!CompatTraits.has(killer.getMainHandItem(), CompatTraits.BOUNTIFUL)) return;
-        float chance = CompatTraits.BOUNTIFUL.get().getMagnitude();
-        List<ItemEntity> extra = new ArrayList<>();
-        for (ItemEntity drop : event.getDrops()) {
-            if (killer.getRandom().nextFloat() < chance) {
-                extra.add(new ItemEntity(drop.level(), drop.getX(), drop.getY(), drop.getZ(), drop.getItem().copy()));
-            }
-        }
-        event.getDrops().addAll(extra);
     }
 
     /** Stunned mobs stand still. */

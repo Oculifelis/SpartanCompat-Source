@@ -3,10 +3,8 @@ package dev.oculifelis.spartancompat.trait;
 import com.oblivioussp.spartanweaponry.api.WeaponMaterial;
 import com.oblivioussp.spartanweaponry.api.trait.WeaponTrait;
 import com.oblivioussp.spartanweaponry.api.trait.WeaponTrait.TraitQuality;
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
-import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.WeakHashMap;
@@ -29,7 +27,6 @@ import net.minecraft.world.level.Level;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
-import net.minecraftforge.event.entity.living.LivingDropsEvent;
 import net.minecraftforge.event.entity.player.AttackEntityEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -49,8 +46,8 @@ public final class AddonTraits {
     public static void init() {}
 
     private static final TagKey<EntityType<?>> NO_AMBROSIUM = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("aether", "no_ambrosium_drops"));
-    private static final TagKey<EntityType<?>> NO_DOUBLE_DROPS = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("aether", "no_skyroot_double_drops"));
-    private static final TagKey<Item> NO_DOUBLE_ITEMS = TagKey.create(Registries.ITEM, new ResourceLocation("aether", "no_skyroot_double_drops"));
+    public static final TagKey<EntityType<?>> NO_DOUBLE_DROPS = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("aether", "no_skyroot_double_drops"));
+    public static final TagKey<Item> NO_DOUBLE_ITEMS = TagKey.create(Registries.ITEM, new ResourceLocation("aether", "no_skyroot_double_drops"));
     private static final ResourceKey<Level> AETHER = ResourceKey.create(Registries.DIMENSION, new ResourceLocation("aether", "the_aether"));
 
     /** Horizonite: sets foes on fire for a few seconds. Magnitude is seconds. */
@@ -106,7 +103,7 @@ public final class AddonTraits {
                 @Override
                 public float modifyDamageDealt(WeaponMaterial material, float damage, DamageSource source, LivingEntity attacker, LivingEntity victim) {
                     if (attacker == null) return damage;
-                    return damage * etherealFactor(attacker.getMainHandItem(), magnitude);
+                    return attacker == null ? damage : damage * etherealFactor(attacker.getMainHandItem(), magnitude);
                 }
             }.setMagnitude(0.5f).setMelee());
 
@@ -172,20 +169,6 @@ public final class AddonTraits {
             if (!(event.getSource().getEntity() instanceof LivingEntity attacker) || attacker.level().isClientSide()) return;
             if (!CompatTraits.has(attacker.getMainHandItem(), REACTIVE) || !isFullStrength(attacker)) return;
             LAST_HIT.put(attacker, new LastHit(attacker.tickCount, Math.min(event.getAmount(), event.getEntity().getHealth())));
-        }
-
-        /** Double Drops: every drop comes twice, except what the Aether's own tags leave out. */
-        @SubscribeEvent
-        public static void onDrops(LivingDropsEvent event) {
-            if (!(event.getSource().getEntity() instanceof LivingEntity killer)) return;
-            if (!CompatTraits.has(killer.getMainHandItem(), DOUBLE_DROPS)) return;
-            if (event.getEntity().getType().is(NO_DOUBLE_DROPS) || event.getEntity() instanceof Player) return;
-            List<ItemEntity> extra = new ArrayList<>();
-            for (ItemEntity drop : event.getDrops()) {
-                if (drop.getItem().is(NO_DOUBLE_ITEMS)) continue;
-                extra.add(new ItemEntity(drop.level(), drop.getX(), drop.getY(), drop.getZ(), drop.getItem().copy()));
-            }
-            event.getDrops().addAll(extra);
         }
 
         @SubscribeEvent

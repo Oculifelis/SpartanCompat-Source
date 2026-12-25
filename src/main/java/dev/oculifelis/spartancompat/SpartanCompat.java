@@ -38,6 +38,7 @@ public final class SpartanCompat {
         });
         if (net.minecraftforge.fml.loading.FMLEnvironment.dist.isClient()) dev.oculifelis.spartancompat.client.ClientSetup.init();
         CompatEffects.EFFECTS.register(modBus);
+        dev.oculifelis.spartancompat.content.ExtraDropsModifier.SERIALIZERS.register(modBus);
         SourceTraits.init();
         dev.oculifelis.spartancompat.trait.AddonTraits.init();
         CompatTraits.TRAITS.register(modBus);
